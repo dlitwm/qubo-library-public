@@ -1,0 +1,48 @@
+{
+    "Problem_Name": "PortfolioOptimizationProblem",
+    "Model_Parameters": {
+        "weights_values": {
+            "0": {
+                "0": [
+                    10,
+                    5
+                ],
+                "1": [
+                    20,
+                    10
+                ]
+            },
+            "1": {
+                "0": [
+                    5,
+                    2
+                ],
+                "1": [
+                    10,
+                    3
+                ]
+            },
+            "2": {
+                "0": [
+                    150,
+                    50
+                ],
+                "1": [
+                    400,
+                    100
+                ]
+            }
+        },
+        "budget": 415,
+        "leistungsabschlag": {
+            "(0, 1)": 0
+        },
+        "verbund": [
+            [
+                0,
+                1
+            ]
+        ]
+    },
+    "Unique_Problem_Identifier": -5530794448557150188
+}

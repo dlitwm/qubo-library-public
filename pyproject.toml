@@ -1,0 +1,37 @@
+[tool.poetry]
+name = "qubo-library"
+version = "0.1.0"
+description = "QCHI-Benchmark-Framework for benchmarking optimization problems across MIP, QUBO, and CQM formulations."
+authors = ["Dominik Leib <dominik.leib@itwm.fraunhofer.de>"]
+license = "Apache-2.0"
+readme = "README.md"
+packages = [{include = "qubo_library"}]
+classifiers = [
+	"License :: OSI Approved :: Apache Software License",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3.11",
+	"Topic :: Scientific/Engineering",
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11, <3.12"
+numpy = "^1.26.1"
+dwave-ocean-sdk = "^9.3.0"
+gurobipy = "^12.0.0"
+matplotlib = "^3.8.2"
+pyqubo = "^1.4.0"
+pyomo = "^6.7.3"
+jupyter = "^1.0.0"
+qiskit = "^1.1.1"
+qiskit-algorithms = "^0.3.0"
+qiskit-optimization = "^0.6.1"
+ipykernel = "^6.29.5"
+qiskit-aer = "^0.14.2"
+
+
+[tool.poetry.group.dev.dependencies]
+pandas = "^2.1.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

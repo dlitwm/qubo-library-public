@@ -1,0 +1,23 @@
+{
+    "Problem_Name": "MaximumCutProblem",
+    "Model_Parameters": {
+        "weighted_adjacency_matrix": [
+            [
+                0,
+                4,
+                2
+            ],
+            [
+                1,
+                0,
+                5
+            ],
+            [
+                3,
+                6,
+                0
+            ]
+        ]
+    },
+    "Unique_Problem_Identifier": 2752386656077898667
+}

@@ -1,0 +1,13 @@
+/qubo_library/data/admin/dwave_token
+/qubo_library/data/*
+/qubo_library/solve/mip/temp
+dist/
+.venv/
+.vscode/
+.VSCodeCounter/
+__pycache__/
+*.pyc
+/qubo_library/PID_*_sol_*.json
+/tests/output/PID_*_sol_*.json
+/tests/output/PID_*_GurobiLog
+/qubo_library/data/admin/dwave_token*

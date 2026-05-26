@@ -1,0 +1,18 @@
+{
+    "Model_Type": "QUBO",
+    "QUBO_Model_Name": "MaximumIndependentSetQUBO",
+    "QUBO": "0 0 -0.689154\n0 1 1.677300\n0 2 0.490261\n0 3 0.703369\n0 4 0.893863\n1 1 -0.327159\n1 2 0.955384\n1 3 1.509943\n1 4 1.799480\n2 2 -0.418647\n2 3 1.923212\n2 4 0.726193\n3 3 -0.181552\n3 4 0.930378\n4 4 -0.029564",
+    "Variables": {
+        "0": "x_3",
+        "1": "x_1",
+        "2": "x_4",
+        "3": "x_0",
+        "4": "x_2"
+    },
+    "Num_Variables": 5,
+    "Penalty_Factors": [
+        1.5
+    ],
+    "Unique_Problem_Identifier": 5123313108847874260,
+    "Unique_QUBOModel_Identifier": 5508466408293215998
+}

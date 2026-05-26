@@ -1,0 +1,58 @@
+{
+    "Problem_Name": "ContainerSchedulingProblem",
+    "Model_Parameters": {
+        "num_bays": 2,
+        "bay_groups": [
+            [
+                0
+            ],
+            [
+                1
+            ]
+        ],
+        "T": 20,
+        "container_data": [
+            [
+                0,
+                10,
+                3,
+                [
+                    1,
+                    1
+                ],
+                []
+            ],
+            [
+                0,
+                10,
+                3,
+                [
+                    1,
+                    1
+                ],
+                []
+            ],
+            [
+                10,
+                19,
+                3,
+                [
+                    1,
+                    1
+                ],
+                []
+            ],
+            [
+                10,
+                19,
+                3,
+                [
+                    1,
+                    1
+                ],
+                []
+            ]
+        ]
+    },
+    "Unique_Problem_Identifier": 4008583527553667526
+}

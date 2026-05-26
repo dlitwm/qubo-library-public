@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: QCHI-Benchmark-Framework 'qubo-library'
+message: "If you use this software, please cite it using the metadata in this file."
+type: software
+authors:
+  - family-names: Leib, Seidel, Velten, Bortz
+    given-names: Dominik, Tobias, Sebastian, Michael
+    affiliation: Fraunhofer ITWM
+keywords:
+  - QUBO
+  - Optimization
+  - Hybrid Computing
+  - Quantum Computing
+license: Apache-2.0
+version: 0.1.0
+repository-code: "https://github.com/dlitwm/qubo-library-public"
