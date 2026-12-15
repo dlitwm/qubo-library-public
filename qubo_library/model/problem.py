@@ -2,6 +2,7 @@ from abc import abstractmethod
 
 from qubo_library.enums.problemnames import ProblemName
 
+
 class Problem:
     """Super class for Problems."""
 
@@ -14,8 +15,8 @@ class Problem:
         -------
         ProblemName
             Name of the problem.
-        """        
-        
+        """
+
         return self._problem_name
 
     @property
@@ -27,11 +28,10 @@ class Problem:
         -------
         str
             Name of the problem.
-        """        
-        
+        """
+
         return self._problem_instance_id
 
-    
     @property
     def problem_parameters(self) -> dict:
         """
@@ -41,6 +41,6 @@ class Problem:
         -------
         dict
             A dictionary that contains all data to build the problem instance, which is problem specific.
-        """      
-          
+        """
+
         return self._model_parameters

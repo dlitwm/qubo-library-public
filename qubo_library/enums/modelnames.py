@@ -1,10 +1,12 @@
 from enum import Enum
 
+
 class ModelName(Enum):
     pass
-    
+
+
 class QUBOModelName(ModelName):
-    
+
     CONTAINERSCHEDULINGQUBO = "ContainerSchedulingQUBO"
     VEHICLEROUTINGQUBO = "VehicleRoutingQUBO"
     MAXIMUMINDEPENDENTSETQUBO = "MaximumIndependentSetQUBO"
@@ -12,11 +14,13 @@ class QUBOModelName(ModelName):
     PORTFOLIOOPTIMIZATIONQUBO = "PortfolioOptimizationQUBO"
     GENERALQUBO = "GeneralQuboQUBO"
     DUMMYQUBO = "DummyQubo"
+
     def __str__(self):
         return str(self.value)
-    
-class MIPModelName(ModelName): 
-       
+
+
+class MIPModelName(ModelName):
+
     CONTAINERSCHEDULINGMIP = "ContainerSchedulingMIP"
     VEHICLEROUTINGMIP = "VehicleRoutingMIP"
     VEHICLEROUTINGBINARYMIP = "VehicleRoutingBinaryMIP"
@@ -25,11 +29,13 @@ class MIPModelName(ModelName):
     PORTFOLIOOPTIMIZATIONMIP = "PortfolioOptimizationMIP"
     GENERALQUBOMIP = "GeneralQuboMIP"
     DUMMYMIP = "DummyMIP"
+
     def __str__(self):
-        return str(self.value)    
-    
-class CQMModelName(ModelName): 
-       
+        return str(self.value)
+
+
+class CQMModelName(ModelName):
+
     CONTAINERSCHEDULINGCQM = "ContainerSchedulingCQM"
     VEHICLEROUTINGCQM = "VehicleRoutingCQM"
     VEHICLEROUTINGBINARYCQM = "VehicleRoutingBinaryCQM"
@@ -38,6 +44,6 @@ class CQMModelName(ModelName):
     PORTFOLIOOPTIMIZATIONCQM = "PortfolioOptimizationCQM"
     GENERALQUBOCQM = "GeneralQuboCQM"
     DUMMYCQM = "DummyCQM"
+
     def __str__(self):
         return str(self.value)
-    

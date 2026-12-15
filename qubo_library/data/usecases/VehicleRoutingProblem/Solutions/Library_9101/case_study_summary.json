@@ -1,0 +1,321 @@
+{
+  "problem": "VehicleRoutingProblem",
+  "library_number": 9101,
+  "N": [
+    30,
+    40,
+    50,
+    60,
+    70,
+    80
+  ],
+  "num_problems_per_size": 4,
+  "num_reruns_qubo": 3,
+  "instance_seed_base": 42,
+  "seed_formula": "base + (N * 1000) + j",
+  "vehicles_by_size": {
+    "30": 2,
+    "40": 2,
+    "50": 3,
+    "60": 3,
+    "70": 4,
+    "80": 4
+  },
+  "capacities_by_size": {
+    "30": 16,
+    "40": 22,
+    "50": 18,
+    "60": 22,
+    "70": 19,
+    "80": 22
+  },
+  "metric_note": {
+    "primary": "value / sum_of_route_lengths",
+    "secondary": "maximal_route_length",
+    "reason": "Current VRP models in the repository minimize total route length."
+  },
+  "results": {
+    "30": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 25.3780917749973,
+        "runtime_median": 25.376562150020618,
+        "objective_mean": 6.382274376752733,
+        "objective_best": 5.71962312771995,
+        "max_route_mean": 3.3689532087427345,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.09389237500727,
+        "runtime_median": 25.088137850048952,
+        "objective_mean": 5.328556503270372,
+        "objective_best": 5.122788831827252,
+        "max_route_mean": 2.98350020376514,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 3.8355391749961805,
+        "runtime_median": 3.9646464500110596,
+        "objective_mean": 8.976473888690228,
+        "objective_best": 8.280312302615142,
+        "max_route_mean": 4.859905351363169,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 3.7085567916825917,
+        "runtime_median": 3.7350122500211,
+        "objective_mean": 5.5591116327954255,
+        "objective_best": 5.122788831827252,
+        "max_route_mean": 3.1024021891060776,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 3.817168799985666,
+        "runtime_median": 3.849435399999493,
+        "objective_mean": 7.816177957426103,
+        "objective_best": 6.33008243098621,
+        "max_route_mean": 4.324746526104744,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    },
+    "40": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 26.033267924998654,
+        "runtime_median": 26.008040899934713,
+        "objective_mean": 8.013336877002429,
+        "objective_best": 6.452441081634385,
+        "max_route_mean": 4.313853389431309,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.122886799974367,
+        "runtime_median": 25.121787999989465,
+        "objective_mean": 6.066800254250104,
+        "objective_best": 5.753292796609482,
+        "max_route_mean": 3.5021870465285856,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 4.0041378416572115,
+        "runtime_median": 4.065473499998916,
+        "objective_mean": 12.368131939338976,
+        "objective_best": 11.325131204160794,
+        "max_route_mean": 6.648044349227418,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 3.928640808328055,
+        "runtime_median": 3.9411833000194747,
+        "objective_mean": 7.15049077432532,
+        "objective_best": 6.349510066477015,
+        "max_route_mean": 4.2003955377364885,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 4.104793624998517,
+        "runtime_median": 4.119609500019578,
+        "objective_mean": 12.717156348306647,
+        "objective_best": 7.79755167866016,
+        "max_route_mean": 6.895935356642381,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    },
+    "50": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 27.08957099998952,
+        "runtime_median": 27.13279484998202,
+        "objective_mean": 13.338130383450128,
+        "objective_best": 10.942575643340508,
+        "max_route_mean": 4.858836785638684,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.21659624998574,
+        "runtime_median": 25.20770399994217,
+        "objective_mean": 7.266118258874497,
+        "objective_best": 6.509102138789609,
+        "max_route_mean": 2.77830637270418,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 4.304009366649552,
+        "runtime_median": 4.363670249964343,
+        "objective_mean": 16.110554672287158,
+        "objective_best": 14.497227222274056,
+        "max_route_mean": 6.321423140570854,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 3.9265545416686414,
+        "runtime_median": 3.970846799958963,
+        "objective_mean": 8.532466487632478,
+        "objective_best": 7.489541401999808,
+        "max_route_mean": 3.5427811080463063,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 4.207894741666678,
+        "runtime_median": 4.241137200006051,
+        "objective_mean": 17.080641862406836,
+        "objective_best": 9.848068486879056,
+        "max_route_mean": 6.435975946112447,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    },
+    "60": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 28.07320932505536,
+        "runtime_median": 28.064118250040337,
+        "objective_mean": 29.54556528882273,
+        "objective_best": 24.385095460099627,
+        "max_route_mean": 11.025072543677219,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.25115644998732,
+        "runtime_median": 25.170215899997856,
+        "objective_mean": 7.863610477251877,
+        "objective_best": 7.340722113457398,
+        "max_route_mean": 3.421839968813735,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 4.3967164499918,
+        "runtime_median": 4.411562650027918,
+        "objective_mean": 19.747281706157327,
+        "objective_best": 18.072810013191695,
+        "max_route_mean": 7.584297667514972,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 4.179061849999319,
+        "runtime_median": 4.2414648499689065,
+        "objective_mean": 10.852540389678106,
+        "objective_best": 8.840766514387285,
+        "max_route_mean": 4.423205000052912,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 4.538662658347069,
+        "runtime_median": 4.564519599996856,
+        "objective_mean": 28.908324429712163,
+        "objective_best": 26.965435625923213,
+        "max_route_mean": 10.874520525434042,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    },
+    "70": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 29.50976659996377,
+        "runtime_median": 29.50731849994918,
+        "objective_mean": 38.96862885525775,
+        "objective_best": 37.036487765415195,
+        "max_route_mean": 11.415328432296445,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.216304675021092,
+        "runtime_median": 25.214311000017915,
+        "objective_mean": 9.864505783257746,
+        "objective_best": 8.984524491107607,
+        "max_route_mean": 2.940842966336276,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 5.226746408317315,
+        "runtime_median": 4.434695150033804,
+        "objective_mean": 25.19491071570932,
+        "objective_best": 23.910180318622402,
+        "max_route_mean": 7.716019313523915,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 4.358056891675612,
+        "runtime_median": 4.392401350050932,
+        "objective_mean": 13.356435191335843,
+        "objective_best": 11.877239243477987,
+        "max_route_mean": 4.0498112978206375,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 4.900481191672346,
+        "runtime_median": 4.917232350009726,
+        "objective_mean": 35.176232906931034,
+        "objective_best": 30.346697013545683,
+        "max_route_mean": 10.14921283506619,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    },
+    "80": {
+      "(GRB, VRPMIPB)": {
+        "runtime_mean": 31.976094200013904,
+        "runtime_median": 31.884244900022168,
+        "objective_mean": 44.752926009193395,
+        "objective_best": 40.95279640489244,
+        "max_route_mean": 12.607311260086712,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(GRB, VRPMIP)": {
+        "runtime_mean": 25.39899037501891,
+        "runtime_median": 25.291232499992475,
+        "objective_mean": 9.944480113241983,
+        "objective_best": 9.070557994782595,
+        "max_route_mean": 3.0533076408526965,
+        "feasibility_rate": 1.0,
+        "num_runs": 4
+      },
+      "(LBQM, VRPQUBO)": {
+        "runtime_mean": 4.591345566683837,
+        "runtime_median": 4.572921250000945,
+        "objective_mean": 28.0337446826695,
+        "objective_best": 26.349858504459853,
+        "max_route_mean": 7.98786587531047,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQMB)": {
+        "runtime_mean": 4.442843058342987,
+        "runtime_median": 4.459173849987565,
+        "objective_mean": 13.119007619032413,
+        "objective_best": 12.072210875043634,
+        "max_route_mean": 4.050070734905614,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      },
+      "(LCQM, VRPCQM)": {
+        "runtime_mean": 5.333254708343399,
+        "runtime_median": 5.439527850030572,
+        "objective_mean": 38.84193123142362,
+        "objective_best": 35.94780653907532,
+        "max_route_mean": 11.311119262560567,
+        "feasibility_rate": 1.0,
+        "num_runs": 12
+      }
+    }
+  }
+}

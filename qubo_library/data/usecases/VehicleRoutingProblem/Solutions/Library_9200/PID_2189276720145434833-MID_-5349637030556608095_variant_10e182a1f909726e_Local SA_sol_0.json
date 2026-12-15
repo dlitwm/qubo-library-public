@@ -1,0 +1,63 @@
+{
+    "solution_status": "Solution is FEASIBLE",
+    "solution_explanation": "The solution is a set of routes, one for each vehicle. 'vehicle_routes' contains the nodes visited by each vehicle in the order they are visited.\n'route_lengths' contains the length of each route. 'sum_of_route_lengths' is the sum of the route lengths and 'maximal_route_length' is the length of the longest route.",
+    "solution_interpretation": {
+        "vehicle_routes": {
+            "Vehicle_0": [
+                0,
+                2,
+                1,
+                3,
+                4,
+                0
+            ]
+        },
+        "route_lengths": {
+            "Vehicle_0": 2.474196276189443
+        },
+        "sum_of_route_lengths": 2.474196276189443,
+        "maximal_route_length": 2.474196276189443
+    },
+    "solution_infeasibility_information": {
+        "Penalty_0: All Destinations served": 0.0,
+        "Penalty_1: Vehicles at one location at any time": 0.0,
+        "Penalty_2: Destinations consecutively numbered": 0.0,
+        "Penalty_3: All vehicles used": 0.0
+    },
+    "solution": {
+        "x_1_0_0": 0,
+        "x_1_0_1": 1,
+        "x_1_0_2": 0,
+        "x_1_0_3": 0,
+        "x_2_0_0": 1,
+        "x_2_0_1": 0,
+        "x_2_0_2": 0,
+        "x_2_0_3": 0,
+        "x_3_0_0": 0,
+        "x_3_0_1": 0,
+        "x_3_0_2": 1,
+        "x_3_0_3": 0,
+        "x_4_0_0": 0,
+        "x_4_0_1": 0,
+        "x_4_0_2": 0,
+        "x_4_0_3": 1
+    },
+    "value": 2.474196276189443,
+    "runtime": 0.00222550006583333,
+    "problem_name": "VehicleRoutingProblem",
+    "problem_instance_id": 2189276720145434833,
+    "model_instance_id": -5349637030556608095,
+    "solver_settings": {
+        "num_reads": 20,
+        "num_sweeps": 100
+    },
+    "information": {
+        "problem_value": 2.474196276189443,
+        "penalty_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    }
+}

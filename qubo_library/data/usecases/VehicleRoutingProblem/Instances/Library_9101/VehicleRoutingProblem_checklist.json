@@ -1,0 +1,602 @@
+{
+    "(30, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_835172618376806919-MID_-6040950973390853893_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_835172618376806919-MID_-6362615236068350129_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_835172618376806919-MID_-2562451159139074051_LeapBQM_sol_0",
+                "PID_835172618376806919-MID_-2562451159139074051_LeapBQM_sol_1",
+                "PID_835172618376806919-MID_-2562451159139074051_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_835172618376806919-MID_2177006909685856242_LeapCQM_binary_sol_0",
+                "PID_835172618376806919-MID_2177006909685856242_LeapCQM_binary_sol_1",
+                "PID_835172618376806919-MID_2177006909685856242_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_835172618376806919-MID_-3469605552352101144_LeapCQM_native_sol_0",
+                "PID_835172618376806919-MID_-3469605552352101144_LeapCQM_native_sol_1",
+                "PID_835172618376806919-MID_-3469605552352101144_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(30, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-3019900936018796827-MID_-8509956973878396195_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-3019900936018796827-MID_-8816757576479074872_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-3019900936018796827-MID_5000760712501558591_LeapBQM_sol_0",
+                "PID_-3019900936018796827-MID_5000760712501558591_LeapBQM_sol_1",
+                "PID_-3019900936018796827-MID_5000760712501558591_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-3019900936018796827-MID_-8402171992887188945_LeapCQM_binary_sol_0",
+                "PID_-3019900936018796827-MID_-8402171992887188945_LeapCQM_binary_sol_1",
+                "PID_-3019900936018796827-MID_-8402171992887188945_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-3019900936018796827-MID_-6309395646660110791_LeapCQM_native_sol_0",
+                "PID_-3019900936018796827-MID_-6309395646660110791_LeapCQM_native_sol_1",
+                "PID_-3019900936018796827-MID_-6309395646660110791_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(40, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_456011058319676970-MID_9171957592942232640_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_456011058319676970-MID_-9149866561808207669_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_456011058319676970-MID_-7769920024348406223_LeapBQM_sol_0",
+                "PID_456011058319676970-MID_-7769920024348406223_LeapBQM_sol_1",
+                "PID_456011058319676970-MID_-7769920024348406223_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_456011058319676970-MID_-2552921605608230912_LeapCQM_binary_sol_0",
+                "PID_456011058319676970-MID_-2552921605608230912_LeapCQM_binary_sol_1",
+                "PID_456011058319676970-MID_-2552921605608230912_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_456011058319676970-MID_7309464047606638745_LeapCQM_native_sol_0",
+                "PID_456011058319676970-MID_7309464047606638745_LeapCQM_native_sol_1",
+                "PID_456011058319676970-MID_7309464047606638745_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(40, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_639913691537232204-MID_3547351302086332230_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_639913691537232204-MID_-4088436854859914724_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_639913691537232204-MID_3052522773776765255_LeapBQM_sol_0",
+                "PID_639913691537232204-MID_3052522773776765255_LeapBQM_sol_1",
+                "PID_639913691537232204-MID_3052522773776765255_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_639913691537232204-MID_-5331752208894667584_LeapCQM_binary_sol_0",
+                "PID_639913691537232204-MID_-5331752208894667584_LeapCQM_binary_sol_1",
+                "PID_639913691537232204-MID_-5331752208894667584_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_639913691537232204-MID_-6719813915840896438_LeapCQM_native_sol_0",
+                "PID_639913691537232204-MID_-6719813915840896438_LeapCQM_native_sol_1",
+                "PID_639913691537232204-MID_-6719813915840896438_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(50, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-6133061172009322738-MID_-9155705612406045738_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-6133061172009322738-MID_4936988983317768321_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-6133061172009322738-MID_-8582131168510162286_LeapBQM_sol_0",
+                "PID_-6133061172009322738-MID_-8582131168510162286_LeapBQM_sol_1",
+                "PID_-6133061172009322738-MID_-8582131168510162286_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-6133061172009322738-MID_-860712537667259064_LeapCQM_binary_sol_0",
+                "PID_-6133061172009322738-MID_-860712537667259064_LeapCQM_binary_sol_1",
+                "PID_-6133061172009322738-MID_-860712537667259064_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-6133061172009322738-MID_23689127113982691_LeapCQM_native_sol_0",
+                "PID_-6133061172009322738-MID_23689127113982691_LeapCQM_native_sol_1",
+                "PID_-6133061172009322738-MID_23689127113982691_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(50, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-7412620540514646485-MID_-8799202791608435030_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-7412620540514646485-MID_5004651054145212636_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-7412620540514646485-MID_-1327210274286578257_LeapBQM_sol_0",
+                "PID_-7412620540514646485-MID_-1327210274286578257_LeapBQM_sol_1",
+                "PID_-7412620540514646485-MID_-1327210274286578257_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-7412620540514646485-MID_-933017146669182950_LeapCQM_binary_sol_0",
+                "PID_-7412620540514646485-MID_-933017146669182950_LeapCQM_binary_sol_1",
+                "PID_-7412620540514646485-MID_-933017146669182950_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-7412620540514646485-MID_390620205137592467_LeapCQM_native_sol_0",
+                "PID_-7412620540514646485-MID_390620205137592467_LeapCQM_native_sol_1",
+                "PID_-7412620540514646485-MID_390620205137592467_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(60, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_6549884253384117457-MID_-8142506384708112097_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_6549884253384117457-MID_-6214726038923457037_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_6549884253384117457-MID_-7536081461487785154_LeapBQM_sol_0",
+                "PID_6549884253384117457-MID_-7536081461487785154_LeapBQM_sol_1",
+                "PID_6549884253384117457-MID_-7536081461487785154_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_6549884253384117457-MID_8076681910288147605_LeapCQM_binary_sol_0",
+                "PID_6549884253384117457-MID_8076681910288147605_LeapCQM_binary_sol_1",
+                "PID_6549884253384117457-MID_8076681910288147605_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_6549884253384117457-MID_-3648356484328434434_LeapCQM_native_sol_0",
+                "PID_6549884253384117457-MID_-3648356484328434434_LeapCQM_native_sol_1",
+                "PID_6549884253384117457-MID_-3648356484328434434_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(60, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-7451494652667404249-MID_5930426691906305688_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-7451494652667404249-MID_-1764274526896037967_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-7451494652667404249-MID_-31838590389135212_LeapBQM_sol_0",
+                "PID_-7451494652667404249-MID_-31838590389135212_LeapBQM_sol_1",
+                "PID_-7451494652667404249-MID_-31838590389135212_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-7451494652667404249-MID_2904443564442695759_LeapCQM_binary_sol_0",
+                "PID_-7451494652667404249-MID_2904443564442695759_LeapCQM_binary_sol_1",
+                "PID_-7451494652667404249-MID_2904443564442695759_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-7451494652667404249-MID_1157456182618020134_LeapCQM_native_sol_0",
+                "PID_-7451494652667404249-MID_1157456182618020134_LeapCQM_native_sol_1",
+                "PID_-7451494652667404249-MID_1157456182618020134_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(70, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_8106954701911834319-MID_-2347930039055051394_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_8106954701911834319-MID_8367135443293590102_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_8106954701911834319-MID_-5389991208735056012_LeapBQM_sol_0",
+                "PID_8106954701911834319-MID_-5389991208735056012_LeapBQM_sol_1",
+                "PID_8106954701911834319-MID_-5389991208735056012_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_8106954701911834319-MID_8082577500240837495_LeapCQM_binary_sol_0",
+                "PID_8106954701911834319-MID_8082577500240837495_LeapCQM_binary_sol_1",
+                "PID_8106954701911834319-MID_8082577500240837495_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_8106954701911834319-MID_-6412975013535729370_LeapCQM_native_sol_0",
+                "PID_8106954701911834319-MID_-6412975013535729370_LeapCQM_native_sol_1",
+                "PID_8106954701911834319-MID_-6412975013535729370_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(70, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_581901515439954172-MID_1347985818634511411_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_581901515439954172-MID_4742960435529276742_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_581901515439954172-MID_5200798238882343930_LeapBQM_sol_0",
+                "PID_581901515439954172-MID_5200798238882343930_LeapBQM_sol_1",
+                "PID_581901515439954172-MID_5200798238882343930_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_581901515439954172-MID_5046809394003361829_LeapCQM_binary_sol_0",
+                "PID_581901515439954172-MID_5046809394003361829_LeapCQM_binary_sol_1",
+                "PID_581901515439954172-MID_5046809394003361829_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_581901515439954172-MID_4957810254313372083_LeapCQM_native_sol_0",
+                "PID_581901515439954172-MID_4957810254313372083_LeapCQM_native_sol_1",
+                "PID_581901515439954172-MID_4957810254313372083_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(80, 0)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_4138905286972550662-MID_-4518644402609253979_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_4138905286972550662-MID_-1591339335025645312_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_4138905286972550662-MID_8924912822296046220_LeapBQM_sol_0",
+                "PID_4138905286972550662-MID_8924912822296046220_LeapBQM_sol_1",
+                "PID_4138905286972550662-MID_8924912822296046220_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_4138905286972550662-MID_-2915093651525003139_LeapCQM_binary_sol_0",
+                "PID_4138905286972550662-MID_-2915093651525003139_LeapCQM_binary_sol_1",
+                "PID_4138905286972550662-MID_-2915093651525003139_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_4138905286972550662-MID_-3820104515539609955_LeapCQM_native_sol_0",
+                "PID_4138905286972550662-MID_-3820104515539609955_LeapCQM_native_sol_1",
+                "PID_4138905286972550662-MID_-3820104515539609955_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(80, 1)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-8020508509420424798-MID_6416104685404022830_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-8020508509420424798-MID_5046943520473809915_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-8020508509420424798-MID_5892555785525824823_LeapBQM_sol_0",
+                "PID_-8020508509420424798-MID_5892555785525824823_LeapBQM_sol_1",
+                "PID_-8020508509420424798-MID_5892555785525824823_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-8020508509420424798-MID_5045297015370224254_LeapCQM_binary_sol_0",
+                "PID_-8020508509420424798-MID_5045297015370224254_LeapCQM_binary_sol_1",
+                "PID_-8020508509420424798-MID_5045297015370224254_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-8020508509420424798-MID_1269036024850645666_LeapCQM_native_sol_0",
+                "PID_-8020508509420424798-MID_1269036024850645666_LeapCQM_native_sol_1",
+                "PID_-8020508509420424798-MID_1269036024850645666_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(30, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-8609368967151945775-MID_7820114517775156650_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-8609368967151945775-MID_-2316431038296370057_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-8609368967151945775-MID_-7368547124275324006_LeapBQM_sol_0",
+                "PID_-8609368967151945775-MID_-7368547124275324006_LeapBQM_sol_1",
+                "PID_-8609368967151945775-MID_-7368547124275324006_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-8609368967151945775-MID_4937177979350851206_LeapCQM_binary_sol_0",
+                "PID_-8609368967151945775-MID_4937177979350851206_LeapCQM_binary_sol_1",
+                "PID_-8609368967151945775-MID_4937177979350851206_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-8609368967151945775-MID_-5066778639104320007_LeapCQM_native_sol_0",
+                "PID_-8609368967151945775-MID_-5066778639104320007_LeapCQM_native_sol_1",
+                "PID_-8609368967151945775-MID_-5066778639104320007_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(40, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-1899103705033935829-MID_-2122339916218538263_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-1899103705033935829-MID_-8818578552316203512_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-1899103705033935829-MID_-8628284241994531529_LeapBQM_sol_0",
+                "PID_-1899103705033935829-MID_-8628284241994531529_LeapBQM_sol_1",
+                "PID_-1899103705033935829-MID_-8628284241994531529_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-1899103705033935829-MID_-5753095507896934002_LeapCQM_binary_sol_0",
+                "PID_-1899103705033935829-MID_-5753095507896934002_LeapCQM_binary_sol_1",
+                "PID_-1899103705033935829-MID_-5753095507896934002_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-1899103705033935829-MID_-1758662130851078945_LeapCQM_native_sol_0",
+                "PID_-1899103705033935829-MID_-1758662130851078945_LeapCQM_native_sol_1",
+                "PID_-1899103705033935829-MID_-1758662130851078945_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(50, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_565854751744400386-MID_7741899948104150741_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_565854751744400386-MID_3921391495867371163_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_565854751744400386-MID_8290315888926857216_LeapBQM_sol_0",
+                "PID_565854751744400386-MID_8290315888926857216_LeapBQM_sol_1",
+                "PID_565854751744400386-MID_8290315888926857216_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_565854751744400386-MID_-6519697235287289445_LeapCQM_binary_sol_0",
+                "PID_565854751744400386-MID_-6519697235287289445_LeapCQM_binary_sol_1",
+                "PID_565854751744400386-MID_-6519697235287289445_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_565854751744400386-MID_-7962617758474290675_LeapCQM_native_sol_0",
+                "PID_565854751744400386-MID_-7962617758474290675_LeapCQM_native_sol_1",
+                "PID_565854751744400386-MID_-7962617758474290675_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(60, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_4270129058141036215-MID_6103930404648443429_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_4270129058141036215-MID_5854258458214773362_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_4270129058141036215-MID_1140313887449580983_LeapBQM_sol_0",
+                "PID_4270129058141036215-MID_1140313887449580983_LeapBQM_sol_1",
+                "PID_4270129058141036215-MID_1140313887449580983_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_4270129058141036215-MID_1170041514277143345_LeapCQM_binary_sol_0",
+                "PID_4270129058141036215-MID_1170041514277143345_LeapCQM_binary_sol_1",
+                "PID_4270129058141036215-MID_1170041514277143345_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_4270129058141036215-MID_4830510391376477333_LeapCQM_native_sol_0",
+                "PID_4270129058141036215-MID_4830510391376477333_LeapCQM_native_sol_1",
+                "PID_4270129058141036215-MID_4830510391376477333_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(70, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-2688724204476173904-MID_6290101534910136159_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-2688724204476173904-MID_7709546376481518741_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-2688724204476173904-MID_-2985459569572734222_LeapBQM_sol_0",
+                "PID_-2688724204476173904-MID_-2985459569572734222_LeapBQM_sol_1",
+                "PID_-2688724204476173904-MID_-2985459569572734222_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-2688724204476173904-MID_7756487661379729056_LeapCQM_binary_sol_0",
+                "PID_-2688724204476173904-MID_7756487661379729056_LeapCQM_binary_sol_1",
+                "PID_-2688724204476173904-MID_7756487661379729056_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-2688724204476173904-MID_9134159453752547491_LeapCQM_native_sol_0",
+                "PID_-2688724204476173904-MID_9134159453752547491_LeapCQM_native_sol_1",
+                "PID_-2688724204476173904-MID_9134159453752547491_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(80, 2)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-4550862878371566383-MID_7413258281471126579_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-4550862878371566383-MID_-6567786306477943576_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-4550862878371566383-MID_-7164036784614433721_LeapBQM_sol_0",
+                "PID_-4550862878371566383-MID_-7164036784614433721_LeapBQM_sol_1",
+                "PID_-4550862878371566383-MID_-7164036784614433721_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-4550862878371566383-MID_-4095688016695853238_LeapCQM_binary_sol_0",
+                "PID_-4550862878371566383-MID_-4095688016695853238_LeapCQM_binary_sol_1",
+                "PID_-4550862878371566383-MID_-4095688016695853238_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-4550862878371566383-MID_-2191217809385533185_LeapCQM_native_sol_0",
+                "PID_-4550862878371566383-MID_-2191217809385533185_LeapCQM_native_sol_1",
+                "PID_-4550862878371566383-MID_-2191217809385533185_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(30, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-3635359656237821318-MID_-7507623892862698790_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-3635359656237821318-MID_-1165118003822125201_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-3635359656237821318-MID_-5617427574262611915_LeapBQM_sol_0",
+                "PID_-3635359656237821318-MID_-5617427574262611915_LeapBQM_sol_1",
+                "PID_-3635359656237821318-MID_-5617427574262611915_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-3635359656237821318-MID_5743516527988097405_LeapCQM_binary_sol_0",
+                "PID_-3635359656237821318-MID_5743516527988097405_LeapCQM_binary_sol_1",
+                "PID_-3635359656237821318-MID_5743516527988097405_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-3635359656237821318-MID_-3340351450768570831_LeapCQM_native_sol_0",
+                "PID_-3635359656237821318-MID_-3340351450768570831_LeapCQM_native_sol_1",
+                "PID_-3635359656237821318-MID_-3340351450768570831_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(40, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-6479462695380568769-MID_-4814887086736845421_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-6479462695380568769-MID_-8387281435763171675_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-6479462695380568769-MID_-5128524632204281329_LeapBQM_sol_0",
+                "PID_-6479462695380568769-MID_-5128524632204281329_LeapBQM_sol_1",
+                "PID_-6479462695380568769-MID_-5128524632204281329_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-6479462695380568769-MID_-3855298812699378777_LeapCQM_binary_sol_0",
+                "PID_-6479462695380568769-MID_-3855298812699378777_LeapCQM_binary_sol_1",
+                "PID_-6479462695380568769-MID_-3855298812699378777_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-6479462695380568769-MID_-7186160214873644954_LeapCQM_native_sol_0",
+                "PID_-6479462695380568769-MID_-7186160214873644954_LeapCQM_native_sol_1",
+                "PID_-6479462695380568769-MID_-7186160214873644954_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(50, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_1764058856055425555-MID_-6376739152050413274_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_1764058856055425555-MID_-8541673474749830284_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_1764058856055425555-MID_-1444535416091357881_LeapBQM_sol_0",
+                "PID_1764058856055425555-MID_-1444535416091357881_LeapBQM_sol_1",
+                "PID_1764058856055425555-MID_-1444535416091357881_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_1764058856055425555-MID_-6586198591449929773_LeapCQM_binary_sol_0",
+                "PID_1764058856055425555-MID_-6586198591449929773_LeapCQM_binary_sol_1",
+                "PID_1764058856055425555-MID_-6586198591449929773_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_1764058856055425555-MID_-8536706593960796199_LeapCQM_native_sol_0",
+                "PID_1764058856055425555-MID_-8536706593960796199_LeapCQM_native_sol_1",
+                "PID_1764058856055425555-MID_-8536706593960796199_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(60, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-1895946462429816721-MID_-5218960324869064841_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-1895946462429816721-MID_1270229342776847441_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-1895946462429816721-MID_-3300701658659572991_LeapBQM_sol_0",
+                "PID_-1895946462429816721-MID_-3300701658659572991_LeapBQM_sol_1",
+                "PID_-1895946462429816721-MID_-3300701658659572991_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-1895946462429816721-MID_8104221867362358043_LeapCQM_binary_sol_0",
+                "PID_-1895946462429816721-MID_8104221867362358043_LeapCQM_binary_sol_1",
+                "PID_-1895946462429816721-MID_8104221867362358043_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-1895946462429816721-MID_-487517804629902122_LeapCQM_native_sol_0",
+                "PID_-1895946462429816721-MID_-487517804629902122_LeapCQM_native_sol_1",
+                "PID_-1895946462429816721-MID_-487517804629902122_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(70, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_-3042858457482786754-MID_-8539139615733380664_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_-3042858457482786754-MID_-5635000459507570720_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_-3042858457482786754-MID_4770561561686847221_LeapBQM_sol_0",
+                "PID_-3042858457482786754-MID_4770561561686847221_LeapBQM_sol_1",
+                "PID_-3042858457482786754-MID_4770561561686847221_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_-3042858457482786754-MID_3458944238211244860_LeapCQM_binary_sol_0",
+                "PID_-3042858457482786754-MID_3458944238211244860_LeapCQM_binary_sol_1",
+                "PID_-3042858457482786754-MID_3458944238211244860_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_-3042858457482786754-MID_-6181630020381201854_LeapCQM_native_sol_0",
+                "PID_-3042858457482786754-MID_-6181630020381201854_LeapCQM_native_sol_1",
+                "PID_-3042858457482786754-MID_-6181630020381201854_LeapCQM_native_sol_2"
+            ]
+        }
+    },
+    "(80, 3)": {
+        "solver_model_combinations_done": {
+            "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": [
+                "PID_5327374399372864079-MID_2976287593781754383_Gurobi_Binary_MIP_sol_0"
+            ],
+            "('Gurobi_MIP', 'VehicleRoutingMIP')": [
+                "PID_5327374399372864079-MID_4796940370742163335_Gurobi_MIP_sol_0"
+            ],
+            "('LeapBQM', 'VehicleRoutingQUBO')": [
+                "PID_5327374399372864079-MID_-8373751432668491062_LeapBQM_sol_0",
+                "PID_5327374399372864079-MID_-8373751432668491062_LeapBQM_sol_1",
+                "PID_5327374399372864079-MID_-8373751432668491062_LeapBQM_sol_2"
+            ],
+            "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": [
+                "PID_5327374399372864079-MID_4537212721933966141_LeapCQM_binary_sol_0",
+                "PID_5327374399372864079-MID_4537212721933966141_LeapCQM_binary_sol_1",
+                "PID_5327374399372864079-MID_4537212721933966141_LeapCQM_binary_sol_2"
+            ],
+            "('LeapCQM_native', 'VehicleRoutingCQM')": [
+                "PID_5327374399372864079-MID_1007190754266533268_LeapCQM_native_sol_0",
+                "PID_5327374399372864079-MID_1007190754266533268_LeapCQM_native_sol_1",
+                "PID_5327374399372864079-MID_1007190754266533268_LeapCQM_native_sol_2"
+            ]
+        }
+    }
+}

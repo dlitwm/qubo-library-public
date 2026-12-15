@@ -1,0 +1,75 @@
+{
+    "problem_name": "VehicleRoutingProblem",
+    "model_names": [
+        "VehicleRoutingQUBO"
+    ],
+    "N": [
+        5,
+        8,
+        10
+    ],
+    "num_problems_per_size": 1,
+    "num_instances": 3,
+    "num_reruns_qubo": 1,
+    "instance_ids": {
+        "(5, 0)": {
+            "problem_filename": "Problem_2189276720145434833",
+            "model_filenames": {
+                "Penalty x0.90": "VehicleRoutingQUBO_variant_778a9fed45117ccb_2189276720145434833",
+                "Penalty x1.00": "VehicleRoutingQUBO_variant_10e182a1f909726e_2189276720145434833",
+                "Penalty x1.15": "VehicleRoutingQUBO_variant_e2f3d47e27ad8187_2189276720145434833",
+                "Penalty x1.25": "VehicleRoutingQUBO_variant_7f71a59f72c90894_2189276720145434833",
+                "Penalty x1.35": "VehicleRoutingQUBO_variant_a542ba0e08a4689e_2189276720145434833",
+                "Penalty x1.50": "VehicleRoutingQUBO_variant_e5232011a2dc7a6e_2189276720145434833"
+            }
+        },
+        "(8, 0)": {
+            "problem_filename": "Problem_1471538988452584530",
+            "model_filenames": {
+                "Penalty x0.90": "VehicleRoutingQUBO_variant_778a9fed45117ccb_1471538988452584530",
+                "Penalty x1.00": "VehicleRoutingQUBO_variant_10e182a1f909726e_1471538988452584530",
+                "Penalty x1.15": "VehicleRoutingQUBO_variant_e2f3d47e27ad8187_1471538988452584530",
+                "Penalty x1.25": "VehicleRoutingQUBO_variant_7f71a59f72c90894_1471538988452584530",
+                "Penalty x1.35": "VehicleRoutingQUBO_variant_a542ba0e08a4689e_1471538988452584530",
+                "Penalty x1.50": "VehicleRoutingQUBO_variant_e5232011a2dc7a6e_1471538988452584530"
+            }
+        },
+        "(10, 0)": {
+            "problem_filename": "Problem_2844968604990466197",
+            "model_filenames": {
+                "Penalty x0.90": "VehicleRoutingQUBO_variant_778a9fed45117ccb_2844968604990466197",
+                "Penalty x1.00": "VehicleRoutingQUBO_variant_10e182a1f909726e_2844968604990466197",
+                "Penalty x1.15": "VehicleRoutingQUBO_variant_e2f3d47e27ad8187_2844968604990466197",
+                "Penalty x1.25": "VehicleRoutingQUBO_variant_7f71a59f72c90894_2844968604990466197",
+                "Penalty x1.35": "VehicleRoutingQUBO_variant_a542ba0e08a4689e_2844968604990466197",
+                "Penalty x1.50": "VehicleRoutingQUBO_variant_e5232011a2dc7a6e_2844968604990466197"
+            }
+        }
+    },
+    "model_variants": [
+        {
+            "title": "Penalty x0.90",
+            "model_name": "VehicleRoutingQUBO"
+        },
+        {
+            "title": "Penalty x1.00",
+            "model_name": "VehicleRoutingQUBO"
+        },
+        {
+            "title": "Penalty x1.15",
+            "model_name": "VehicleRoutingQUBO"
+        },
+        {
+            "title": "Penalty x1.25",
+            "model_name": "VehicleRoutingQUBO"
+        },
+        {
+            "title": "Penalty x1.35",
+            "model_name": "VehicleRoutingQUBO"
+        },
+        {
+            "title": "Penalty x1.50",
+            "model_name": "VehicleRoutingQUBO"
+        }
+    ]
+}

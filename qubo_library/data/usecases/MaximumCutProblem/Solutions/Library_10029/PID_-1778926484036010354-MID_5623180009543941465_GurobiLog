@@ -1,0 +1,53 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 17:13:00 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-1767395290176524290-MID_3926352856276155887_GurobiLog"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+
+Optimize a model with 33540 rows, 8515 columns and 100620 nonzeros
+Model fingerprint: 0x018ba615
+Variable types: 0 continuous, 8515 integer (8515 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [5e-06, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e+00, 2e+00]
+Found heuristic solution: objective -0.0000000
+Presolve removed 16770 rows and 0 columns
+Presolve time: 0.40s
+Presolved: 16770 rows, 8515 columns, 50310 nonzeros
+Variable types: 0 continuous, 8515 integer (8515 binary)
+
+Root relaxation: objective 3.071480e+02, 130 iterations, 0.06 seconds (0.04 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  307.14802    0  130   -0.00000  307.14802      -     -    1s
+H    0     0                     157.0729603  307.14802  95.5%     -    1s
+H    0     0                     158.9495406  307.14802  93.2%     -    1s
+     0     0  303.92320    0  147  158.94954  303.92320  91.2%     -   32s
+H    0     0                     159.7816118  303.92320  90.2%     -   32s
+     0     0  303.68849    0  334  159.78161  303.68849  90.1%     -   35s
+     0     0  301.17285    0  454  159.78161  301.17285  88.5%     -   52s
+     0     0  300.91155    0  541  159.78161  300.91155  88.3%     -   53s
+     0     0  300.91034    0  544  159.78161  300.91034  88.3%     -   54s
+
+Cutting planes:
+  MIR: 1533
+  Zero half: 134
+  RLT: 1583
+
+Explored 1 nodes (4763 simplex iterations) in 69.18 seconds (2.34 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 4: 159.782 158.95 157.073 -0 
+
+Time limit reached
+Best objective 1.597816117762e+02, best bound 3.009103443886e+02, gap 88.3260%

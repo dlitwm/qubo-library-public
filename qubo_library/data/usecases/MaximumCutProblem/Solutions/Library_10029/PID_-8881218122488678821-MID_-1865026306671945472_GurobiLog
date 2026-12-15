@@ -1,0 +1,61 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 11:44:32 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-8195491531830904980-MID_2377385175769675122_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 60 columns and 0 nonzeros
+Model fingerprint: 0xbae6ddda
+Model has 1830 quadratic objective terms
+Variable types: 0 continuous, 60 integer (60 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [2e-05, 9e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -56.8996502
+Presolve time: 0.01s
+Presolved: 0 rows, 60 columns, 0 nonzeros
+Presolved model has 1770 quadratic objective terms
+Variable types: 0 continuous, 60 integer (60 binary)
+
+Root relaxation: objective -6.060281e+01, 76 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -60.60281    0   56  -56.89965  -60.60281  6.51%     -    0s
+     0     0  -60.55963    0   56  -56.89965  -60.55963  6.43%     -    0s
+     0     2  -60.45357    0   56  -56.89965  -60.45357  6.25%     -    0s
+H   16    24                     -57.1621557  -60.01173  4.99%   2.8    0s
+ 30066  6259  -58.00027   37   30  -57.16216  -58.85286  2.96%  16.2    5s
+ 62488  6780     cutoff   41       -57.16216  -58.85286  2.96%  17.7   10s
+
+Cutting planes:
+  Gomory: 50
+  Cover: 1
+  Implied bound: 11
+  Dual implied bound: 1
+  MIR: 167
+  Flow cover: 78
+  RLT: 38
+  Relax-and-lift: 79
+
+Explored 87164 nodes (1584054 simplex iterations) in 13.82 seconds (19.04 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 3: -57.1622 -56.8997 0 
+No other solutions better than -57.1622
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -5.716215574378e+01, best bound -5.716215574378e+01, gap 0.0000%

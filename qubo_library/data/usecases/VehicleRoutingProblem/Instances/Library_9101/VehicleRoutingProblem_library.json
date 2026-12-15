@@ -1,0 +1,263 @@
+{
+    "problem_name": "VehicleRoutingProblem",
+    "model_names": [
+        "VehicleRoutingBinaryMIP",
+        "VehicleRoutingMIP",
+        "VehicleRoutingQUBO",
+        "VehicleRoutingBinaryCQM",
+        "VehicleRoutingCQM"
+    ],
+    "N": [
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+    ],
+    "num_problems_per_size": 4,
+    "num_instances": 24,
+    "num_reruns_qubo": 3,
+    "instance_ids": {
+        "(30, 0)": {
+            "problem_filename": "Problem_835172618376806919",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_835172618376806919",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_835172618376806919",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_835172618376806919",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_835172618376806919",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_835172618376806919"
+            }
+        },
+        "(30, 1)": {
+            "problem_filename": "Problem_-3019900936018796827",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-3019900936018796827",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-3019900936018796827",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-3019900936018796827",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-3019900936018796827",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-3019900936018796827"
+            }
+        },
+        "(40, 0)": {
+            "problem_filename": "Problem_456011058319676970",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_456011058319676970",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_456011058319676970",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_456011058319676970",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_456011058319676970",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_456011058319676970"
+            }
+        },
+        "(40, 1)": {
+            "problem_filename": "Problem_639913691537232204",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_639913691537232204",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_639913691537232204",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_639913691537232204",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_639913691537232204",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_639913691537232204"
+            }
+        },
+        "(50, 0)": {
+            "problem_filename": "Problem_-6133061172009322738",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-6133061172009322738",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-6133061172009322738",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-6133061172009322738",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-6133061172009322738",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-6133061172009322738"
+            }
+        },
+        "(50, 1)": {
+            "problem_filename": "Problem_-7412620540514646485",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-7412620540514646485",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-7412620540514646485",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-7412620540514646485",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-7412620540514646485",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-7412620540514646485"
+            }
+        },
+        "(60, 0)": {
+            "problem_filename": "Problem_6549884253384117457",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_6549884253384117457",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_6549884253384117457",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_6549884253384117457",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_6549884253384117457",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_6549884253384117457"
+            }
+        },
+        "(60, 1)": {
+            "problem_filename": "Problem_-7451494652667404249",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-7451494652667404249",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-7451494652667404249",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-7451494652667404249",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-7451494652667404249",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-7451494652667404249"
+            }
+        },
+        "(70, 0)": {
+            "problem_filename": "Problem_8106954701911834319",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_8106954701911834319",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_8106954701911834319",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_8106954701911834319",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_8106954701911834319",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_8106954701911834319"
+            }
+        },
+        "(70, 1)": {
+            "problem_filename": "Problem_581901515439954172",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_581901515439954172",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_581901515439954172",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_581901515439954172",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_581901515439954172",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_581901515439954172"
+            }
+        },
+        "(80, 0)": {
+            "problem_filename": "Problem_4138905286972550662",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_4138905286972550662",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_4138905286972550662",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_4138905286972550662",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_4138905286972550662",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_4138905286972550662"
+            }
+        },
+        "(80, 1)": {
+            "problem_filename": "Problem_-8020508509420424798",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-8020508509420424798",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-8020508509420424798",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-8020508509420424798",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-8020508509420424798",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-8020508509420424798"
+            }
+        },
+        "(30, 2)": {
+            "problem_filename": "Problem_-8609368967151945775",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-8609368967151945775",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-8609368967151945775",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-8609368967151945775",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-8609368967151945775",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-8609368967151945775"
+            }
+        },
+        "(40, 2)": {
+            "problem_filename": "Problem_-1899103705033935829",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-1899103705033935829",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-1899103705033935829",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-1899103705033935829",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-1899103705033935829",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-1899103705033935829"
+            }
+        },
+        "(50, 2)": {
+            "problem_filename": "Problem_565854751744400386",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_565854751744400386",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_565854751744400386",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_565854751744400386",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_565854751744400386",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_565854751744400386"
+            }
+        },
+        "(60, 2)": {
+            "problem_filename": "Problem_4270129058141036215",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_4270129058141036215",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_4270129058141036215",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_4270129058141036215",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_4270129058141036215",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_4270129058141036215"
+            }
+        },
+        "(70, 2)": {
+            "problem_filename": "Problem_-2688724204476173904",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-2688724204476173904",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-2688724204476173904",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-2688724204476173904",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-2688724204476173904",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-2688724204476173904"
+            }
+        },
+        "(80, 2)": {
+            "problem_filename": "Problem_-4550862878371566383",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-4550862878371566383",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-4550862878371566383",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-4550862878371566383",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-4550862878371566383",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-4550862878371566383"
+            }
+        },
+        "(30, 3)": {
+            "problem_filename": "Problem_-3635359656237821318",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-3635359656237821318",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-3635359656237821318",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-3635359656237821318",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-3635359656237821318",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-3635359656237821318"
+            }
+        },
+        "(40, 3)": {
+            "problem_filename": "Problem_-6479462695380568769",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-6479462695380568769",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-6479462695380568769",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-6479462695380568769",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-6479462695380568769",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-6479462695380568769"
+            }
+        },
+        "(50, 3)": {
+            "problem_filename": "Problem_1764058856055425555",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_1764058856055425555",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_1764058856055425555",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_1764058856055425555",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_1764058856055425555",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_1764058856055425555"
+            }
+        },
+        "(60, 3)": {
+            "problem_filename": "Problem_-1895946462429816721",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-1895946462429816721",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-1895946462429816721",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-1895946462429816721",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-1895946462429816721",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-1895946462429816721"
+            }
+        },
+        "(70, 3)": {
+            "problem_filename": "Problem_-3042858457482786754",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_-3042858457482786754",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_-3042858457482786754",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_-3042858457482786754",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_-3042858457482786754",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_-3042858457482786754"
+            }
+        },
+        "(80, 3)": {
+            "problem_filename": "Problem_5327374399372864079",
+            "model_filenames": {
+                "VehicleRoutingBinaryMIP": "VehicleRoutingBinaryMIP_5327374399372864079",
+                "VehicleRoutingMIP": "VehicleRoutingMIP_5327374399372864079",
+                "VehicleRoutingQUBO": "VehicleRoutingQUBO_5327374399372864079",
+                "VehicleRoutingBinaryCQM": "VehicleRoutingBinaryCQM_5327374399372864079",
+                "VehicleRoutingCQM": "VehicleRoutingCQM_5327374399372864079"
+            }
+        }
+    }
+}

@@ -1,0 +1,3553 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%LanguageLevel: 3
+%%Title: case_study_objective_vrp.eps
+%%Creator: Matplotlib v3.10.9, https://matplotlib.org/
+%%CreationDate: Mon Dec 14 19:36:16 2026
+%%Orientation: portrait
+%%BoundingBox: 0 0 1512 648
+%%HiResBoundingBox: 0.000000 0.000000 1512.000000 648.000000
+%%EndComments
+%%BeginProlog
+/mpldict 9 dict def
+mpldict begin
+/_d { bind def } bind def
+/m { moveto } _d
+/l { lineto } _d
+/r { rlineto } _d
+/c { curveto } _d
+/cl { closepath } _d
+/ce { closepath eofill } _d
+/sc { setcachedevice } _d
+%!PS-Adobe-3.0 Resource-Font
+%%Creator: Converted from TrueType to Type 3 by Matplotlib.
+10 dict begin
+/FontName /DejaVuSans def
+/PaintType 0 def
+/FontMatrix [0.00048828125 0 0 0.00048828125 0 0] def
+/FontBBox [-2090 -948 3673 2524] def
+/FontType 3 def
+/Encoding [/space /parenleft /parenright /comma /zero /one /two /three /four /five /six /seven /eight /B /C /G /I /L /M /O /P /Q /R /U /V /a /b /c /d /e /g /h /i /j /k /l /m /n /o /r /s /t /u /v /bar] def
+/CharStrings 46 dict dup begin
+/.notdef 0 def
+/space{651 0 0 0 0 0 sc
+ce} _d
+/parenleft{799 0 176 -270 635 1554 sc
+635 1554 m
+546 1401 479 1249 436 1099 c
+393 949 371 797 371 643 c
+371 489 393 336 436 185 c
+480 34 546 -117 635 -270 c
+475 -270 l
+375 -113 300 41 250 192 c
+201 343 176 494 176 643 c
+176 792 201 941 250 1092 c
+299 1243 374 1397 475 1554 c
+635 1554 l
+
+ce} _d
+/parenright{799 0 164 -270 623 1554 sc
+164 1554 m
+324 1554 l
+424 1397 499 1243 548 1092 c
+598 941 623 792 623 643 c
+623 494 598 343 548 192 c
+499 41 424 -113 324 -270 c
+164 -270 l
+253 -117 319 34 362 185 c
+406 336 428 489 428 643 c
+428 797 406 949 362 1099 c
+319 1249 253 1401 164 1554 c
+
+ce} _d
+/comma{651 0 158 -238 451 254 sc
+240 254 m
+451 254 l
+451 82 l
+287 -238 l
+158 -238 l
+240 82 l
+240 254 l
+
+ce} _d
+/zero{1303 0 135 -29 1167 1520 sc
+651 1360 m
+547 1360 469 1309 416 1206 c
+364 1104 338 950 338 745 c
+338 540 364 387 416 284 c
+469 182 547 131 651 131 c
+756 131 834 182 886 284 c
+939 387 965 540 965 745 c
+965 950 939 1104 886 1206 c
+834 1309 756 1360 651 1360 c
+
+651 1520 m
+818 1520 946 1454 1034 1321 c
+1123 1189 1167 997 1167 745 c
+1167 494 1123 302 1034 169 c
+946 37 818 -29 651 -29 c
+484 -29 356 37 267 169 c
+179 302 135 494 135 745 c
+135 997 179 1189 267 1321 c
+356 1454 484 1520 651 1520 c
+
+ce} _d
+/one{1303 0 225 0 1114 1493 sc
+254 170 m
+584 170 l
+584 1309 l
+225 1237 l
+225 1421 l
+582 1493 l
+784 1493 l
+784 170 l
+1114 170 l
+1114 0 l
+254 0 l
+254 170 l
+
+ce} _d
+/two{1303 0 150 0 1098 1520 sc
+393 170 m
+1098 170 l
+1098 0 l
+150 0 l
+150 170 l
+227 249 331 356 463 489 c
+596 623 679 709 713 748 c
+778 821 823 882 848 932 c
+874 983 887 1032 887 1081 c
+887 1160 859 1225 803 1275 c
+748 1325 675 1350 586 1350 c
+523 1350 456 1339 385 1317 c
+315 1295 240 1262 160 1217 c
+160 1421 l
+241 1454 317 1478 388 1495 c
+459 1512 523 1520 582 1520 c
+737 1520 860 1481 952 1404 c
+1044 1327 1090 1223 1090 1094 c
+1090 1033 1078 974 1055 919 c
+1032 864 991 800 930 725 c
+913 706 860 650 771 557 c
+682 465 556 336 393 170 c
+
+ce} _d
+/three{1303 0 156 -29 1139 1520 sc
+831 805 m
+928 784 1003 741 1057 676 c
+1112 611 1139 530 1139 434 c
+1139 287 1088 173 987 92 c
+886 11 742 -29 555 -29 c
+492 -29 428 -23 361 -10 c
+295 2 227 20 156 45 c
+156 240 l
+212 207 273 183 340 166 c
+407 149 476 141 549 141 c
+676 141 772 166 838 216 c
+905 266 938 339 938 434 c
+938 522 907 591 845 640 c
+784 690 698 715 588 715 c
+414 715 l
+414 881 l
+596 881 l
+695 881 771 901 824 940 c
+877 980 903 1037 903 1112 c
+903 1189 876 1247 821 1288 c
+767 1329 689 1350 588 1350 c
+533 1350 473 1344 410 1332 c
+347 1320 277 1301 201 1276 c
+201 1456 l
+278 1477 349 1493 416 1504 c
+483 1515 547 1520 606 1520 c
+759 1520 881 1485 970 1415 c
+1059 1346 1104 1252 1104 1133 c
+1104 1050 1080 980 1033 923 c
+986 866 918 827 831 805 c
+
+ce} _d
+/four{1303 0 100 0 1188 1493 sc
+774 1317 m
+264 520 l
+774 520 l
+774 1317 l
+
+721 1493 m
+975 1493 l
+975 520 l
+1188 520 l
+1188 352 l
+975 352 l
+975 0 l
+774 0 l
+774 352 l
+100 352 l
+100 547 l
+721 1493 l
+
+ce} _d
+/five{1303 0 158 -29 1124 1493 sc
+221 1493 m
+1014 1493 l
+1014 1323 l
+406 1323 l
+406 957 l
+435 967 465 974 494 979 c
+523 984 553 987 582 987 c
+749 987 881 941 978 850 c
+1075 759 1124 635 1124 479 c
+1124 318 1074 193 974 104 c
+874 15 733 -29 551 -29 c
+488 -29 424 -24 359 -13 c
+294 -2 227 14 158 35 c
+158 238 l
+218 205 280 181 344 165 c
+408 149 476 141 547 141 c
+662 141 754 171 821 232 c
+888 293 922 375 922 479 c
+922 583 888 665 821 726 c
+754 787 662 817 547 817 c
+493 817 439 811 385 799 c
+332 787 277 768 221 743 c
+221 1493 l
+
+ce} _d
+/six{1303 0 143 -29 1174 1520 sc
+676 827 m
+585 827 513 796 460 734 c
+407 672 381 587 381 479 c
+381 372 407 287 460 224 c
+513 162 585 131 676 131 c
+767 131 838 162 891 224 c
+944 287 971 372 971 479 c
+971 587 944 672 891 734 c
+838 796 767 827 676 827 c
+
+1077 1460 m
+1077 1276 l
+1026 1300 975 1318 923 1331 c
+872 1344 821 1350 770 1350 c
+637 1350 535 1305 464 1215 c
+394 1125 354 989 344 807 c
+383 865 433 909 492 940 c
+551 971 617 987 688 987 c
+838 987 956 941 1043 850 c
+1130 759 1174 636 1174 479 c
+1174 326 1129 203 1038 110 c
+947 17 827 -29 676 -29 c
+503 -29 371 37 280 169 c
+189 302 143 494 143 745 c
+143 981 199 1169 311 1309 c
+423 1450 573 1520 762 1520 c
+813 1520 864 1515 915 1505 c
+967 1495 1021 1480 1077 1460 c
+
+ce} _d
+/seven{1303 0 168 0 1128 1493 sc
+168 1493 m
+1128 1493 l
+1128 1407 l
+586 0 l
+375 0 l
+885 1323 l
+168 1323 l
+168 1493 l
+
+ce} _d
+/eight{1303 0 139 -29 1163 1520 sc
+651 709 m
+555 709 479 683 424 632 c
+369 581 342 510 342 420 c
+342 330 369 259 424 208 c
+479 157 555 131 651 131 c
+747 131 823 157 878 208 c
+933 260 961 331 961 420 c
+961 510 933 581 878 632 c
+823 683 748 709 651 709 c
+
+449 795 m
+362 816 295 857 246 916 c
+198 975 174 1048 174 1133 c
+174 1252 216 1347 301 1416 c
+386 1485 503 1520 651 1520 c
+800 1520 916 1485 1001 1416 c
+1086 1347 1128 1252 1128 1133 c
+1128 1048 1104 975 1055 916 c
+1007 857 940 816 854 795 c
+951 772 1027 728 1081 662 c
+1136 596 1163 515 1163 420 c
+1163 275 1119 164 1030 87 c
+942 10 816 -29 651 -29 c
+486 -29 360 10 271 87 c
+183 164 139 275 139 420 c
+139 515 166 596 221 662 c
+276 728 352 772 449 795 c
+
+375 1114 m
+375 1037 399 976 447 933 c
+496 890 564 868 651 868 c
+738 868 805 890 854 933 c
+903 976 928 1037 928 1114 c
+928 1191 903 1252 854 1295 c
+805 1338 738 1360 651 1360 c
+564 1360 496 1338 447 1295 c
+399 1252 375 1191 375 1114 c
+
+ce} _d
+/B{1405 0 201 0 1260 1493 sc
+403 713 m
+403 166 l
+727 166 l
+836 166 916 188 968 233 c
+1021 278 1047 347 1047 440 c
+1047 533 1021 602 968 646 c
+916 691 836 713 727 713 c
+403 713 l
+
+403 1327 m
+403 877 l
+702 877 l
+801 877 874 895 922 932 c
+971 969 995 1026 995 1102 c
+995 1177 971 1234 922 1271 c
+874 1308 801 1327 702 1327 c
+403 1327 l
+
+201 1493 m
+717 1493 l
+871 1493 990 1461 1073 1397 c
+1156 1333 1198 1242 1198 1124 c
+1198 1033 1177 960 1134 906 c
+1091 852 1029 818 946 805 c
+1045 784 1122 739 1177 671 c
+1232 604 1260 519 1260 418 c
+1260 285 1215 182 1124 109 c
+1033 36 904 0 737 0 c
+201 0 l
+201 1493 l
+
+ce} _d
+/C{1430 0 115 -29 1319 1520 sc
+1319 1378 m
+1319 1165 l
+1251 1228 1178 1276 1101 1307 c
+1024 1338 943 1354 856 1354 c
+685 1354 555 1302 464 1197 c
+373 1093 328 942 328 745 c
+328 548 373 398 464 293 c
+555 189 685 137 856 137 c
+943 137 1024 153 1101 184 c
+1178 215 1251 263 1319 326 c
+1319 115 l
+1248 67 1173 31 1094 7 c
+1015 -17 932 -29 844 -29 c
+618 -29 440 40 310 178 c
+180 317 115 506 115 745 c
+115 985 180 1174 310 1312 c
+440 1451 618 1520 844 1520 c
+933 1520 1017 1508 1096 1484 c
+1175 1461 1250 1425 1319 1378 c
+
+ce} _d
+/G{1587 0 115 -29 1419 1520 sc
+1219 213 m
+1219 614 l
+889 614 l
+889 780 l
+1419 780 l
+1419 139 l
+1341 84 1255 42 1161 13 c
+1067 -15 967 -29 860 -29 c
+627 -29 444 39 312 175 c
+181 312 115 502 115 745 c
+115 989 181 1179 312 1315 c
+444 1452 627 1520 860 1520 c
+957 1520 1050 1508 1137 1484 c
+1225 1460 1306 1425 1380 1378 c
+1380 1163 l
+1305 1226 1226 1274 1142 1306 c
+1058 1338 970 1354 877 1354 c
+694 1354 557 1303 465 1201 c
+374 1099 328 947 328 745 c
+328 544 374 392 465 290 c
+557 188 694 137 877 137 c
+948 137 1012 143 1068 155 c
+1124 168 1174 187 1219 213 c
+
+ce} _d
+/I{604 0 201 0 403 1493 sc
+201 1493 m
+403 1493 l
+403 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/L{1141 0 201 0 1130 1493 sc
+201 1493 m
+403 1493 l
+403 170 l
+1130 170 l
+1130 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/M{1767 0 201 0 1567 1493 sc
+201 1493 m
+502 1493 l
+883 477 l
+1266 1493 l
+1567 1493 l
+1567 0 l
+1370 0 l
+1370 1311 l
+985 287 l
+782 287 l
+397 1311 l
+397 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/O{1612 0 115 -29 1497 1520 sc
+807 1356 m
+660 1356 544 1301 457 1192 c
+371 1083 328 934 328 745 c
+328 557 371 408 457 299 c
+544 190 660 135 807 135 c
+954 135 1070 190 1155 299 c
+1241 408 1284 557 1284 745 c
+1284 934 1241 1083 1155 1192 c
+1070 1301 954 1356 807 1356 c
+
+807 1520 m
+1016 1520 1184 1450 1309 1309 c
+1434 1169 1497 981 1497 745 c
+1497 510 1434 322 1309 181 c
+1184 41 1016 -29 807 -29 c
+597 -29 429 41 303 181 c
+178 321 115 509 115 745 c
+115 981 178 1169 303 1309 c
+429 1450 597 1520 807 1520 c
+
+ce} _d
+/P{1235 0 201 0 1165 1493 sc
+403 1327 m
+403 766 l
+657 766 l
+751 766 824 790 875 839 c
+926 888 952 957 952 1047 c
+952 1136 926 1205 875 1254 c
+824 1303 751 1327 657 1327 c
+403 1327 l
+
+201 1493 m
+657 1493 l
+824 1493 951 1455 1036 1379 c
+1122 1304 1165 1193 1165 1047 c
+1165 900 1122 788 1036 713 c
+951 638 824 600 657 600 c
+403 600 l
+403 0 l
+201 0 l
+201 1493 l
+
+ce} _d
+/Q{1612 0 115 -264 1497 1520 sc
+807 1356 m
+660 1356 544 1301 457 1192 c
+371 1083 328 934 328 745 c
+328 557 371 408 457 299 c
+544 190 660 135 807 135 c
+954 135 1070 190 1155 299 c
+1241 408 1284 557 1284 745 c
+1284 934 1241 1083 1155 1192 c
+1070 1301 954 1356 807 1356 c
+
+1090 27 m
+1356 -264 l
+1112 -264 l
+891 -25 l
+869 -26 852 -27 840 -28 c
+829 -29 818 -29 807 -29 c
+597 -29 429 41 303 181 c
+178 322 115 510 115 745 c
+115 981 178 1169 303 1309 c
+429 1450 597 1520 807 1520 c
+1016 1520 1184 1450 1309 1309 c
+1434 1169 1497 981 1497 745 c
+1497 572 1462 423 1392 300 c
+1323 177 1222 86 1090 27 c
+
+ce} _d
+/R{1423 0 201 0 1364 1493 sc
+909 700 m
+952 685 994 654 1035 606 c
+1076 558 1118 492 1159 408 c
+1364 0 l
+1147 0 l
+956 383 l
+907 483 859 549 812 582 c
+766 615 703 631 623 631 c
+403 631 l
+403 0 l
+201 0 l
+201 1493 l
+657 1493 l
+828 1493 955 1457 1039 1386 c
+1123 1315 1165 1207 1165 1063 c
+1165 969 1143 891 1099 829 c
+1056 767 992 724 909 700 c
+
+403 1327 m
+403 797 l
+657 797 l
+754 797 828 819 877 864 c
+927 909 952 976 952 1063 c
+952 1150 927 1216 877 1260 c
+828 1305 754 1327 657 1327 c
+403 1327 l
+
+ce} _d
+/U{1499 0 178 -29 1321 1493 sc
+178 1493 m
+381 1493 l
+381 586 l
+381 426 410 311 468 240 c
+526 170 620 135 750 135 c
+879 135 973 170 1031 240 c
+1089 311 1118 426 1118 586 c
+1118 1493 l
+1321 1493 l
+1321 561 l
+1321 366 1273 219 1176 120 c
+1080 21 938 -29 750 -29 c
+561 -29 419 21 322 120 c
+226 219 178 366 178 561 c
+178 1493 l
+
+ce} _d
+/V{1401 0 16 0 1384 1493 sc
+586 0 m
+16 1493 l
+227 1493 l
+700 236 l
+1174 1493 l
+1384 1493 l
+815 0 l
+586 0 l
+
+ce} _d
+/a{1255 0 123 -29 1069 1147 sc
+702 563 m
+553 563 450 546 393 512 c
+336 478 307 420 307 338 c
+307 273 328 221 371 182 c
+414 144 473 125 547 125 c
+649 125 731 161 792 233 c
+854 306 885 402 885 522 c
+885 563 l
+702 563 l
+
+1069 639 m
+1069 0 l
+885 0 l
+885 170 l
+843 102 791 52 728 19 c
+665 -13 589 -29 498 -29 c
+383 -29 292 3 224 67 c
+157 132 123 218 123 326 c
+123 452 165 547 249 611 c
+334 675 460 707 627 707 c
+885 707 l
+885 725 l
+885 810 857 875 801 921 c
+746 968 668 991 567 991 c
+503 991 441 983 380 968 c
+319 953 261 930 205 899 c
+205 1069 l
+272 1095 338 1114 401 1127 c
+464 1140 526 1147 586 1147 c
+748 1147 869 1105 949 1021 c
+1029 937 1069 810 1069 639 c
+
+ce} _d
+/b{1300 0 186 -29 1188 1556 sc
+997 559 m
+997 694 969 800 913 877 c
+858 954 781 993 684 993 c
+587 993 510 954 454 877 c
+399 800 371 694 371 559 c
+371 424 399 317 454 240 c
+510 163 587 125 684 125 c
+781 125 858 163 913 240 c
+969 317 997 424 997 559 c
+
+371 950 m
+410 1017 458 1066 517 1098 c
+576 1131 647 1147 729 1147 c
+865 1147 975 1093 1060 985 c
+1145 877 1188 735 1188 559 c
+1188 383 1145 241 1060 133 c
+975 25 865 -29 729 -29 c
+647 -29 576 -13 517 19 c
+458 52 410 101 371 168 c
+371 0 l
+186 0 l
+186 1556 l
+371 1556 l
+371 950 l
+
+ce} _d
+/c{1126 0 113 -29 999 1147 sc
+999 1077 m
+999 905 l
+947 934 895 955 842 969 c
+790 984 737 991 684 991 c
+565 991 472 953 406 877 c
+340 802 307 696 307 559 c
+307 422 340 316 406 240 c
+472 165 565 127 684 127 c
+737 127 790 134 842 148 c
+895 163 947 184 999 213 c
+999 43 l
+948 19 894 1 839 -11 c
+784 -23 726 -29 664 -29 c
+495 -29 361 24 262 130 c
+163 236 113 379 113 559 c
+113 742 163 885 263 990 c
+364 1095 501 1147 676 1147 c
+733 1147 788 1141 842 1129 c
+896 1118 948 1100 999 1077 c
+
+ce} _d
+/d{1300 0 113 -29 1114 1556 sc
+930 950 m
+930 1556 l
+1114 1556 l
+1114 0 l
+930 0 l
+930 168 l
+891 101 842 52 783 19 c
+724 -13 654 -29 571 -29 c
+436 -29 325 25 240 133 c
+155 241 113 383 113 559 c
+113 735 155 877 240 985 c
+325 1093 436 1147 571 1147 c
+654 1147 724 1131 783 1098 c
+842 1066 891 1017 930 950 c
+
+303 559 m
+303 424 331 317 386 240 c
+442 163 519 125 616 125 c
+713 125 790 163 846 240 c
+902 317 930 424 930 559 c
+930 694 902 800 846 877 c
+790 954 713 993 616 993 c
+519 993 442 954 386 877 c
+331 800 303 694 303 559 c
+
+ce} _d
+/e{1260 0 113 -29 1151 1147 sc
+1151 606 m
+1151 516 l
+305 516 l
+313 389 351 293 419 226 c
+488 160 583 127 705 127 c
+776 127 844 136 910 153 c
+977 170 1043 196 1108 231 c
+1108 57 l
+1042 29 974 8 905 -7 c
+836 -22 765 -29 694 -29 c
+515 -29 374 23 269 127 c
+165 231 113 372 113 549 c
+113 732 162 878 261 985 c
+360 1093 494 1147 662 1147 c
+813 1147 932 1098 1019 1001 c
+1107 904 1151 773 1151 606 c
+
+967 660 m
+966 761 937 841 882 901 c
+827 961 755 991 664 991 c
+561 991 479 962 417 904 c
+356 846 320 764 311 659 c
+967 660 l
+
+ce} _d
+/g{1300 0 113 -426 1114 1147 sc
+930 573 m
+930 706 902 810 847 883 c
+792 956 715 993 616 993 c
+517 993 440 956 385 883 c
+330 810 303 706 303 573 c
+303 440 330 337 385 264 c
+440 191 517 154 616 154 c
+715 154 792 191 847 264 c
+902 337 930 440 930 573 c
+
+1114 139 m
+1114 -52 1072 -193 987 -286 c
+902 -379 773 -426 598 -426 c
+533 -426 472 -421 415 -411 c
+358 -402 302 -387 248 -367 c
+248 -188 l
+302 -217 355 -239 408 -253 c
+461 -267 514 -274 569 -274 c
+690 -274 780 -242 840 -179 c
+900 -116 930 -21 930 106 c
+930 197 l
+892 131 843 82 784 49 c
+725 16 654 0 571 0 c
+434 0 323 52 239 157 c
+155 262 113 400 113 573 c
+113 746 155 885 239 990 c
+323 1095 434 1147 571 1147 c
+654 1147 725 1131 784 1098 c
+843 1065 892 1016 930 950 c
+930 1120 l
+1114 1120 l
+1114 139 l
+
+ce} _d
+/h{1298 0 186 0 1124 1556 sc
+1124 676 m
+1124 0 l
+940 0 l
+940 670 l
+940 776 919 855 878 908 c
+837 961 775 987 692 987 c
+593 987 514 955 457 892 c
+400 829 371 742 371 633 c
+371 0 l
+186 0 l
+186 1556 l
+371 1556 l
+371 946 l
+415 1013 467 1064 526 1097 c
+586 1130 655 1147 733 1147 c
+862 1147 959 1107 1025 1027 c
+1091 948 1124 831 1124 676 c
+
+ce} _d
+/i{569 0 193 0 377 1556 sc
+193 1120 m
+377 1120 l
+377 0 l
+193 0 l
+193 1120 l
+
+193 1556 m
+377 1556 l
+377 1323 l
+193 1323 l
+193 1556 l
+
+ce} _d
+/j{569 0 -37 -426 377 1556 sc
+193 1120 m
+377 1120 l
+377 -20 l
+377 -163 350 -266 295 -330 c
+241 -394 154 -426 33 -426 c
+-37 -426 l
+-37 -270 l
+12 -270 l
+82 -270 130 -254 155 -221 c
+180 -189 193 -122 193 -20 c
+193 1120 l
+
+193 1556 m
+377 1556 l
+377 1323 l
+193 1323 l
+193 1556 l
+
+ce} _d
+/k{1186 0 186 0 1180 1556 sc
+186 1556 m
+371 1556 l
+371 637 l
+920 1120 l
+1155 1120 l
+561 596 l
+1180 0 l
+940 0 l
+371 547 l
+371 0 l
+186 0 l
+186 1556 l
+
+ce} _d
+/l{569 0 193 0 377 1556 sc
+193 1556 m
+377 1556 l
+377 0 l
+193 0 l
+193 1556 l
+
+ce} _d
+/m{1995 0 186 0 1821 1147 sc
+1065 905 m
+1111 988 1166 1049 1230 1088 c
+1294 1127 1369 1147 1456 1147 c
+1573 1147 1663 1106 1726 1024 c
+1789 943 1821 827 1821 676 c
+1821 0 l
+1636 0 l
+1636 670 l
+1636 777 1617 857 1579 909 c
+1541 961 1483 987 1405 987 c
+1310 987 1234 955 1179 892 c
+1124 829 1096 742 1096 633 c
+1096 0 l
+911 0 l
+911 670 l
+911 778 892 858 854 909 c
+816 961 757 987 678 987 c
+584 987 509 955 454 891 c
+399 828 371 742 371 633 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+413 1015 463 1065 522 1098 c
+581 1131 650 1147 731 1147 c
+812 1147 881 1126 938 1085 c
+995 1044 1038 984 1065 905 c
+
+ce} _d
+/n{1298 0 186 0 1124 1147 sc
+1124 676 m
+1124 0 l
+940 0 l
+940 670 l
+940 776 919 855 878 908 c
+837 961 775 987 692 987 c
+593 987 514 955 457 892 c
+400 829 371 742 371 633 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+415 1013 467 1064 526 1097 c
+586 1130 655 1147 733 1147 c
+862 1147 959 1107 1025 1027 c
+1091 948 1124 831 1124 676 c
+
+ce} _d
+/o{1253 0 113 -29 1141 1147 sc
+627 991 m
+528 991 450 952 393 875 c
+336 798 307 693 307 559 c
+307 425 335 319 392 242 c
+449 165 528 127 627 127 c
+725 127 803 166 860 243 c
+917 320 946 426 946 559 c
+946 692 917 797 860 874 c
+803 952 725 991 627 991 c
+
+627 1147 m
+787 1147 913 1095 1004 991 c
+1095 887 1141 743 1141 559 c
+1141 376 1095 232 1004 127 c
+913 23 787 -29 627 -29 c
+466 -29 340 23 249 127 c
+158 232 113 376 113 559 c
+113 743 158 887 249 991 c
+340 1095 466 1147 627 1147 c
+
+ce} _d
+/r{842 0 186 0 842 1147 sc
+842 948 m
+821 960 799 969 774 974 c
+750 980 723 983 694 983 c
+590 983 510 949 454 881 c
+399 814 371 717 371 590 c
+371 0 l
+186 0 l
+186 1120 l
+371 1120 l
+371 946 l
+410 1014 460 1064 522 1097 c
+584 1130 659 1147 748 1147 c
+761 1147 775 1146 790 1144 c
+805 1143 822 1140 841 1137 c
+842 948 l
+
+ce} _d
+/s{1067 0 111 -29 967 1147 sc
+907 1087 m
+907 913 l
+855 940 801 960 745 973 c
+689 986 631 993 571 993 c
+480 993 411 979 365 951 c
+320 923 297 881 297 825 c
+297 782 313 749 346 724 c
+379 700 444 677 543 655 c
+606 641 l
+737 613 829 573 884 522 c
+939 471 967 400 967 309 c
+967 205 926 123 843 62 c
+761 1 648 -29 504 -29 c
+444 -29 381 -23 316 -11 c
+251 0 183 18 111 41 c
+111 231 l
+179 196 246 169 312 151 c
+378 134 443 125 508 125 c
+595 125 661 140 708 169 c
+755 199 778 241 778 295 c
+778 345 761 383 727 410 c
+694 437 620 462 506 487 c
+442 502 l
+328 526 246 563 195 612 c
+144 662 119 730 119 817 c
+119 922 156 1004 231 1061 c
+306 1118 412 1147 549 1147 c
+617 1147 681 1142 741 1132 c
+801 1122 856 1107 907 1087 c
+
+ce} _d
+/t{803 0 55 0 754 1438 sc
+375 1438 m
+375 1120 l
+754 1120 l
+754 977 l
+375 977 l
+375 369 l
+375 278 387 219 412 193 c
+437 167 488 154 565 154 c
+754 154 l
+754 0 l
+565 0 l
+423 0 325 26 271 79 c
+217 132 190 229 190 369 c
+190 977 l
+55 977 l
+55 1120 l
+190 1120 l
+190 1438 l
+375 1438 l
+
+ce} _d
+/u{1298 0 174 -29 1112 1147 sc
+174 442 m
+174 1120 l
+358 1120 l
+358 449 l
+358 343 379 263 420 210 c
+461 157 523 131 606 131 c
+705 131 784 163 841 226 c
+899 289 928 376 928 485 c
+928 1120 l
+1112 1120 l
+1112 0 l
+928 0 l
+928 172 l
+883 104 831 53 772 20 c
+713 -13 645 -29 567 -29 c
+438 -29 341 11 274 91 c
+207 171 174 288 174 442 c
+
+637 1147 m
+637 1147 l
+
+ce} _d
+/v{1212 0 61 0 1151 1120 sc
+61 1120 m
+256 1120 l
+606 180 l
+956 1120 l
+1151 1120 l
+731 0 l
+481 0 l
+61 1120 l
+
+ce} _d
+/bar{690 0 260 -483 430 1565 sc
+430 1565 m
+430 -483 l
+260 -483 l
+260 1565 l
+430 1565 l
+
+ce} _d
+end readonly def
+
+/BuildGlyph {
+ exch begin
+ CharStrings exch
+ 2 copy known not {pop /.notdef} if
+ true 3 1 roll get exec
+ end
+} _d
+
+/BuildChar {
+ 1 index /Encoding get exch get
+ 1 index /BuildGlyph get exec
+} _d
+
+FontName currentdict end definefont pop
+end
+%%EndProlog
+mpldict begin
+0 0 translate
+0 0 1512 648 rectclip
+gsave
+0 0 m
+1512 0 l
+1512 648 l
+0 648 l
+cl
+1 setgray
+fill
+grestore
+gsave
+78.14 129.44 m
+1501.2 129.44 l
+1501.2 593.44 l
+78.14 593.44 l
+cl
+1 setgray
+fill
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+107.787083 191.860945 m
+107.787083 189.044837 l
+167.08125 183.825584 l
+226.375417 191.414017 l
+285.669583 190.555829 l
+344.96375 211.773269 l
+404.257917 225.512387 l
+463.552083 214.576983 l
+522.84625 217.457333 l
+582.140417 261.708753 l
+641.434583 254.682458 l
+700.72875 240.889202 l
+760.022917 250.361763 l
+819.317083 277.857784 l
+878.61125 279.895363 l
+937.905417 289.281566 l
+997.199583 273.708646 l
+1056.49375 327.288512 l
+1115.787917 329.879664 l
+1175.082083 337.375954 l
+1234.37625 346.900851 l
+1293.670417 360.784072 l
+1352.964583 364.481519 l
+1412.25875 364.699876 l
+1471.552917 349.681751 l
+1471.552917 372.591461 l
+1471.552917 372.591461 l
+1412.25875 372.949222 l
+1352.964583 368.554909 l
+1293.670417 371.580956 l
+1234.37625 349.010624 l
+1175.082083 339.046643 l
+1115.787917 341.576938 l
+1056.49375 341.340779 l
+997.199583 297.864644 l
+937.905417 309.398941 l
+878.61125 281.882946 l
+819.317083 299.488692 l
+760.022917 259.004121 l
+700.72875 248.433697 l
+641.434583 261.974135 l
+582.140417 265.937357 l
+522.84625 225.492128 l
+463.552083 221.611577 l
+404.257917 227.666781 l
+344.96375 223.26995 l
+285.669583 193.812641 l
+226.375417 194.874728 l
+167.08125 187.152044 l
+107.787083 191.860945 l
+cl
+
+0.678 0.384 0.545 setrgbcolor
+fill
+grestore
+} bind def
+0 0 o
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+117.669444 160.031264 m
+117.669444 158.547782 l
+176.963611 154.843409 l
+236.257778 162.037879 l
+295.551944 155.837237 l
+354.846111 168.030282 l
+414.140278 174.688757 l
+473.434444 166.103198 l
+532.728611 174.358321 l
+592.022778 189.994524 l
+651.316944 181.284054 l
+710.611111 176.567281 l
+769.905278 189.479142 l
+829.199444 196.905845 l
+888.493611 188.969863 l
+947.787778 220.668202 l
+1007.081944 204.437951 l
+1066.376111 229.248237 l
+1125.670278 216.840941 l
+1184.964444 227.767116 l
+1244.258611 233.229904 l
+1303.552778 227.970014 l
+1362.846944 229.905628 l
+1422.141111 228.498741 l
+1481.435278 218.63054 l
+1481.435278 220.073497 l
+1481.435278 220.073497 l
+1422.141111 231.833415 l
+1362.846944 238.887083 l
+1303.552778 232.559315 l
+1244.258611 246.270843 l
+1184.964444 234.311534 l
+1125.670278 219.584663 l
+1066.376111 236.386119 l
+1007.081944 208.430912 l
+947.787778 235.720154 l
+888.493611 199.996078 l
+829.199444 205.774742 l
+769.905278 192.918121 l
+710.611111 183.675985 l
+651.316944 186.257484 l
+592.022778 191.519718 l
+532.728611 178.690923 l
+473.434444 172.170487 l
+414.140278 177.690239 l
+354.846111 177.118763 l
+295.551944 158.304197 l
+236.257778 163.470236 l
+176.963611 157.522502 l
+117.669444 160.031264 l
+cl
+
+0.102 0.659 0.502 setrgbcolor
+fill
+grestore
+} bind def
+0 0 o
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+127.551806 178.778026 m
+127.551806 167.573147 l
+186.845972 168.53633 l
+246.140139 176.65505 l
+305.434306 165.924877 l
+364.728472 242.927213 l
+424.022639 210.456061 l
+483.316806 191.521599 l
+542.610972 179.394436 l
+601.905139 254.638009 l
+661.199306 267.054071 l
+720.493472 198.215654 l
+779.787639 239.194906 l
+839.081806 367.639318 l
+898.375972 355.331991 l
+957.670139 379.608398 l
+1016.964306 364.900099 l
+1076.258472 386.367804 l
+1135.552639 406.475836 l
+1194.846806 408.691464 l
+1254.140972 448.293424 l
+1313.435139 448.627526 l
+1372.729306 437.779087 l
+1432.023472 469.082419 l
+1491.317639 443.04848 l
+1491.317639 459.317279 l
+1491.317639 459.317279 l
+1432.023472 482.957477 l
+1372.729306 496.601224 l
+1313.435139 468.115936 l
+1254.140972 480.666298 l
+1194.846806 467.077566 l
+1135.552639 439.915218 l
+1076.258472 417.128743 l
+1016.964306 382.541211 l
+957.670139 388.887629 l
+898.375972 357.183716 l
+839.081806 394.547906 l
+779.787639 331.817482 l
+720.493472 247.433611 l
+661.199306 294.557367 l
+601.905139 309.858483 l
+542.610972 245.329823 l
+483.316806 264.555977 l
+424.022639 233.08807 l
+364.728472 259.429486 l
+305.434306 196.241019 l
+246.140139 205.738337 l
+186.845972 185.499947 l
+127.551806 178.778026 l
+cl
+
+0.212 0.863 0.463 setrgbcolor
+fill
+grestore
+} bind def
+0 0 o
+grestore
+0.8 setlinewidth
+1 setlinejoin
+0 setlinecap
+[] 0 setdash
+0 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+107.787 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+114.686 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /three glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+167.081 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+173.98 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /three glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+226.375 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+233.274 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /three glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+285.67 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+292.568 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /three glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+344.964 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+351.862 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /four glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+404.258 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+411.156 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /four glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+463.552 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+470.451 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /four glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+522.846 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+529.745 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /four glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+582.14 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+589.039 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /five glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+641.435 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+648.333 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /five glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+700.729 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+707.627 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /five glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+760.023 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+766.921 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /five glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+819.317 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+826.216 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /six glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+878.611 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+885.51 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /six glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+937.905 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+944.804 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /six glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+997.2 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1004.1 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /six glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1056.49 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1063.39 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /seven glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1115.79 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1122.69 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /seven glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1175.08 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1181.98 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /seven glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1234.38 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1241.27 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /seven glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1293.67 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1300.57 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /eight glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /zero glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1352.96 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1359.86 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /eight glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /one glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1412.26 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1419.16 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /eight glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /two glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 0 m
+0 -3.5 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+1471.55 129.44 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+1478.45 39.315 translate
+90 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /eight glyphshow
+25.6592 0 m /zero glyphshow
+41.5649 0 m /comma glyphshow
+49.5117 0 m /space glyphshow
+57.4585 0 m /three glyphshow
+73.3643 0 m /parenright glyphshow
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+736.709 16.315 translate
+0 rotate
+0 0 m /i glyphshow
+6.9458 0 m /n glyphshow
+22.7905 0 m /s glyphshow
+35.8154 0 m /t glyphshow
+45.6177 0 m /a glyphshow
+60.9375 0 m /n glyphshow
+76.7822 0 m /c glyphshow
+90.5273 0 m /e glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+78.14 199.61 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+39.3275 190.11 translate
+0 rotate
+0 0 m /one glyphshow
+15.9058 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+78.14 291.398 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+39.3275 281.898 translate
+0 rotate
+0 0 m /two glyphshow
+15.9058 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+78.14 383.186 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+39.3275 373.686 translate
+0 rotate
+0 0 m /three glyphshow
+15.9058 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+78.14 474.973 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+39.3275 465.473 translate
+0 rotate
+0 0 m /four glyphshow
+15.9058 0 m /zero glyphshow
+grestore
+gsave
+/o {
+gsave
+newpath
+translate
+0.8 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+-0 0 m
+-3.5 0 l
+
+gsave
+0 setgray
+fill
+grestore
+stroke
+grestore
+} bind def
+78.14 566.761 o
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+39.3275 557.261 translate
+0 rotate
+0 0 m /five glyphshow
+15.9058 0 m /zero glyphshow
+grestore
+/DejaVuSans 25.000 selectfont
+gsave
+
+30.1244 266.229 translate
+90 rotate
+0 0 m /o glyphshow
+15.2954 0 m /b glyphshow
+31.1646 0 m /j glyphshow
+38.1104 0 m /e glyphshow
+53.4912 0 m /c glyphshow
+67.2363 0 m /t glyphshow
+77.0386 0 m /i glyphshow
+83.9844 0 m /v glyphshow
+98.7793 0 m /e glyphshow
+114.16 0 m /space glyphshow
+122.107 0 m /v glyphshow
+136.902 0 m /a glyphshow
+152.222 0 m /l glyphshow
+159.167 0 m /u glyphshow
+175.012 0 m /e glyphshow
+grestore
+1.2 setlinewidth
+2 setlinecap
+0.847 0.431 0.102 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+88.022361 167.931622 m
+147.316528 171.522884 l
+206.610694 165.83962 l
+265.904861 160.321613 l
+325.199028 180.382139 l
+384.493194 193.514719 l
+443.787361 167.047978 l
+503.081528 184.555477 l
+562.375694 265.156192 l
+621.669861 234.903622 l
+680.964028 208.261881 l
+740.258194 212.67879 l
+799.552361 331.647648 l
+858.846528 394.054945 l
+918.140694 391.869061 l
+977.434861 398.485954 l
+1036.729028 447.771839 l
+1096.023194 454.844328 l
+1155.317361 481.961504 l
+1214.611528 477.448382 l
+1273.905694 572.349091 l
+1333.199861 516.557339 l
+1392.494028 501.771778 l
+1451.788194 483.718727 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinecap
+1 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -7.071068 m
+1.875269 -7.071068 3.673985 -6.326016 5 -5 c
+6.326016 -3.673985 7.071068 -1.875269 7.071068 0 c
+7.071068 1.875269 6.326016 3.673985 5 5 c
+3.673985 6.326016 1.875269 7.071068 0 7.071068 c
+-1.875269 7.071068 -3.673985 6.326016 -5 5 c
+-6.326016 3.673985 -7.071068 1.875269 -7.071068 0 c
+-7.071068 -1.875269 -6.326016 -3.673985 -5 -5 c
+-3.673985 -6.326016 -1.875269 -7.071068 0 -7.071068 c
+cl
+
+gsave
+0.847 0.431 0.102 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+88.0224 167.932 o
+147.317 171.523 o
+206.611 165.84 o
+265.905 160.322 o
+325.199 180.382 o
+384.493 193.515 o
+443.787 167.048 o
+503.082 184.555 o
+562.376 265.156 o
+621.67 234.904 o
+680.964 208.262 o
+740.258 212.679 o
+799.552 331.648 o
+858.847 394.055 o
+918.141 391.869 o
+977.435 398.486 o
+1036.73 447.772 o
+1096.02 454.844 o
+1155.32 481.962 o
+1214.61 477.448 o
+1273.91 572.349 o
+1333.2 516.557 o
+1392.49 501.772 o
+1451.79 483.719 o
+grestore
+1.2 setlinewidth
+2 setlinecap
+0.914 0.663 0.102 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+97.904722 156.168608 m
+157.198889 154.843409 l
+216.493056 161.059389 l
+275.787222 154.857005 l
+335.081389 163.898632 l
+394.375556 167.86021 l
+453.669722 161.643583 l
+512.963889 160.630659 l
+572.258056 178.331318 l
+631.552222 175.956969 l
+690.846389 167.568057 l
+750.140556 176.209784 l
+809.434722 175.201304 l
+868.728889 176.723705 l
+928.023056 185.806039 l
+987.317222 182.27205 l
+1046.611389 201.121223 l
+1105.905556 190.289384 l
+1165.199722 195.186854 l
+1224.493889 206.86865 l
+1283.788056 195.616445 l
+1343.082222 209.280043 l
+1402.376389 200.42682 l
+1461.670556 191.079065 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+-7.071068 -7.071068 m
+7.071068 -7.071068 l
+7.071068 7.071068 l
+-7.071068 7.071068 l
+cl
+
+gsave
+0.914 0.663 0.102 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+97.9047 156.169 o
+157.199 154.843 o
+216.493 161.059 o
+275.787 154.857 o
+335.081 163.899 o
+394.376 167.86 o
+453.67 161.644 o
+512.964 160.631 o
+572.258 178.331 o
+631.552 175.957 o
+690.846 167.568 o
+750.141 176.21 o
+809.435 175.201 o
+868.729 176.724 o
+928.023 185.806 o
+987.317 182.272 o
+1046.61 201.121 o
+1105.91 190.289 o
+1165.2 195.187 o
+1224.49 206.869 o
+1283.79 195.616 o
+1343.08 209.28 o
+1402.38 200.427 o
+1461.67 191.079 o
+grestore
+1.02 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.678 0.384 0.545 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+107.787083 189.044837 m
+167.08125 183.825584 l
+226.375417 191.414017 l
+285.669583 190.555829 l
+344.96375 211.773269 l
+404.257917 225.512387 l
+463.552083 214.576983 l
+522.84625 217.457333 l
+582.140417 261.708753 l
+641.434583 254.682458 l
+700.72875 240.889202 l
+760.022917 250.361763 l
+819.317083 277.857784 l
+878.61125 279.895363 l
+937.905417 289.281566 l
+997.199583 273.708646 l
+1056.49375 327.288512 l
+1115.787917 329.879664 l
+1175.082083 337.375954 l
+1234.37625 346.900851 l
+1293.670417 360.784072 l
+1352.964583 364.481519 l
+1412.25875 364.699876 l
+1471.552917 349.681751 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+107.787083 191.860945 m
+167.08125 187.152044 l
+226.375417 194.874728 l
+285.669583 193.812641 l
+344.96375 223.26995 l
+404.257917 227.666781 l
+463.552083 221.611577 l
+522.84625 225.492128 l
+582.140417 265.937357 l
+641.434583 261.974135 l
+700.72875 248.433697 l
+760.022917 259.004121 l
+819.317083 299.488692 l
+878.61125 281.882946 l
+937.905417 309.398941 l
+997.199583 297.864644 l
+1056.49375 341.340779 l
+1115.787917 341.576938 l
+1175.082083 339.046643 l
+1234.37625 349.010624 l
+1293.670417 371.580956 l
+1352.964583 368.554909 l
+1412.25875 372.949222 l
+1471.552917 372.591461 l
+stroke
+grestore
+1.2 setlinewidth
+gsave
+78.14 129.44 1423.06 464 rectclip
+107.787083 190.884035 m
+167.08125 185.360126 l
+226.375417 192.668147 l
+285.669583 191.94965 l
+344.96375 218.725689 l
+404.257917 226.582574 l
+463.552083 217.923265 l
+522.84625 222.155395 l
+582.140417 263.383123 l
+641.434583 258.346372 l
+700.72875 245.362036 l
+760.022917 255.698708 l
+819.317083 289.734029 l
+878.61125 280.93798 l
+937.905417 298.280065 l
+997.199583 287.360855 l
+1056.49375 335.469503 l
+1115.787917 334.385456 l
+1175.082083 338.315689 l
+1234.37625 348.152367 l
+1293.670417 366.848428 l
+1352.964583 367.029922 l
+1412.25875 367.79737 l
+1471.552917 358.875286 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+0 7.071068 m
+-7.071068 -7.071068 l
+7.071068 -7.071068 l
+cl
+
+gsave
+0.678 0.384 0.545 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+107.787 190.884 o
+167.081 185.36 o
+226.375 192.668 o
+285.67 191.95 o
+344.964 218.726 o
+404.258 226.583 o
+463.552 217.923 o
+522.846 222.155 o
+582.14 263.383 o
+641.435 258.346 o
+700.729 245.362 o
+760.023 255.699 o
+819.317 289.734 o
+878.611 280.938 o
+937.905 298.28 o
+997.2 287.361 o
+1056.49 335.47 o
+1115.79 334.385 o
+1175.08 338.316 o
+1234.38 348.152 o
+1293.67 366.848 o
+1352.96 367.03 o
+1412.26 367.797 o
+1471.55 358.875 o
+grestore
+1.02 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.102 0.659 0.502 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+117.669444 158.547782 m
+176.963611 154.843409 l
+236.257778 162.037879 l
+295.551944 155.837237 l
+354.846111 168.030282 l
+414.140278 174.688757 l
+473.434444 166.103198 l
+532.728611 174.358321 l
+592.022778 189.994524 l
+651.316944 181.284054 l
+710.611111 176.567281 l
+769.905278 189.479142 l
+829.199444 196.905845 l
+888.493611 188.969863 l
+947.787778 220.668202 l
+1007.081944 204.437951 l
+1066.376111 229.248237 l
+1125.670278 216.840941 l
+1184.964444 227.767116 l
+1244.258611 233.229904 l
+1303.552778 227.970014 l
+1362.846944 229.905628 l
+1422.141111 228.498741 l
+1481.435278 218.63054 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+117.669444 160.031264 m
+176.963611 157.522502 l
+236.257778 163.470236 l
+295.551944 158.304197 l
+354.846111 177.118763 l
+414.140278 177.690239 l
+473.434444 172.170487 l
+532.728611 178.690923 l
+592.022778 191.519718 l
+651.316944 186.257484 l
+710.611111 183.675985 l
+769.905278 192.918121 l
+829.199444 205.774742 l
+888.493611 199.996078 l
+947.787778 235.720154 l
+1007.081944 208.430912 l
+1066.376111 236.386119 l
+1125.670278 219.584663 l
+1184.964444 234.311534 l
+1244.258611 246.270843 l
+1303.552778 232.559315 l
+1362.846944 238.887083 l
+1422.141111 231.833415 l
+1481.435278 220.073497 l
+stroke
+grestore
+1.2 setlinewidth
+gsave
+78.14 129.44 1423.06 464 rectclip
+117.669444 159.29493 m
+176.963611 156.217844 l
+236.257778 162.922605 l
+295.551944 156.95788 l
+354.846111 172.783898 l
+414.140278 175.857924 l
+473.434444 169.147058 l
+532.728611 176.031978 l
+592.022778 190.917998 l
+651.316944 183.09148 l
+710.611111 179.284315 l
+769.905278 191.2664 l
+829.199444 201.642949 l
+888.493611 193.701314 l
+947.787778 227.320269 l
+1007.081944 207.07734 l
+1066.376111 232.795748 l
+1125.670278 218.496372 l
+1184.964444 230.097857 l
+1244.258611 240.28257 l
+1303.552778 230.566783 l
+1362.846944 233.131649 l
+1422.141111 229.948662 l
+1481.435278 219.308282 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+0 -10 m
+10 0 l
+0 10 l
+-10 0 l
+cl
+
+gsave
+0.102 0.659 0.502 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+117.669 159.295 o
+176.964 156.218 o
+236.258 162.923 o
+295.552 156.958 o
+354.846 172.784 o
+414.14 175.858 o
+473.434 169.147 o
+532.729 176.032 o
+592.023 190.918 o
+651.317 183.091 o
+710.611 179.284 o
+769.905 191.266 o
+829.199 201.643 o
+888.494 193.701 o
+947.788 227.32 o
+1007.08 207.077 o
+1066.38 232.796 o
+1125.67 218.496 o
+1184.96 230.098 o
+1244.26 240.283 o
+1303.55 230.567 o
+1362.85 233.132 o
+1422.14 229.949 o
+1481.44 219.308 o
+grestore
+1.02 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.212 0.863 0.463 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+127.551806 167.573147 m
+186.845972 168.53633 l
+246.140139 176.65505 l
+305.434306 165.924877 l
+364.728472 242.927213 l
+424.022639 210.456061 l
+483.316806 191.521599 l
+542.610972 179.394436 l
+601.905139 254.638009 l
+661.199306 267.054071 l
+720.493472 198.215654 l
+779.787639 239.194906 l
+839.081806 367.639318 l
+898.375972 355.331991 l
+957.670139 379.608398 l
+1016.964306 364.900099 l
+1076.258472 386.367804 l
+1135.552639 406.475836 l
+1194.846806 408.691464 l
+1254.140972 448.293424 l
+1313.435139 448.627526 l
+1372.729306 437.779087 l
+1432.023472 469.082419 l
+1491.317639 443.04848 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+127.551806 178.778026 m
+186.845972 185.499947 l
+246.140139 205.738337 l
+305.434306 196.241019 l
+364.728472 259.429486 l
+424.022639 233.08807 l
+483.316806 264.555977 l
+542.610972 245.329823 l
+601.905139 309.858483 l
+661.199306 294.557367 l
+720.493472 247.433611 l
+779.787639 331.817482 l
+839.081806 394.547906 l
+898.375972 357.183716 l
+957.670139 388.887629 l
+1016.964306 382.541211 l
+1076.258472 417.128743 l
+1135.552639 439.915218 l
+1194.846806 467.077566 l
+1254.140972 480.666298 l
+1313.435139 468.115936 l
+1372.729306 496.601224 l
+1432.023472 482.957477 l
+1491.317639 459.317279 l
+stroke
+grestore
+1.2 setlinewidth
+gsave
+78.14 129.44 1423.06 464 rectclip
+127.551806 172.15077 m
+186.845972 174.801379 l
+246.140139 186.500284 l
+305.434306 184.809177 l
+364.728472 249.943944 l
+424.022639 223.270535 l
+483.316806 216.046863 l
+542.610972 208.940037 l
+601.905139 290.531095 l
+661.199306 279.806614 l
+720.493472 216.723086 l
+779.787639 271.346264 l
+839.081806 377.649849 l
+898.375972 356.005239 l
+957.670139 382.80159 l
+1016.964306 376.204585 l
+1076.258472 403.502364 l
+1135.552639 421.910911 l
+1194.846806 436.652088 l
+1254.140972 460.722605 l
+1313.435139 459.187711 l
+1372.729306 467.523175 l
+1432.023472 478.060374 l
+1491.317639 452.603083 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+-2.357023 -7.071068 m
+2.357023 -7.071068 l
+2.357023 -2.357023 l
+7.071068 -2.357023 l
+7.071068 2.357023 l
+2.357023 2.357023 l
+2.357023 7.071068 l
+-2.357023 7.071068 l
+-2.357023 2.357023 l
+-7.071068 2.357023 l
+-7.071068 -2.357023 l
+-2.357023 -2.357023 l
+cl
+
+gsave
+0.212 0.863 0.463 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+127.552 172.151 o
+186.846 174.801 o
+246.14 186.5 o
+305.434 184.809 o
+364.728 249.944 o
+424.023 223.271 o
+483.317 216.047 o
+542.611 208.94 o
+601.905 290.531 o
+661.199 279.807 o
+720.493 216.723 o
+779.788 271.346 o
+839.082 377.65 o
+898.376 356.005 o
+957.67 382.802 o
+1016.96 376.205 o
+1076.26 403.502 o
+1135.55 421.911 o
+1194.85 436.652 o
+1254.14 460.723 o
+1313.44 459.188 o
+1372.73 467.523 o
+1432.02 478.06 o
+1491.32 452.603 o
+grestore
+2 setlinewidth
+1 setlinejoin
+0.914 0.663 0.102 setrgbcolor
+gsave
+78.14 129.44 1423.06 464 rectclip
+78.14 152.586204 m
+137.434167 152.586204 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+137.434167 152.853556 m
+196.728333 152.853556 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+196.728333 153.334394 m
+256.0225 153.334394 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+256.0225 150.530909 m
+315.316667 150.530909 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+315.316667 155.496225 m
+374.610833 155.496225 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+374.610833 159.181407 m
+433.905 159.181407 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+433.905 155.824796 m
+493.199167 155.824796 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+493.199167 152.70374 m
+552.493333 152.70374 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+552.493333 161.375441 m
+611.7875 161.375441 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+611.7875 159.542695 m
+671.081667 159.542695 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+671.081667 155.798655 m
+730.375833 155.798655 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+730.375833 159.31749 m
+789.67 159.31749 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+789.67 168.365997 m
+848.964167 168.365997 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+848.964167 163.469213 m
+908.258333 163.469213 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+908.258333 171.135537 m
+967.5525 171.135537 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+967.5525 164.01604 m
+1026.846667 164.01604 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1026.846667 166.69421 m
+1086.140833 166.69421 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1086.140833 173.95976 m
+1145.435 173.95976 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1145.435 171.419446 m
+1204.729167 171.419446 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1204.729167 176.47652 m
+1264.023333 176.47652 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1264.023333 175.215842 m
+1323.3175 175.215842 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1323.3175 174.943774 m
+1382.611667 174.943774 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1382.611667 178.273166 m
+1441.905833 178.273166 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1441.905833 173.109845 m
+1501.2 173.109845 l
+stroke
+grestore
+1.5 setlinewidth
+2 setlinecap
+0.753 setgray
+gsave
+78.14 129.44 1423.06 464 rectclip
+137.434167 129.44 m
+137.434167 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+196.728333 129.44 m
+196.728333 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+256.0225 129.44 m
+256.0225 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+315.316667 129.44 m
+315.316667 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+374.610833 129.44 m
+374.610833 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+433.905 129.44 m
+433.905 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+493.199167 129.44 m
+493.199167 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+552.493333 129.44 m
+552.493333 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+611.7875 129.44 m
+611.7875 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+671.081667 129.44 m
+671.081667 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+730.375833 129.44 m
+730.375833 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+789.67 129.44 m
+789.67 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+848.964167 129.44 m
+848.964167 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+908.258333 129.44 m
+908.258333 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+967.5525 129.44 m
+967.5525 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1026.846667 129.44 m
+1026.846667 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1086.140833 129.44 m
+1086.140833 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1145.435 129.44 m
+1145.435 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1204.729167 129.44 m
+1204.729167 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1264.023333 129.44 m
+1264.023333 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1323.3175 129.44 m
+1323.3175 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1382.611667 129.44 m
+1382.611667 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 1423.06 464 rectclip
+1441.905833 129.44 m
+1441.905833 593.44 l
+stroke
+grestore
+0.8 setlinewidth
+0 setlinejoin
+0.502 setgray
+gsave
+78.14 129.44 m
+78.14 593.44 l
+stroke
+grestore
+gsave
+78.14 129.44 m
+1501.2 129.44 l
+stroke
+grestore
+0 setgray
+/DejaVuSans 30.000 selectfont
+gsave
+
+505.115 613.44 translate
+0 rotate
+0 0 m /V glyphshow
+18.1475 0 m /e glyphshow
+36.6045 0 m /h glyphshow
+55.6182 0 m /i glyphshow
+63.9531 0 m /c glyphshow
+80.4473 0 m /l glyphshow
+88.7822 0 m /e glyphshow
+107.239 0 m /space glyphshow
+116.775 0 m /r glyphshow
+128.484 0 m /o glyphshow
+146.839 0 m /u glyphshow
+165.853 0 m /t glyphshow
+177.615 0 m /i glyphshow
+185.95 0 m /n glyphshow
+204.964 0 m /g glyphshow
+224.007 0 m /space glyphshow
+233.543 0 m /b glyphshow
+252.586 0 m /e glyphshow
+271.043 0 m /n glyphshow
+290.057 0 m /c glyphshow
+306.551 0 m /h glyphshow
+325.564 0 m /m glyphshow
+354.788 0 m /a glyphshow
+373.172 0 m /r glyphshow
+385.506 0 m /k glyphshow
+402.879 0 m /space glyphshow
+412.415 0 m /bar glyphshow
+422.522 0 m /space glyphshow
+432.059 0 m /o glyphshow
+450.413 0 m /b glyphshow
+469.456 0 m /j glyphshow
+477.791 0 m /e glyphshow
+496.248 0 m /c glyphshow
+512.742 0 m /t glyphshow
+524.505 0 m /i glyphshow
+532.84 0 m /v glyphshow
+550.594 0 m /e glyphshow
+grestore
+1 setlinewidth
+0 setlinecap
+0.8 setgray
+gsave
+93.14 355.72125 m
+444.015 355.72125 l
+447.348333 355.72125 449.015 357.387917 449.015 360.72125 c
+449.015 578.44 l
+449.015 581.773333 447.348333 583.44 444.015 583.44 c
+93.14 583.44 l
+89.806667 583.44 88.14 581.773333 88.14 578.44 c
+88.14 360.72125 l
+88.14 357.387917 89.806667 355.72125 93.14 355.72125 c
+cl
+gsave
+1 setgray
+fill
+grestore
+stroke
+grestore
+1.2 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.847 0.431 0.102 setrgbcolor
+gsave
+98.14 563.19 m
+123.14 563.19 l
+148.14 563.19 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinecap
+1 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+1 setlinejoin
+
+0 setlinecap
+
+0 -7.071068 m
+1.875269 -7.071068 3.673985 -6.326016 5 -5 c
+6.326016 -3.673985 7.071068 -1.875269 7.071068 0 c
+7.071068 1.875269 6.326016 3.673985 5 5 c
+3.673985 6.326016 1.875269 7.071068 0 7.071068 c
+-1.875269 7.071068 -3.673985 6.326016 -5 5 c
+-6.326016 3.673985 -7.071068 1.875269 -7.071068 0 c
+-7.071068 -1.875269 -6.326016 -3.673985 -5 -5 c
+-3.673985 -6.326016 -1.875269 -7.071068 0 -7.071068 c
+cl
+
+gsave
+0.847 0.431 0.102 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+123.14 563.19 o
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 554.44 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /G glyphshow
+29.126 0 m /R glyphshow
+46.4966 0 m /B glyphshow
+63.6475 0 m /comma glyphshow
+71.5942 0 m /space glyphshow
+79.541 0 m /V glyphshow
+96.6431 0 m /R glyphshow
+114.014 0 m /P glyphshow
+129.089 0 m /M glyphshow
+150.659 0 m /I glyphshow
+158.032 0 m /P glyphshow
+173.108 0 m /B glyphshow
+190.259 0 m /parenright glyphshow
+grestore
+1.2 setlinewidth
+2 setlinecap
+0.914 0.663 0.102 setrgbcolor
+gsave
+98.14 526.486875 m
+123.14 526.486875 l
+148.14 526.486875 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+-7.071068 -7.071068 m
+7.071068 -7.071068 l
+7.071068 7.071068 l
+-7.071068 7.071068 l
+cl
+
+gsave
+0.914 0.663 0.102 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+123.14 526.487 o
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 517.737 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /G glyphshow
+29.126 0 m /R glyphshow
+46.4966 0 m /B glyphshow
+63.6475 0 m /comma glyphshow
+71.5942 0 m /space glyphshow
+79.541 0 m /V glyphshow
+96.6431 0 m /R glyphshow
+114.014 0 m /P glyphshow
+129.089 0 m /M glyphshow
+150.659 0 m /I glyphshow
+158.032 0 m /P glyphshow
+173.108 0 m /parenright glyphshow
+grestore
+1.2 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.678 0.384 0.545 setrgbcolor
+gsave
+98.14 489.78375 m
+123.14 489.78375 l
+148.14 489.78375 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+0 7.071068 m
+-7.071068 -7.071068 l
+7.071068 -7.071068 l
+cl
+
+gsave
+0.678 0.384 0.545 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+123.14 489.784 o
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 481.034 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /L glyphshow
+23.6816 0 m /B glyphshow
+40.8325 0 m /Q glyphshow
+60.5103 0 m /M glyphshow
+82.0801 0 m /comma glyphshow
+90.0269 0 m /space glyphshow
+97.9736 0 m /V glyphshow
+115.076 0 m /R glyphshow
+132.446 0 m /P glyphshow
+147.522 0 m /Q glyphshow
+167.2 0 m /U glyphshow
+185.498 0 m /B glyphshow
+202.149 0 m /O glyphshow
+221.827 0 m /parenright glyphshow
+grestore
+1.2 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.102 0.659 0.502 setrgbcolor
+gsave
+98.14 453.080625 m
+123.14 453.080625 l
+148.14 453.080625 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+0 -10 m
+10 0 l
+0 10 l
+-10 0 l
+cl
+
+gsave
+0.102 0.659 0.502 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+123.14 453.081 o
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 444.331 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /L glyphshow
+23.6816 0 m /C glyphshow
+41.1377 0 m /Q glyphshow
+60.8154 0 m /M glyphshow
+82.3853 0 m /comma glyphshow
+90.332 0 m /space glyphshow
+98.2788 0 m /V glyphshow
+115.381 0 m /R glyphshow
+132.751 0 m /P glyphshow
+147.827 0 m /C glyphshow
+165.283 0 m /Q glyphshow
+184.961 0 m /M glyphshow
+206.531 0 m /B glyphshow
+223.682 0 m /parenright glyphshow
+grestore
+1.2 setlinewidth
+1 setlinejoin
+2 setlinecap
+0.212 0.863 0.463 setrgbcolor
+gsave
+98.14 416.3775 m
+123.14 416.3775 l
+148.14 416.3775 l
+stroke
+grestore
+0.6 setlinewidth
+0 setlinejoin
+0 setlinecap
+1 setgray
+gsave
+/o {
+gsave
+newpath
+translate
+0.6 setlinewidth
+0 setlinejoin
+
+0 setlinecap
+
+-2.357023 -7.071068 m
+2.357023 -7.071068 l
+2.357023 -2.357023 l
+7.071068 -2.357023 l
+7.071068 2.357023 l
+2.357023 2.357023 l
+2.357023 7.071068 l
+-2.357023 7.071068 l
+-2.357023 2.357023 l
+-7.071068 2.357023 l
+-7.071068 -2.357023 l
+-2.357023 -2.357023 l
+cl
+
+gsave
+0.212 0.863 0.463 setrgbcolor
+fill
+grestore
+stroke
+grestore
+} bind def
+123.14 416.377 o
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 407.627 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /L glyphshow
+23.6816 0 m /C glyphshow
+41.1377 0 m /Q glyphshow
+60.8154 0 m /M glyphshow
+82.3853 0 m /comma glyphshow
+90.332 0 m /space glyphshow
+98.2788 0 m /V glyphshow
+115.381 0 m /R glyphshow
+132.751 0 m /P glyphshow
+147.827 0 m /C glyphshow
+165.283 0 m /Q glyphshow
+184.961 0 m /M glyphshow
+206.531 0 m /parenright glyphshow
+grestore
+2 setlinewidth
+1 setlinejoin
+0.914 0.663 0.102 setrgbcolor
+gsave
+98.14 379.674375 m
+148.14 379.674375 l
+stroke
+grestore
+0 setgray
+/DejaVuSans 25.000 selectfont
+gsave
+
+168.14 370.924 translate
+0 rotate
+0 0 m /parenleft glyphshow
+9.75342 0 m /G glyphshow
+29.126 0 m /R glyphshow
+46.4966 0 m /B glyphshow
+63.6475 0 m /comma glyphshow
+71.5942 0 m /space glyphshow
+79.541 0 m /V glyphshow
+96.6431 0 m /R glyphshow
+114.014 0 m /P glyphshow
+129.089 0 m /M glyphshow
+150.659 0 m /I glyphshow
+158.032 0 m /P glyphshow
+173.108 0 m /parenright glyphshow
+182.861 0 m /space glyphshow
+190.808 0 m /B glyphshow
+207.959 0 m /o glyphshow
+223.254 0 m /u glyphshow
+239.099 0 m /n glyphshow
+254.944 0 m /d glyphshow
+grestore
+
+end
+showpage

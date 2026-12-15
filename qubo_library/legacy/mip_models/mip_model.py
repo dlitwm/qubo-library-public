@@ -2,8 +2,9 @@ from abc import abstractmethod
 
 import gurobipy as gp
 
-from qubo_library.model.problem import Problem
 from qubo_library.enums.modelnames import MIPModelName
+from qubo_library.model.problem import Problem
+
 
 class MIPModel(Problem):
     """Abstract class for MIP Models."""
@@ -17,8 +18,8 @@ class MIPModel(Problem):
         -------
         MIPModelName
             Name of the MIP model.
-        """        
-        
+        """
+
         return self._mip_model_name
 
     @property
@@ -30,10 +31,10 @@ class MIPModel(Problem):
         -------
         str
             Name of the model.
-        """        
-        
+        """
+
         return self._model_instance_id
-    
+
     @property
     def mip(self) -> gp.Model:
         """
@@ -43,8 +44,8 @@ class MIPModel(Problem):
         -------
         gp.Model
             The gurobipy Model object.
-        """        
-        
+        """
+
         return self._mip
 
     @property
@@ -56,8 +57,6 @@ class MIPModel(Problem):
         -------
         int
             The number of variables, i.e. the size of the problem.
-        """      
-          
-        return self._num_variables
-    
+        """
 
+        return self._num_variables

@@ -1,0 +1,63 @@
+
+Gurobi 12.0.3 (win64) logging started Thu Dec 10 12:53:33 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_6031501008010873334-MID_7347988399906472761_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 150 columns and 0 nonzeros
+Model fingerprint: 0xda16dbeb
+Model has 11325 quadratic objective terms
+Variable types: 0 continuous, 150 integer (150 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [1e-05, 2e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -0.0000000
+Found heuristic solution: objective -288.7327685
+Presolve time: 0.04s
+Presolved: 0 rows, 150 columns, 0 nonzeros
+Presolved model has 11175 quadratic objective terms
+Variable types: 0 continuous, 150 integer (150 binary)
+
+Root relaxation: objective -3.077461e+02, 215 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -307.74614    0  145 -288.73277 -307.74614  6.59%     -    0s
+     0     0 -307.52294    0  145 -288.73277 -307.52294  6.51%     -    0s
+     0     2 -307.52294    0  145 -288.73277 -307.52294  6.51%     -    0s
+H   13    16                    -289.3318784 -306.60538  5.97%   3.6    0s
+H 4167  2832                    -289.5652703 -305.54913  5.52%   4.0    1s
+H 4192  2671                    -290.1135061 -305.54913  5.32%   4.0    1s
+ 28902 23755 -299.27053   38  114 -290.11351 -303.82894  4.73%   3.8    5s
+ 70119 57976 -291.49442   63   80 -290.11351 -303.27603  4.54%   3.9   10s
+ 112053 92286     cutoff   54      -290.11351 -302.96293  4.43%   3.9   15s
+ 154209 127043 -299.09654   36  116 -290.11351 -302.74797  4.36%   3.9   20s
+ 193407 159090 -300.26999   31  126 -290.11351 -302.59988  4.30%   3.9   25s
+ 238980 196009 -302.21974   26  131 -290.11351 -302.45815  4.26%   3.9   30s
+ 283620 232055 -297.66674   38  110 -290.11351 -302.34556  4.22%   3.9   35s
+ 327476 267240 -299.31786   35  126 -290.11351 -302.25180  4.18%   3.9   40s
+ 368612 300803 -299.81331   34  122 -290.11351 -302.17440  4.16%   3.9   45s
+ 413047 336348 -299.05790   34  112 -290.11351 -302.09885  4.13%   3.9   50s
+ 457081 371566 -294.33359   48  101 -290.11351 -302.03601  4.11%   3.9   55s
+ 501837 407246 -294.28861   55   85 -290.11351 -301.97073  4.09%   3.9   60s
+
+Explored 502685 nodes (1937756 simplex iterations) in 60.00 seconds (76.84 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 5: -290.114 -289.565 -289.332 ... -1.80134e-14
+
+Time limit reached
+Best objective -2.901135061232e+02, best bound -3.019700824607e+02, gap 4.0869%

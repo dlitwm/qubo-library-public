@@ -1,0 +1,56 @@
+{
+    "('Local SA', 'Penalty x0.90')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x0.90"
+    },
+    "('Local SA', 'Penalty x1.00')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x1.00"
+    },
+    "('Local SA', 'Penalty x1.15')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x1.15"
+    },
+    "('Local SA', 'Penalty x1.25')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x1.25"
+    },
+    "('Local SA', 'Penalty x1.35')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x1.35"
+    },
+    "('Local SA', 'Penalty x1.50')": {
+        "solver": "SimulatedAnnealingSolver",
+        "solver_parameters": {
+            "num_reads": 20,
+            "num_sweeps": 100
+        },
+        "model": "VehicleRoutingQUBO",
+        "model_title": "Penalty x1.50"
+    }
+}

@@ -1,0 +1,87 @@
+
+Gurobi 12.0.3 (win64) logging started Sat Nov 28 13:44:23 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-6479462695380568769-MID_-8387281435763171675_GurobiLog"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  25
+
+Optimize a model with 1561 rows, 1599 columns and 7527 nonzeros
+Model fingerprint: 0xb4d7642f
+Variable types: 0 continuous, 1599 integer (1560 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+01]
+  Objective range  [3e-02, 1e+00]
+  Bounds range     [1e+00, 2e+01]
+  RHS range        [1e+00, 2e+01]
+Presolve time: 0.01s
+Presolved: 1561 rows, 1599 columns, 7527 nonzeros
+Variable types: 0 continuous, 1599 integer (1560 binary)
+
+Root relaxation: objective 3.830821e+00, 132 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    3.83082    0   71          -    3.83082      -     -    0s
+     0     0    4.53472    0   73          -    4.53472      -     -    0s
+     0     0    4.53917    0   75          -    4.53917      -     -    0s
+H    0     0                       7.3627036    4.53917  38.3%     -    0s
+H    0     0                       7.0055218    4.61432  34.1%     -    0s
+     0     0    4.61432    0   99    7.00552    4.61432  34.1%     -    0s
+H    0     0                       6.9962855    4.61432  34.0%     -    0s
+H    0     0                       6.9718883    4.61432  33.8%     -    0s
+     0     0    4.61444    0  107    6.97189    4.61444  33.8%     -    0s
+     0     0    4.65884    0  110    6.97189    4.65884  33.2%     -    0s
+H    0     0                       6.8586203    4.65884  32.1%     -    0s
+H    0     0                       6.7713546    4.65884  31.2%     -    0s
+     0     0    4.66451    0  103    6.77135    4.66451  31.1%     -    0s
+     0     0    4.66451    0  103    6.77135    4.66451  31.1%     -    0s
+     0     0    4.68631    0  106    6.77135    4.68631  30.8%     -    0s
+     0     0    4.68631    0  105    6.77135    4.68631  30.8%     -    0s
+H    0     0                       6.0884269    4.68631  23.0%     -    0s
+H    0     0                       6.0791907    4.68631  22.9%     -    0s
+     0     0    4.68670    0  111    6.07919    4.68670  22.9%     -    0s
+H    0     0                       6.0430230    4.68670  22.4%     -    0s
+     0     0    4.68670    0  112    6.04302    4.68670  22.4%     -    0s
+     0     0    4.69196    0  104    6.04302    4.69196  22.4%     -    0s
+     0     0    4.69196    0  106    6.04302    4.69196  22.4%     -    0s
+     0     0    4.69196    0  107    6.04302    4.69196  22.4%     -    0s
+     0     0    4.69805    0   98    6.04302    4.69805  22.3%     -    0s
+     0     0    4.69805    0   70    6.04302    4.69805  22.3%     -    0s
+H    0     0                       6.0028161    4.74041  21.0%     -    0s
+H    0     0                       5.8679484    4.74041  19.2%     -    0s
+     0     2    4.74041    0   69    5.86795    4.74041  19.2%     -    0s
+  2660  2233    5.47587   74   23    5.86795    4.82878  17.7%  14.1    5s
+H12629  9208                       5.8366847    4.86260  16.7%  10.8    8s
+H12643  9244                       5.8088709    4.86260  16.3%  10.8    8s
+ 17541 13850    5.70795   78   50    5.80887    4.87790  16.0%  11.1   10s
+ 28556 22792    5.74358   44   35    5.80887    4.88933  15.8%  10.7   15s
+H29452 21654                       5.7532928    4.88968  15.0%  10.7   18s
+ 29464 21662    5.03496   38   96    5.75329    4.88968  15.0%  10.7   20s
+ 33876 23476    5.56972   82   65    5.75329    4.88968  15.0%  11.1   25s
+
+Cutting planes:
+  Learned: 16
+  Gomory: 62
+  Cover: 2
+  Implied bound: 6
+  Projected implied bound: 2
+  MIR: 7
+  Mixing: 7
+  Flow cover: 94
+  Inf proof: 2
+  Zero half: 22
+  RLT: 6
+
+Explored 33884 nodes (375239 simplex iterations) in 25.01 seconds (27.75 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 10: 5.75329 5.80887 5.83668 ... 6.85862
+
+Time limit reached
+Best objective 5.753292796609e+00, best bound 4.889678062828e+00, gap 15.0108%

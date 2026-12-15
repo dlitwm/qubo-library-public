@@ -1,28 +1,27 @@
 from abc import abstractmethod
 
+from dimod import CQM
+
 from qubo_library.enums.modelnames import MIPModelName
 from qubo_library.model.model import Model
 from qubo_library.model.problem import Problem
-from dimod import CQM
+
 
 class CQMModel(Problem, Model):
     """Abstract class for CQM Models."""
 
     @abstractmethod
     def evaluate(self):
-        raise NotImplementedError(
-            "CQMModel needs an evaluate method.")
+        raise NotImplementedError("CQMModel needs an evaluate method.")
 
     @abstractmethod
     def get_problem_value(self):
-        raise NotImplementedError(
-            "CQMModel needs a get_problem_value method.")
-    
+        raise NotImplementedError("CQMModel needs a get_problem_value method.")
+
     @abstractmethod
     def interpret(self):
-        raise NotImplementedError(
-            "CQMModel needs an interpret method.")
-    
+        raise NotImplementedError("CQMModel needs an interpret method.")
+
     @property
     def cqm_model_name(self) -> MIPModelName:
         """
@@ -32,8 +31,8 @@ class CQMModel(Problem, Model):
         -------
         CQMModelName
             Name of the CQM model.
-        """        
-        
+        """
+
         return self._cqm_model_name
 
     @property
@@ -45,10 +44,10 @@ class CQMModel(Problem, Model):
         -------
         str
             Name of the model.
-        """        
-        
+        """
+
         return self._model_instance_id
-    
+
     @property
     def cqm(self) -> CQM:
         """
@@ -57,8 +56,8 @@ class CQMModel(Problem, Model):
         Returns
         -------
         The CQM model object.
-        """        
-        
+        """
+
         return self._cqm
 
     @property
@@ -70,8 +69,6 @@ class CQMModel(Problem, Model):
         -------
         int
             The number of variables, i.e. the size of the problem.
-        """      
-          
-        return self._num_variables
-    
+        """
 
+        return self._num_variables

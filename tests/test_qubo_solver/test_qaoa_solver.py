@@ -24,7 +24,9 @@ class TestQAOASolver(unittest.TestCase):
     def _solve_small_general_qubo(self, qubo_matrix: np.ndarray):
         model = GeneralQUBOQUBOModel(qubo_matrix=qubo_matrix)
         backend = AerSimulator(method="statevector")
-        solver = QAOASolver(backend=backend, title="QAOA_LOCAL", num_reps=1, num_shots=16)
+        solver = QAOASolver(
+            backend=backend, title="QAOA_LOCAL", num_reps=1, num_shots=16
+        )
 
         solution = solver.solve(model)
         value, penalties = model.evaluate(solution)
@@ -36,10 +38,12 @@ class TestQAOASolver(unittest.TestCase):
         return solver, model, solution, value
 
     def test_two_variable_general_qubo_run(self):
-        qubo_matrix = np.array([
-            [1.0, -2.0],
-            [0.0, 1.0],
-        ])
+        qubo_matrix = np.array(
+            [
+                [1.0, -2.0],
+                [0.0, 1.0],
+            ]
+        )
 
         _, _, solution, value = self._solve_small_general_qubo(qubo_matrix)
 
@@ -47,11 +51,13 @@ class TestQAOASolver(unittest.TestCase):
         self.assertLessEqual(value, 0.0)
 
     def test_three_variable_general_qubo_run(self):
-        qubo_matrix = np.array([
-            [1.0, -1.0, 0.0],
-            [0.0, 1.0, -1.0],
-            [0.0, 0.0, 1.0],
-        ])
+        qubo_matrix = np.array(
+            [
+                [1.0, -1.0, 0.0],
+                [0.0, 1.0, -1.0],
+                [0.0, 0.0, 1.0],
+            ]
+        )
 
         _, _, solution, value = self._solve_small_general_qubo(qubo_matrix)
 
@@ -59,5 +65,5 @@ class TestQAOASolver(unittest.TestCase):
         self.assertLessEqual(value, 1.0)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()

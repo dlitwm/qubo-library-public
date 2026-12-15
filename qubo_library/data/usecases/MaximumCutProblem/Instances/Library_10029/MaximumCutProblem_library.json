@@ -1,0 +1,1286 @@
+{
+    "problem_name": "MaximumCutProblem",
+    "model_names": [
+        "MaximumCutQUBO",
+        "MaximumCutMIP"
+    ],
+    "N": [
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160
+    ],
+    "num_problems_per_size": 15,
+    "num_instances": 180,
+    "num_reruns_qubo": 10,
+    "instance_ids": {
+        "(50, 0)": {
+            "problem_filename": "Problem_4107080519898403533",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4107080519898403533",
+                "MaximumCutMIP": "MaximumCutMIP_4107080519898403533"
+            }
+        },
+        "(50, 1)": {
+            "problem_filename": "Problem_-8821105759689054136",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8821105759689054136",
+                "MaximumCutMIP": "MaximumCutMIP_-8821105759689054136"
+            }
+        },
+        "(50, 2)": {
+            "problem_filename": "Problem_1045404034921031525",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1045404034921031525",
+                "MaximumCutMIP": "MaximumCutMIP_1045404034921031525"
+            }
+        },
+        "(50, 3)": {
+            "problem_filename": "Problem_3379401894942363112",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3379401894942363112",
+                "MaximumCutMIP": "MaximumCutMIP_3379401894942363112"
+            }
+        },
+        "(50, 4)": {
+            "problem_filename": "Problem_2981704005086709498",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2981704005086709498",
+                "MaximumCutMIP": "MaximumCutMIP_2981704005086709498"
+            }
+        },
+        "(50, 5)": {
+            "problem_filename": "Problem_3167929948115718416",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3167929948115718416",
+                "MaximumCutMIP": "MaximumCutMIP_3167929948115718416"
+            }
+        },
+        "(50, 6)": {
+            "problem_filename": "Problem_8885358856636819394",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8885358856636819394",
+                "MaximumCutMIP": "MaximumCutMIP_8885358856636819394"
+            }
+        },
+        "(50, 7)": {
+            "problem_filename": "Problem_8127750913137824808",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8127750913137824808",
+                "MaximumCutMIP": "MaximumCutMIP_8127750913137824808"
+            }
+        },
+        "(50, 8)": {
+            "problem_filename": "Problem_-2137710770781481098",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2137710770781481098",
+                "MaximumCutMIP": "MaximumCutMIP_-2137710770781481098"
+            }
+        },
+        "(50, 9)": {
+            "problem_filename": "Problem_-5608626597162856635",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5608626597162856635",
+                "MaximumCutMIP": "MaximumCutMIP_-5608626597162856635"
+            }
+        },
+        "(50, 10)": {
+            "problem_filename": "Problem_-7057845044957977793",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7057845044957977793",
+                "MaximumCutMIP": "MaximumCutMIP_-7057845044957977793"
+            }
+        },
+        "(50, 11)": {
+            "problem_filename": "Problem_-6524179968388091406",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6524179968388091406",
+                "MaximumCutMIP": "MaximumCutMIP_-6524179968388091406"
+            }
+        },
+        "(50, 12)": {
+            "problem_filename": "Problem_7862415738394664550",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7862415738394664550",
+                "MaximumCutMIP": "MaximumCutMIP_7862415738394664550"
+            }
+        },
+        "(50, 13)": {
+            "problem_filename": "Problem_-408741205953870822",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-408741205953870822",
+                "MaximumCutMIP": "MaximumCutMIP_-408741205953870822"
+            }
+        },
+        "(50, 14)": {
+            "problem_filename": "Problem_1382309937000979190",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1382309937000979190",
+                "MaximumCutMIP": "MaximumCutMIP_1382309937000979190"
+            }
+        },
+        "(60, 0)": {
+            "problem_filename": "Problem_-7489311782061433043",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7489311782061433043",
+                "MaximumCutMIP": "MaximumCutMIP_-7489311782061433043"
+            }
+        },
+        "(60, 1)": {
+            "problem_filename": "Problem_8403754395501538319",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8403754395501538319",
+                "MaximumCutMIP": "MaximumCutMIP_8403754395501538319"
+            }
+        },
+        "(60, 2)": {
+            "problem_filename": "Problem_5055528510723612696",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5055528510723612696",
+                "MaximumCutMIP": "MaximumCutMIP_5055528510723612696"
+            }
+        },
+        "(60, 3)": {
+            "problem_filename": "Problem_-9019877471858638210",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-9019877471858638210",
+                "MaximumCutMIP": "MaximumCutMIP_-9019877471858638210"
+            }
+        },
+        "(60, 4)": {
+            "problem_filename": "Problem_2418360002032611888",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2418360002032611888",
+                "MaximumCutMIP": "MaximumCutMIP_2418360002032611888"
+            }
+        },
+        "(60, 5)": {
+            "problem_filename": "Problem_-8881218122488678821",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8881218122488678821",
+                "MaximumCutMIP": "MaximumCutMIP_-8881218122488678821"
+            }
+        },
+        "(60, 6)": {
+            "problem_filename": "Problem_-2419885142480473447",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2419885142480473447",
+                "MaximumCutMIP": "MaximumCutMIP_-2419885142480473447"
+            }
+        },
+        "(60, 7)": {
+            "problem_filename": "Problem_-2654593213587621490",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2654593213587621490",
+                "MaximumCutMIP": "MaximumCutMIP_-2654593213587621490"
+            }
+        },
+        "(60, 8)": {
+            "problem_filename": "Problem_7970235828117216922",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7970235828117216922",
+                "MaximumCutMIP": "MaximumCutMIP_7970235828117216922"
+            }
+        },
+        "(60, 9)": {
+            "problem_filename": "Problem_-7866071453364690184",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7866071453364690184",
+                "MaximumCutMIP": "MaximumCutMIP_-7866071453364690184"
+            }
+        },
+        "(60, 10)": {
+            "problem_filename": "Problem_-8468184960040845004",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8468184960040845004",
+                "MaximumCutMIP": "MaximumCutMIP_-8468184960040845004"
+            }
+        },
+        "(60, 11)": {
+            "problem_filename": "Problem_7459302016049499339",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7459302016049499339",
+                "MaximumCutMIP": "MaximumCutMIP_7459302016049499339"
+            }
+        },
+        "(60, 12)": {
+            "problem_filename": "Problem_4489226029654772175",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4489226029654772175",
+                "MaximumCutMIP": "MaximumCutMIP_4489226029654772175"
+            }
+        },
+        "(60, 13)": {
+            "problem_filename": "Problem_-8522479473951619727",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8522479473951619727",
+                "MaximumCutMIP": "MaximumCutMIP_-8522479473951619727"
+            }
+        },
+        "(60, 14)": {
+            "problem_filename": "Problem_1928242964068927338",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1928242964068927338",
+                "MaximumCutMIP": "MaximumCutMIP_1928242964068927338"
+            }
+        },
+        "(70, 0)": {
+            "problem_filename": "Problem_4591607161868908143",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4591607161868908143",
+                "MaximumCutMIP": "MaximumCutMIP_4591607161868908143"
+            }
+        },
+        "(70, 1)": {
+            "problem_filename": "Problem_84471414220600584",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_84471414220600584",
+                "MaximumCutMIP": "MaximumCutMIP_84471414220600584"
+            }
+        },
+        "(70, 2)": {
+            "problem_filename": "Problem_-492799028696417717",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-492799028696417717",
+                "MaximumCutMIP": "MaximumCutMIP_-492799028696417717"
+            }
+        },
+        "(70, 3)": {
+            "problem_filename": "Problem_-7040784192898707266",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7040784192898707266",
+                "MaximumCutMIP": "MaximumCutMIP_-7040784192898707266"
+            }
+        },
+        "(70, 4)": {
+            "problem_filename": "Problem_4794258793245132797",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4794258793245132797",
+                "MaximumCutMIP": "MaximumCutMIP_4794258793245132797"
+            }
+        },
+        "(70, 5)": {
+            "problem_filename": "Problem_-6048647540222797280",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6048647540222797280",
+                "MaximumCutMIP": "MaximumCutMIP_-6048647540222797280"
+            }
+        },
+        "(70, 6)": {
+            "problem_filename": "Problem_2987392643279285010",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2987392643279285010",
+                "MaximumCutMIP": "MaximumCutMIP_2987392643279285010"
+            }
+        },
+        "(70, 7)": {
+            "problem_filename": "Problem_-7914360992591952984",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7914360992591952984",
+                "MaximumCutMIP": "MaximumCutMIP_-7914360992591952984"
+            }
+        },
+        "(70, 8)": {
+            "problem_filename": "Problem_1068145231805343853",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1068145231805343853",
+                "MaximumCutMIP": "MaximumCutMIP_1068145231805343853"
+            }
+        },
+        "(70, 9)": {
+            "problem_filename": "Problem_6231691336472998562",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6231691336472998562",
+                "MaximumCutMIP": "MaximumCutMIP_6231691336472998562"
+            }
+        },
+        "(70, 10)": {
+            "problem_filename": "Problem_-1241990413343072410",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1241990413343072410",
+                "MaximumCutMIP": "MaximumCutMIP_-1241990413343072410"
+            }
+        },
+        "(70, 11)": {
+            "problem_filename": "Problem_-7536521404156620898",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7536521404156620898",
+                "MaximumCutMIP": "MaximumCutMIP_-7536521404156620898"
+            }
+        },
+        "(70, 12)": {
+            "problem_filename": "Problem_8290048675523275666",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8290048675523275666",
+                "MaximumCutMIP": "MaximumCutMIP_8290048675523275666"
+            }
+        },
+        "(70, 13)": {
+            "problem_filename": "Problem_-6163827892044783796",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6163827892044783796",
+                "MaximumCutMIP": "MaximumCutMIP_-6163827892044783796"
+            }
+        },
+        "(70, 14)": {
+            "problem_filename": "Problem_4709650367490180781",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4709650367490180781",
+                "MaximumCutMIP": "MaximumCutMIP_4709650367490180781"
+            }
+        },
+        "(80, 0)": {
+            "problem_filename": "Problem_-6905351234487045166",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6905351234487045166",
+                "MaximumCutMIP": "MaximumCutMIP_-6905351234487045166"
+            }
+        },
+        "(80, 1)": {
+            "problem_filename": "Problem_-6626531914845841280",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6626531914845841280",
+                "MaximumCutMIP": "MaximumCutMIP_-6626531914845841280"
+            }
+        },
+        "(80, 2)": {
+            "problem_filename": "Problem_-2334352729183850412",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2334352729183850412",
+                "MaximumCutMIP": "MaximumCutMIP_-2334352729183850412"
+            }
+        },
+        "(80, 3)": {
+            "problem_filename": "Problem_-8031150374430069828",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8031150374430069828",
+                "MaximumCutMIP": "MaximumCutMIP_-8031150374430069828"
+            }
+        },
+        "(80, 4)": {
+            "problem_filename": "Problem_-1869807339865354183",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1869807339865354183",
+                "MaximumCutMIP": "MaximumCutMIP_-1869807339865354183"
+            }
+        },
+        "(80, 5)": {
+            "problem_filename": "Problem_861620256583308754",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_861620256583308754",
+                "MaximumCutMIP": "MaximumCutMIP_861620256583308754"
+            }
+        },
+        "(80, 6)": {
+            "problem_filename": "Problem_-1990129707509737508",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1990129707509737508",
+                "MaximumCutMIP": "MaximumCutMIP_-1990129707509737508"
+            }
+        },
+        "(80, 7)": {
+            "problem_filename": "Problem_-4374147672078154396",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-4374147672078154396",
+                "MaximumCutMIP": "MaximumCutMIP_-4374147672078154396"
+            }
+        },
+        "(80, 8)": {
+            "problem_filename": "Problem_7612782527426153046",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7612782527426153046",
+                "MaximumCutMIP": "MaximumCutMIP_7612782527426153046"
+            }
+        },
+        "(80, 9)": {
+            "problem_filename": "Problem_7128291633126263186",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7128291633126263186",
+                "MaximumCutMIP": "MaximumCutMIP_7128291633126263186"
+            }
+        },
+        "(80, 10)": {
+            "problem_filename": "Problem_-7833785634870907178",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7833785634870907178",
+                "MaximumCutMIP": "MaximumCutMIP_-7833785634870907178"
+            }
+        },
+        "(80, 11)": {
+            "problem_filename": "Problem_5852427525082289400",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5852427525082289400",
+                "MaximumCutMIP": "MaximumCutMIP_5852427525082289400"
+            }
+        },
+        "(80, 12)": {
+            "problem_filename": "Problem_-4437674254357127210",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-4437674254357127210",
+                "MaximumCutMIP": "MaximumCutMIP_-4437674254357127210"
+            }
+        },
+        "(80, 13)": {
+            "problem_filename": "Problem_2722077744629692066",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2722077744629692066",
+                "MaximumCutMIP": "MaximumCutMIP_2722077744629692066"
+            }
+        },
+        "(80, 14)": {
+            "problem_filename": "Problem_-3899323565097444530",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3899323565097444530",
+                "MaximumCutMIP": "MaximumCutMIP_-3899323565097444530"
+            }
+        },
+        "(90, 0)": {
+            "problem_filename": "Problem_-6596717677889130324",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6596717677889130324",
+                "MaximumCutMIP": "MaximumCutMIP_-6596717677889130324"
+            }
+        },
+        "(90, 1)": {
+            "problem_filename": "Problem_6053854375718221265",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6053854375718221265",
+                "MaximumCutMIP": "MaximumCutMIP_6053854375718221265"
+            }
+        },
+        "(90, 2)": {
+            "problem_filename": "Problem_2413625075056350197",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2413625075056350197",
+                "MaximumCutMIP": "MaximumCutMIP_2413625075056350197"
+            }
+        },
+        "(90, 3)": {
+            "problem_filename": "Problem_7591565503281776324",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7591565503281776324",
+                "MaximumCutMIP": "MaximumCutMIP_7591565503281776324"
+            }
+        },
+        "(90, 4)": {
+            "problem_filename": "Problem_2169712289767332481",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2169712289767332481",
+                "MaximumCutMIP": "MaximumCutMIP_2169712289767332481"
+            }
+        },
+        "(90, 5)": {
+            "problem_filename": "Problem_1420221678027076899",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1420221678027076899",
+                "MaximumCutMIP": "MaximumCutMIP_1420221678027076899"
+            }
+        },
+        "(90, 6)": {
+            "problem_filename": "Problem_5241579529492897479",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5241579529492897479",
+                "MaximumCutMIP": "MaximumCutMIP_5241579529492897479"
+            }
+        },
+        "(90, 7)": {
+            "problem_filename": "Problem_-5374467608022223186",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5374467608022223186",
+                "MaximumCutMIP": "MaximumCutMIP_-5374467608022223186"
+            }
+        },
+        "(90, 8)": {
+            "problem_filename": "Problem_-2469898093090246217",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2469898093090246217",
+                "MaximumCutMIP": "MaximumCutMIP_-2469898093090246217"
+            }
+        },
+        "(90, 9)": {
+            "problem_filename": "Problem_-7856860325229247299",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7856860325229247299",
+                "MaximumCutMIP": "MaximumCutMIP_-7856860325229247299"
+            }
+        },
+        "(90, 10)": {
+            "problem_filename": "Problem_-6022803221077701392",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6022803221077701392",
+                "MaximumCutMIP": "MaximumCutMIP_-6022803221077701392"
+            }
+        },
+        "(90, 11)": {
+            "problem_filename": "Problem_-938537115363573964",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-938537115363573964",
+                "MaximumCutMIP": "MaximumCutMIP_-938537115363573964"
+            }
+        },
+        "(90, 12)": {
+            "problem_filename": "Problem_5759649446089800923",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5759649446089800923",
+                "MaximumCutMIP": "MaximumCutMIP_5759649446089800923"
+            }
+        },
+        "(90, 13)": {
+            "problem_filename": "Problem_8750924130889900831",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8750924130889900831",
+                "MaximumCutMIP": "MaximumCutMIP_8750924130889900831"
+            }
+        },
+        "(90, 14)": {
+            "problem_filename": "Problem_2616028146926574390",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2616028146926574390",
+                "MaximumCutMIP": "MaximumCutMIP_2616028146926574390"
+            }
+        },
+        "(100, 0)": {
+            "problem_filename": "Problem_6289649223210518398",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6289649223210518398",
+                "MaximumCutMIP": "MaximumCutMIP_6289649223210518398"
+            }
+        },
+        "(100, 1)": {
+            "problem_filename": "Problem_-6766757104534662782",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6766757104534662782",
+                "MaximumCutMIP": "MaximumCutMIP_-6766757104534662782"
+            }
+        },
+        "(100, 2)": {
+            "problem_filename": "Problem_-1591936707985788274",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1591936707985788274",
+                "MaximumCutMIP": "MaximumCutMIP_-1591936707985788274"
+            }
+        },
+        "(100, 3)": {
+            "problem_filename": "Problem_3303020211068005406",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3303020211068005406",
+                "MaximumCutMIP": "MaximumCutMIP_3303020211068005406"
+            }
+        },
+        "(100, 4)": {
+            "problem_filename": "Problem_-5535248676714244184",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5535248676714244184",
+                "MaximumCutMIP": "MaximumCutMIP_-5535248676714244184"
+            }
+        },
+        "(100, 5)": {
+            "problem_filename": "Problem_3981359856647409885",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3981359856647409885",
+                "MaximumCutMIP": "MaximumCutMIP_3981359856647409885"
+            }
+        },
+        "(100, 6)": {
+            "problem_filename": "Problem_-2429222500525913967",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2429222500525913967",
+                "MaximumCutMIP": "MaximumCutMIP_-2429222500525913967"
+            }
+        },
+        "(100, 7)": {
+            "problem_filename": "Problem_-771022489517944392",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-771022489517944392",
+                "MaximumCutMIP": "MaximumCutMIP_-771022489517944392"
+            }
+        },
+        "(100, 8)": {
+            "problem_filename": "Problem_-6399175874973415574",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6399175874973415574",
+                "MaximumCutMIP": "MaximumCutMIP_-6399175874973415574"
+            }
+        },
+        "(100, 9)": {
+            "problem_filename": "Problem_-3985926329199023185",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3985926329199023185",
+                "MaximumCutMIP": "MaximumCutMIP_-3985926329199023185"
+            }
+        },
+        "(100, 10)": {
+            "problem_filename": "Problem_2895930426916248253",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2895930426916248253",
+                "MaximumCutMIP": "MaximumCutMIP_2895930426916248253"
+            }
+        },
+        "(100, 11)": {
+            "problem_filename": "Problem_6006980069374907673",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6006980069374907673",
+                "MaximumCutMIP": "MaximumCutMIP_6006980069374907673"
+            }
+        },
+        "(100, 12)": {
+            "problem_filename": "Problem_-6813673076433367768",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6813673076433367768",
+                "MaximumCutMIP": "MaximumCutMIP_-6813673076433367768"
+            }
+        },
+        "(100, 13)": {
+            "problem_filename": "Problem_-5112610991263177062",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5112610991263177062",
+                "MaximumCutMIP": "MaximumCutMIP_-5112610991263177062"
+            }
+        },
+        "(100, 14)": {
+            "problem_filename": "Problem_3558727500883858225",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3558727500883858225",
+                "MaximumCutMIP": "MaximumCutMIP_3558727500883858225"
+            }
+        },
+        "(110, 0)": {
+            "problem_filename": "Problem_-953147407026859339",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-953147407026859339",
+                "MaximumCutMIP": "MaximumCutMIP_-953147407026859339"
+            }
+        },
+        "(110, 1)": {
+            "problem_filename": "Problem_2767738244477952462",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2767738244477952462",
+                "MaximumCutMIP": "MaximumCutMIP_2767738244477952462"
+            }
+        },
+        "(110, 2)": {
+            "problem_filename": "Problem_-1574968455095147657",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1574968455095147657",
+                "MaximumCutMIP": "MaximumCutMIP_-1574968455095147657"
+            }
+        },
+        "(110, 3)": {
+            "problem_filename": "Problem_9175135316791048211",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_9175135316791048211",
+                "MaximumCutMIP": "MaximumCutMIP_9175135316791048211"
+            }
+        },
+        "(110, 4)": {
+            "problem_filename": "Problem_6849909978872268892",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6849909978872268892",
+                "MaximumCutMIP": "MaximumCutMIP_6849909978872268892"
+            }
+        },
+        "(110, 5)": {
+            "problem_filename": "Problem_6119094708946573157",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6119094708946573157",
+                "MaximumCutMIP": "MaximumCutMIP_6119094708946573157"
+            }
+        },
+        "(110, 6)": {
+            "problem_filename": "Problem_-4992946504569213973",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-4992946504569213973",
+                "MaximumCutMIP": "MaximumCutMIP_-4992946504569213973"
+            }
+        },
+        "(110, 7)": {
+            "problem_filename": "Problem_-6522570851398733835",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6522570851398733835",
+                "MaximumCutMIP": "MaximumCutMIP_-6522570851398733835"
+            }
+        },
+        "(110, 8)": {
+            "problem_filename": "Problem_-5032947489763476290",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5032947489763476290",
+                "MaximumCutMIP": "MaximumCutMIP_-5032947489763476290"
+            }
+        },
+        "(110, 9)": {
+            "problem_filename": "Problem_2771604487976389987",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2771604487976389987",
+                "MaximumCutMIP": "MaximumCutMIP_2771604487976389987"
+            }
+        },
+        "(110, 10)": {
+            "problem_filename": "Problem_-520022030622458504",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-520022030622458504",
+                "MaximumCutMIP": "MaximumCutMIP_-520022030622458504"
+            }
+        },
+        "(110, 11)": {
+            "problem_filename": "Problem_-3741144974125107799",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3741144974125107799",
+                "MaximumCutMIP": "MaximumCutMIP_-3741144974125107799"
+            }
+        },
+        "(110, 12)": {
+            "problem_filename": "Problem_4195965470539901326",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4195965470539901326",
+                "MaximumCutMIP": "MaximumCutMIP_4195965470539901326"
+            }
+        },
+        "(110, 13)": {
+            "problem_filename": "Problem_-2972617864630668417",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2972617864630668417",
+                "MaximumCutMIP": "MaximumCutMIP_-2972617864630668417"
+            }
+        },
+        "(110, 14)": {
+            "problem_filename": "Problem_-5006138535494251358",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5006138535494251358",
+                "MaximumCutMIP": "MaximumCutMIP_-5006138535494251358"
+            }
+        },
+        "(120, 0)": {
+            "problem_filename": "Problem_-6132529224131895180",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6132529224131895180",
+                "MaximumCutMIP": "MaximumCutMIP_-6132529224131895180"
+            }
+        },
+        "(120, 1)": {
+            "problem_filename": "Problem_-2720673283478093339",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2720673283478093339",
+                "MaximumCutMIP": "MaximumCutMIP_-2720673283478093339"
+            }
+        },
+        "(120, 2)": {
+            "problem_filename": "Problem_-4785577056205864662",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-4785577056205864662",
+                "MaximumCutMIP": "MaximumCutMIP_-4785577056205864662"
+            }
+        },
+        "(120, 3)": {
+            "problem_filename": "Problem_-371925166112778157",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-371925166112778157",
+                "MaximumCutMIP": "MaximumCutMIP_-371925166112778157"
+            }
+        },
+        "(120, 4)": {
+            "problem_filename": "Problem_1475782373159445174",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1475782373159445174",
+                "MaximumCutMIP": "MaximumCutMIP_1475782373159445174"
+            }
+        },
+        "(120, 5)": {
+            "problem_filename": "Problem_-3041623521068125628",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3041623521068125628",
+                "MaximumCutMIP": "MaximumCutMIP_-3041623521068125628"
+            }
+        },
+        "(120, 6)": {
+            "problem_filename": "Problem_-815842205973886276",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-815842205973886276",
+                "MaximumCutMIP": "MaximumCutMIP_-815842205973886276"
+            }
+        },
+        "(120, 7)": {
+            "problem_filename": "Problem_6345636925579585833",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6345636925579585833",
+                "MaximumCutMIP": "MaximumCutMIP_6345636925579585833"
+            }
+        },
+        "(120, 8)": {
+            "problem_filename": "Problem_-6894325076154026531",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6894325076154026531",
+                "MaximumCutMIP": "MaximumCutMIP_-6894325076154026531"
+            }
+        },
+        "(120, 9)": {
+            "problem_filename": "Problem_2853441109594370666",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2853441109594370666",
+                "MaximumCutMIP": "MaximumCutMIP_2853441109594370666"
+            }
+        },
+        "(120, 10)": {
+            "problem_filename": "Problem_9048294319810377866",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_9048294319810377866",
+                "MaximumCutMIP": "MaximumCutMIP_9048294319810377866"
+            }
+        },
+        "(120, 11)": {
+            "problem_filename": "Problem_6896378479588246019",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6896378479588246019",
+                "MaximumCutMIP": "MaximumCutMIP_6896378479588246019"
+            }
+        },
+        "(120, 12)": {
+            "problem_filename": "Problem_-3712446588385217998",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3712446588385217998",
+                "MaximumCutMIP": "MaximumCutMIP_-3712446588385217998"
+            }
+        },
+        "(120, 13)": {
+            "problem_filename": "Problem_-2599476457245881867",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2599476457245881867",
+                "MaximumCutMIP": "MaximumCutMIP_-2599476457245881867"
+            }
+        },
+        "(120, 14)": {
+            "problem_filename": "Problem_3968577978357571912",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3968577978357571912",
+                "MaximumCutMIP": "MaximumCutMIP_3968577978357571912"
+            }
+        },
+        "(130, 0)": {
+            "problem_filename": "Problem_3864943420701194087",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3864943420701194087",
+                "MaximumCutMIP": "MaximumCutMIP_3864943420701194087"
+            }
+        },
+        "(130, 1)": {
+            "problem_filename": "Problem_-7741643915975444494",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7741643915975444494",
+                "MaximumCutMIP": "MaximumCutMIP_-7741643915975444494"
+            }
+        },
+        "(130, 2)": {
+            "problem_filename": "Problem_-1446150065687713719",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1446150065687713719",
+                "MaximumCutMIP": "MaximumCutMIP_-1446150065687713719"
+            }
+        },
+        "(130, 3)": {
+            "problem_filename": "Problem_-2229946980149016015",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2229946980149016015",
+                "MaximumCutMIP": "MaximumCutMIP_-2229946980149016015"
+            }
+        },
+        "(130, 4)": {
+            "problem_filename": "Problem_-2093464510702754795",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2093464510702754795",
+                "MaximumCutMIP": "MaximumCutMIP_-2093464510702754795"
+            }
+        },
+        "(130, 5)": {
+            "problem_filename": "Problem_-6106161420288989772",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6106161420288989772",
+                "MaximumCutMIP": "MaximumCutMIP_-6106161420288989772"
+            }
+        },
+        "(130, 6)": {
+            "problem_filename": "Problem_989903217880346262",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_989903217880346262",
+                "MaximumCutMIP": "MaximumCutMIP_989903217880346262"
+            }
+        },
+        "(130, 7)": {
+            "problem_filename": "Problem_-9050014252430265619",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-9050014252430265619",
+                "MaximumCutMIP": "MaximumCutMIP_-9050014252430265619"
+            }
+        },
+        "(130, 8)": {
+            "problem_filename": "Problem_3013063581508979670",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3013063581508979670",
+                "MaximumCutMIP": "MaximumCutMIP_3013063581508979670"
+            }
+        },
+        "(130, 9)": {
+            "problem_filename": "Problem_-8570633825784965289",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8570633825784965289",
+                "MaximumCutMIP": "MaximumCutMIP_-8570633825784965289"
+            }
+        },
+        "(130, 10)": {
+            "problem_filename": "Problem_-1014676812346330009",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1014676812346330009",
+                "MaximumCutMIP": "MaximumCutMIP_-1014676812346330009"
+            }
+        },
+        "(130, 11)": {
+            "problem_filename": "Problem_7125798360487799568",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7125798360487799568",
+                "MaximumCutMIP": "MaximumCutMIP_7125798360487799568"
+            }
+        },
+        "(130, 12)": {
+            "problem_filename": "Problem_-2459854908174687727",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2459854908174687727",
+                "MaximumCutMIP": "MaximumCutMIP_-2459854908174687727"
+            }
+        },
+        "(130, 13)": {
+            "problem_filename": "Problem_3463407017162419781",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3463407017162419781",
+                "MaximumCutMIP": "MaximumCutMIP_3463407017162419781"
+            }
+        },
+        "(130, 14)": {
+            "problem_filename": "Problem_-1778926484036010354",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1778926484036010354",
+                "MaximumCutMIP": "MaximumCutMIP_-1778926484036010354"
+            }
+        },
+        "(140, 0)": {
+            "problem_filename": "Problem_1950362028878055478",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1950362028878055478",
+                "MaximumCutMIP": "MaximumCutMIP_1950362028878055478"
+            }
+        },
+        "(140, 1)": {
+            "problem_filename": "Problem_-1821565658075031112",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1821565658075031112",
+                "MaximumCutMIP": "MaximumCutMIP_-1821565658075031112"
+            }
+        },
+        "(140, 2)": {
+            "problem_filename": "Problem_5594233795002345912",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5594233795002345912",
+                "MaximumCutMIP": "MaximumCutMIP_5594233795002345912"
+            }
+        },
+        "(140, 3)": {
+            "problem_filename": "Problem_5808558853723173811",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5808558853723173811",
+                "MaximumCutMIP": "MaximumCutMIP_5808558853723173811"
+            }
+        },
+        "(140, 4)": {
+            "problem_filename": "Problem_-9100735290080638618",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-9100735290080638618",
+                "MaximumCutMIP": "MaximumCutMIP_-9100735290080638618"
+            }
+        },
+        "(140, 5)": {
+            "problem_filename": "Problem_3554558364030202780",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3554558364030202780",
+                "MaximumCutMIP": "MaximumCutMIP_3554558364030202780"
+            }
+        },
+        "(140, 6)": {
+            "problem_filename": "Problem_4363740915013347963",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_4363740915013347963",
+                "MaximumCutMIP": "MaximumCutMIP_4363740915013347963"
+            }
+        },
+        "(140, 7)": {
+            "problem_filename": "Problem_-2003856860114251791",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2003856860114251791",
+                "MaximumCutMIP": "MaximumCutMIP_-2003856860114251791"
+            }
+        },
+        "(140, 8)": {
+            "problem_filename": "Problem_-8474672160592950094",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8474672160592950094",
+                "MaximumCutMIP": "MaximumCutMIP_-8474672160592950094"
+            }
+        },
+        "(140, 9)": {
+            "problem_filename": "Problem_7961314677062351380",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7961314677062351380",
+                "MaximumCutMIP": "MaximumCutMIP_7961314677062351380"
+            }
+        },
+        "(140, 10)": {
+            "problem_filename": "Problem_-1576555699243791345",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1576555699243791345",
+                "MaximumCutMIP": "MaximumCutMIP_-1576555699243791345"
+            }
+        },
+        "(140, 11)": {
+            "problem_filename": "Problem_-402836285944440420",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-402836285944440420",
+                "MaximumCutMIP": "MaximumCutMIP_-402836285944440420"
+            }
+        },
+        "(140, 12)": {
+            "problem_filename": "Problem_-6408589612323778248",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6408589612323778248",
+                "MaximumCutMIP": "MaximumCutMIP_-6408589612323778248"
+            }
+        },
+        "(140, 13)": {
+            "problem_filename": "Problem_-1566935335911412965",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1566935335911412965",
+                "MaximumCutMIP": "MaximumCutMIP_-1566935335911412965"
+            }
+        },
+        "(140, 14)": {
+            "problem_filename": "Problem_-8706561203677860939",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8706561203677860939",
+                "MaximumCutMIP": "MaximumCutMIP_-8706561203677860939"
+            }
+        },
+        "(150, 0)": {
+            "problem_filename": "Problem_691286988340869029",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_691286988340869029",
+                "MaximumCutMIP": "MaximumCutMIP_691286988340869029"
+            }
+        },
+        "(150, 1)": {
+            "problem_filename": "Problem_-2235478007237004705",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2235478007237004705",
+                "MaximumCutMIP": "MaximumCutMIP_-2235478007237004705"
+            }
+        },
+        "(150, 2)": {
+            "problem_filename": "Problem_-8876665766106436216",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-8876665766106436216",
+                "MaximumCutMIP": "MaximumCutMIP_-8876665766106436216"
+            }
+        },
+        "(150, 3)": {
+            "problem_filename": "Problem_-5660489843601164169",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5660489843601164169",
+                "MaximumCutMIP": "MaximumCutMIP_-5660489843601164169"
+            }
+        },
+        "(150, 4)": {
+            "problem_filename": "Problem_1639444904724820271",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1639444904724820271",
+                "MaximumCutMIP": "MaximumCutMIP_1639444904724820271"
+            }
+        },
+        "(150, 5)": {
+            "problem_filename": "Problem_2832625622767781547",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2832625622767781547",
+                "MaximumCutMIP": "MaximumCutMIP_2832625622767781547"
+            }
+        },
+        "(150, 6)": {
+            "problem_filename": "Problem_-6769440761971394168",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-6769440761971394168",
+                "MaximumCutMIP": "MaximumCutMIP_-6769440761971394168"
+            }
+        },
+        "(150, 7)": {
+            "problem_filename": "Problem_8644847651221056291",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_8644847651221056291",
+                "MaximumCutMIP": "MaximumCutMIP_8644847651221056291"
+            }
+        },
+        "(150, 8)": {
+            "problem_filename": "Problem_5864694067969035123",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5864694067969035123",
+                "MaximumCutMIP": "MaximumCutMIP_5864694067969035123"
+            }
+        },
+        "(150, 9)": {
+            "problem_filename": "Problem_-1602150395032655880",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1602150395032655880",
+                "MaximumCutMIP": "MaximumCutMIP_-1602150395032655880"
+            }
+        },
+        "(150, 10)": {
+            "problem_filename": "Problem_6651609996293182242",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6651609996293182242",
+                "MaximumCutMIP": "MaximumCutMIP_6651609996293182242"
+            }
+        },
+        "(150, 11)": {
+            "problem_filename": "Problem_5461063872415489659",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5461063872415489659",
+                "MaximumCutMIP": "MaximumCutMIP_5461063872415489659"
+            }
+        },
+        "(150, 12)": {
+            "problem_filename": "Problem_-2172281500573210365",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-2172281500573210365",
+                "MaximumCutMIP": "MaximumCutMIP_-2172281500573210365"
+            }
+        },
+        "(150, 13)": {
+            "problem_filename": "Problem_3327190496709980144",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_3327190496709980144",
+                "MaximumCutMIP": "MaximumCutMIP_3327190496709980144"
+            }
+        },
+        "(150, 14)": {
+            "problem_filename": "Problem_1250710158824031192",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1250710158824031192",
+                "MaximumCutMIP": "MaximumCutMIP_1250710158824031192"
+            }
+        },
+        "(160, 0)": {
+            "problem_filename": "Problem_-7868775819316256355",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-7868775819316256355",
+                "MaximumCutMIP": "MaximumCutMIP_-7868775819316256355"
+            }
+        },
+        "(160, 1)": {
+            "problem_filename": "Problem_5770273102073331020",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_5770273102073331020",
+                "MaximumCutMIP": "MaximumCutMIP_5770273102073331020"
+            }
+        },
+        "(160, 2)": {
+            "problem_filename": "Problem_-5319177774850914987",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-5319177774850914987",
+                "MaximumCutMIP": "MaximumCutMIP_-5319177774850914987"
+            }
+        },
+        "(160, 3)": {
+            "problem_filename": "Problem_-3313755006064799567",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3313755006064799567",
+                "MaximumCutMIP": "MaximumCutMIP_-3313755006064799567"
+            }
+        },
+        "(160, 4)": {
+            "problem_filename": "Problem_-3584818220901700986",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3584818220901700986",
+                "MaximumCutMIP": "MaximumCutMIP_-3584818220901700986"
+            }
+        },
+        "(160, 5)": {
+            "problem_filename": "Problem_-618090487230167767",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-618090487230167767",
+                "MaximumCutMIP": "MaximumCutMIP_-618090487230167767"
+            }
+        },
+        "(160, 6)": {
+            "problem_filename": "Problem_6808786047571418937",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_6808786047571418937",
+                "MaximumCutMIP": "MaximumCutMIP_6808786047571418937"
+            }
+        },
+        "(160, 7)": {
+            "problem_filename": "Problem_2373234383409740740",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_2373234383409740740",
+                "MaximumCutMIP": "MaximumCutMIP_2373234383409740740"
+            }
+        },
+        "(160, 8)": {
+            "problem_filename": "Problem_7780944253376797560",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_7780944253376797560",
+                "MaximumCutMIP": "MaximumCutMIP_7780944253376797560"
+            }
+        },
+        "(160, 9)": {
+            "problem_filename": "Problem_-4741509013820738802",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-4741509013820738802",
+                "MaximumCutMIP": "MaximumCutMIP_-4741509013820738802"
+            }
+        },
+        "(160, 10)": {
+            "problem_filename": "Problem_1160668770228391033",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1160668770228391033",
+                "MaximumCutMIP": "MaximumCutMIP_1160668770228391033"
+            }
+        },
+        "(160, 11)": {
+            "problem_filename": "Problem_-1330711974212510049",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-1330711974212510049",
+                "MaximumCutMIP": "MaximumCutMIP_-1330711974212510049"
+            }
+        },
+        "(160, 12)": {
+            "problem_filename": "Problem_-3040573406880073858",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_-3040573406880073858",
+                "MaximumCutMIP": "MaximumCutMIP_-3040573406880073858"
+            }
+        },
+        "(160, 13)": {
+            "problem_filename": "Problem_1717966664777936205",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1717966664777936205",
+                "MaximumCutMIP": "MaximumCutMIP_1717966664777936205"
+            }
+        },
+        "(160, 14)": {
+            "problem_filename": "Problem_1965003025464904875",
+            "model_filenames": {
+                "MaximumCutQUBO": "MaximumCutQUBO_1965003025464904875",
+                "MaximumCutMIP": "MaximumCutMIP_1965003025464904875"
+            }
+        }
+    }
+}

@@ -13,5 +13,4 @@ class Model:
             Name of the model.
         """
 
-
         return self._model_name

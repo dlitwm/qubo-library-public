@@ -1,9 +1,9 @@
-from scipy.sparse import coo_matrix
 import numpy as np
+from scipy.sparse import coo_matrix
 
 
 def coo_str_to_dense(coo: str) -> np.matrix:
-    """  Reads QUBO matrix in coo-string format and returns a dense numpy matrix.
+    """Reads QUBO matrix in coo-string format and returns a dense numpy matrix.
 
     Parameters
     ----------
@@ -14,8 +14,8 @@ def coo_str_to_dense(coo: str) -> np.matrix:
     -------
     np.matrix
         The QUBO matrix in numpy matrix format.
-    """    
-    
+    """
+
     lines = coo.splitlines()
     rows, cols, data = [], [], []
 
@@ -27,5 +27,5 @@ def coo_str_to_dense(coo: str) -> np.matrix:
         data.append(float(value))
     qubo = coo_matrix((data, (rows, cols)))
     Q = qubo.todense()
-    
+
     return Q

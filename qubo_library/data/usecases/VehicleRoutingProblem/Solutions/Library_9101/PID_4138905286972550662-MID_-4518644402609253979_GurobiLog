@@ -1,0 +1,53 @@
+
+Gurobi 12.0.3 (win64) logging started Fri May 15 17:57:09 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_4138905286972550662-MID_-4518644402609253979_GurobiLog"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  25
+
+Optimize a model with 255 rows, 6952 columns and 27492 nonzeros
+Model fingerprint: 0x00b327ef
+Model has 524244 quadratic objective terms
+Variable types: 0 continuous, 6952 integer (6952 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [7e-02, 2e+00]
+  QObjective range [1e-04, 2e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.6088163
+Presolve removed 92 rows and 0 columns (presolve time = 7s)...
+Presolve added 0 rows and 84 columns
+Presolve removed 8 rows and 0 columns
+Presolve time: 6.75s
+Presolved: 247 rows, 7036 columns, 14148 nonzeros
+Presolved model has 531196 quadratic objective terms
+Variable types: 0 continuous, 7036 integer (7036 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   0.000000e+00   1.264235e+04      7s
+    3026   -1.1365309e+03   0.000000e+00   3.458740e+02     11s
+    3762   -1.1458454e+03   0.000000e+00   1.521036e+02     15s
+    4366   -1.1491507e+03   0.000000e+00   8.552664e+01     21s
+
+Root relaxation: time limit, 4763 iterations, 18.06 seconds (36.97 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0        50.60882 -58175.426      -     -   25s
+
+Explored 1 nodes (4763 simplex iterations) in 25.04 seconds (42.72 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 1: 50.6088 
+
+Time limit reached
+Best objective 5.060881634103e+01, best bound -5.817542611490e+04, gap 115051.1692%

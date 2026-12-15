@@ -8,10 +8,16 @@ from qubo_library.model.mip_models.mip_model import MIPModel
 class DummyMIPModel(MIPModel, DummyProblem):
     """
     Class for a dummy MIP model.
-    """ 
+    """
 
-    def __init__(self, dummy_parameter_0, dummy_parameter_1, problem_instance_id: str=None, model_instance_id: str=None):
-        """ __init__ for the DummyMIPModel class.
+    def __init__(
+        self,
+        dummy_parameter_0,
+        dummy_parameter_1,
+        problem_instance_id: str = None,
+        model_instance_id: str = None,
+    ):
+        """__init__ for the DummyMIPModel class.
 
         Parameters
         ----------
@@ -23,36 +29,36 @@ class DummyMIPModel(MIPModel, DummyProblem):
             _description_, by default None
         model_instance_id : str, optional
             _description_, by default None
-        """        
+        """
 
-        #Basic Data
+        # Basic Data
         self._mip_model_name = MIPModelName.DUMMYMIP
         self._model_instance_id = model_instance_id
         super().__init__(dummy_parameter_0, dummy_parameter_1, problem_instance_id)
-        
+
         # Variables
         self._x = None
         self._num_variables = 0
-        
+
         # MIP
         self._mip = gp.Model()
-        
+
         # Building
         self._init_variable_space()
         self._create_mip()
 
     def _init_variable_space(self) -> None:
         """
-        Set the variables for the MIP. 
-        """        
+        Set the variables for the MIP.
+        """
 
-        self._x = None  
-        
+        self._x = None
+
     def _create_mip(self) -> None:
         """
         Add constraints and objective function to model.
-        """ 
-        
+        """
+
         print("Create mip model and setting constraints...")
 
         self._add_dummy_constraint()
@@ -61,13 +67,11 @@ class DummyMIPModel(MIPModel, DummyProblem):
     def _add_dummy_constraint(self) -> None:
         """
         A dummy constraint
-        """         
+        """
         pass
-        
-
 
     def _set_objective(self) -> None:
         """
         The objective function
-        """    
+        """
         pass

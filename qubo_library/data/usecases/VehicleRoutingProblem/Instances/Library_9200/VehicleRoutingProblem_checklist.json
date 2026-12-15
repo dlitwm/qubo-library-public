@@ -1,0 +1,68 @@
+{
+    "(5, 0)": {
+        "solver_model_combinations_done": {
+            "('Local SA', 'Penalty x0.90')": [
+                "PID_2189276720145434833-MID_2956205602239980916_variant_778a9fed45117ccb_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.00')": [
+                "PID_2189276720145434833-MID_-5349637030556608095_variant_10e182a1f909726e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.15')": [
+                "PID_2189276720145434833-MID_7902740808024271889_variant_e2f3d47e27ad8187_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.25')": [
+                "PID_2189276720145434833-MID_5395279891784191913_variant_7f71a59f72c90894_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.35')": [
+                "PID_2189276720145434833-MID_-9119480587987503292_variant_a542ba0e08a4689e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.50')": [
+                "PID_2189276720145434833-MID_-8150913357133004898_variant_e5232011a2dc7a6e_Local SA_sol_0"
+            ]
+        }
+    },
+    "(8, 0)": {
+        "solver_model_combinations_done": {
+            "('Local SA', 'Penalty x0.90')": [
+                "PID_1471538988452584530-MID_-5597671507995306172_variant_778a9fed45117ccb_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.00')": [
+                "PID_1471538988452584530-MID_-5445137999996807275_variant_10e182a1f909726e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.15')": [
+                "PID_1471538988452584530-MID_1692903716001338642_variant_e2f3d47e27ad8187_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.25')": [
+                "PID_1471538988452584530-MID_-5475578276353870599_variant_7f71a59f72c90894_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.35')": [
+                "PID_1471538988452584530-MID_-9208915134126839195_variant_a542ba0e08a4689e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.50')": [
+                "PID_1471538988452584530-MID_2653318281007846026_variant_e5232011a2dc7a6e_Local SA_sol_0"
+            ]
+        }
+    },
+    "(10, 0)": {
+        "solver_model_combinations_done": {
+            "('Local SA', 'Penalty x0.90')": [
+                "PID_2844968604990466197-MID_5407779451815316919_variant_778a9fed45117ccb_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.00')": [
+                "PID_2844968604990466197-MID_-8639465921245990942_variant_10e182a1f909726e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.15')": [
+                "PID_2844968604990466197-MID_-5056975678856702340_variant_e2f3d47e27ad8187_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.25')": [
+                "PID_2844968604990466197-MID_-2384471043830359850_variant_7f71a59f72c90894_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.35')": [
+                "PID_2844968604990466197-MID_2017171233819726373_variant_a542ba0e08a4689e_Local SA_sol_0"
+            ],
+            "('Local SA', 'Penalty x1.50')": [
+                "PID_2844968604990466197-MID_-4063662735732182842_variant_e5232011a2dc7a6e_Local SA_sol_0"
+            ]
+        }
+    }
+}

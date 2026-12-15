@@ -2,7 +2,9 @@ import unittest
 
 from qubo_library.solve.mip_solvers.gurobi_solver import GurobiSolver
 from qubo_library.solve.qubo_solvers.dwave_quantum_solver import DWaveQuantumSolver
-from qubo_library.solve.qubo_solvers.simulated_annealing_solver import SimulatedAnnealingSolver
+from qubo_library.solve.qubo_solvers.simulated_annealing_solver import (
+    SimulatedAnnealingSolver,
+)
 
 
 class TestSolverPropertySetters(unittest.TestCase):
@@ -48,5 +50,5 @@ class TestSolverPropertySetters(unittest.TestCase):
         self.assertEqual(solver.time_limit, 0)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     unittest.main()

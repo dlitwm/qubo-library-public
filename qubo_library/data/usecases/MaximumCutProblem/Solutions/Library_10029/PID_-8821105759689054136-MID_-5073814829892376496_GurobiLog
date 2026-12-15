@@ -1,0 +1,51 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 11:22:54 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-1204522998468000687-MID_3515870431455092867_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 50 columns and 0 nonzeros
+Model fingerprint: 0xbb3baf9b
+Model has 1275 quadratic objective terms
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [7e-05, 7e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -37.4266371
+Found heuristic solution: objective -37.4711896
+Presolve removed 0 rows and 2 columns
+Presolve time: 0.01s
+Presolved: 0 rows, 48 columns, 0 nonzeros
+Presolved model has 1128 quadratic objective terms
+Variable types: 0 continuous, 48 integer (48 binary)
+
+Root relaxation: objective -3.990949e+01, 64 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -39.90949    0   45  -37.47119  -39.90949  6.51%     -    0s
+     0     0  -39.76422    0   45  -37.47119  -39.76422  6.12%     -    0s
+     0     2  -39.76422    0   45  -37.47119  -39.76422  6.12%     -    0s
+H  109   103                     -37.5820970  -39.18208  4.26%   2.7    0s
+
+Explored 9676 nodes (27568 simplex iterations) in 0.38 seconds (0.68 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 4: -37.5821 -37.4712 -37.4266 0 
+No other solutions better than -37.5821
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -3.758209703556e+01, best bound -3.758209703556e+01, gap 0.0000%

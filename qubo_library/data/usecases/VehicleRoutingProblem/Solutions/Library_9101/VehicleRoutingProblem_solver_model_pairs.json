@@ -1,0 +1,37 @@
+{
+    "('Gurobi_Binary_MIP', 'VehicleRoutingBinaryMIP')": {
+        "solver": "GurobiSolver",
+        "solver_parameters": {
+            "time_limit": 25
+        },
+        "model": "VehicleRoutingBinaryMIP"
+    },
+    "('Gurobi_MIP', 'VehicleRoutingMIP')": {
+        "solver": "GurobiSolver",
+        "solver_parameters": {
+            "time_limit": 25
+        },
+        "model": "VehicleRoutingMIP"
+    },
+    "('LeapBQM', 'VehicleRoutingQUBO')": {
+        "solver": "LeapHybridBQMSolver",
+        "solver_parameters": {
+            "time_limit": 25
+        },
+        "model": "VehicleRoutingQUBO"
+    },
+    "('LeapCQM_binary', 'VehicleRoutingBinaryCQM')": {
+        "solver": "LeapHybridCQMSolver",
+        "solver_parameters": {
+            "time_limit": 25
+        },
+        "model": "VehicleRoutingBinaryCQM"
+    },
+    "('LeapCQM_native', 'VehicleRoutingCQM')": {
+        "solver": "LeapHybridCQMSolver",
+        "solver_parameters": {
+            "time_limit": 25
+        },
+        "model": "VehicleRoutingCQM"
+    }
+}

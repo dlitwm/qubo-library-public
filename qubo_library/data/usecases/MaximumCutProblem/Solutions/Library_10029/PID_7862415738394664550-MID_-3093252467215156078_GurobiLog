@@ -1,0 +1,49 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 11:31:34 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_2862718537375823119-MID_-7189966919489639633_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 50 columns and 0 nonzeros
+Model fingerprint: 0x478f4274
+Model has 1275 quadratic objective terms
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [3e-05, 9e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -40.4900323
+Presolve removed 0 rows and 3 columns
+Presolve time: 0.01s
+Presolved: 0 rows, 47 columns, 0 nonzeros
+Presolved model has 1081 quadratic objective terms
+Variable types: 0 continuous, 47 integer (47 binary)
+
+Root relaxation: objective -4.288554e+01, 66 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -42.88554    0   45  -40.49003  -42.88554  5.92%     -    0s
+     0     0  -42.81836    0   45  -40.49003  -42.81836  5.75%     -    0s
+     0     2  -42.73398    0   45  -40.49003  -42.73398  5.54%     -    0s
+
+Explored 5859 nodes (16268 simplex iterations) in 0.38 seconds (0.48 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 2: -40.49 0 
+No other solutions better than -40.49
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -4.049003233165e+01, best bound -4.049003233165e+01, gap 0.0000%

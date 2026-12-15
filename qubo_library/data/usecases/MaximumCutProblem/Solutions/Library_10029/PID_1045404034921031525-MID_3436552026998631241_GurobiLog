@@ -1,0 +1,59 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 11:23:28 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_8533215181944359108-MID_2352590507018900829_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 50 columns and 0 nonzeros
+Model fingerprint: 0x1e14be51
+Model has 1275 quadratic objective terms
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [6e-05, 7e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -0.0000000
+Found heuristic solution: objective -32.9128419
+Found heuristic solution: objective -33.0142666
+Presolve removed 0 rows and 2 columns
+Presolve time: 0.01s
+Presolved: 0 rows, 48 columns, 0 nonzeros
+Presolved model has 1128 quadratic objective terms
+Variable types: 0 continuous, 48 integer (48 binary)
+
+Root relaxation: objective -3.561326e+01, 60 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -35.61326    0   42  -33.01427  -35.61326  7.87%     -    0s
+     0     0  -35.44847    0   42  -33.01427  -35.44847  7.37%     -    0s
+     0     2  -35.44847    0   42  -33.01427  -35.44847  7.37%     -    0s
+
+Cutting planes:
+  Gomory: 18
+  Implied bound: 3
+  MIR: 47
+  Flow cover: 40
+  RLT: 16
+  Relax-and-lift: 25
+
+Explored 5325 nodes (39474 simplex iterations) in 0.56 seconds (0.75 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 4: -33.0143 -32.9128 -3.9968e-15 0 
+No other solutions better than -33.0143
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -3.301426663737e+01, best bound -3.301426663737e+01, gap 0.0000%

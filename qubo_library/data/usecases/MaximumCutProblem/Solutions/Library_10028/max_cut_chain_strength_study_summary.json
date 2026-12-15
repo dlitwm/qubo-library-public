@@ -1,0 +1,608 @@
+{
+  "library_number": 10028,
+  "sizes": [
+    50,
+    80,
+    110,
+    140,
+    160
+  ],
+  "instances_per_size": 10,
+  "reruns_per_instance": 3,
+  "instance_seed_base": 42,
+  "seed_formula": "INSTANCE_SEED_BASE + (n * 1000) + instance_index",
+  "chain_strength_factors": [
+    0.9,
+    1.0,
+    1.125,
+    1.25,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "chain_strength_definition": "factor * max(abs(QUBO quadratic bias)); factor 2.5 is the existing default",
+  "num_reads": 1000,
+  "sampler": "Advantage_system6",
+  "expected_runs_per_size_factor": 30,
+  "expected_qpu_calls": 1050,
+  "expected_embedding_misses": 5,
+  "expected_embedding_misses_note": "For an empty cache; existing matching embeddings are reused.",
+  "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study",
+  "results": {
+    "50": {
+      "0.9": {
+        "num_runs": 30,
+        "chain_strength_mean": 1.8,
+        "cut_value_mean": 37.37466206049398,
+        "chain_break_fraction_mean": 0.0005840000000000002,
+        "chain_break_fraction_max_mean": 0.02666666666666667,
+        "qpu_access_time_mean_seconds": 0.14329929,
+        "runtime_mean_seconds": 1.9472282033333612
+      },
+      "1.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.0,
+        "cut_value_mean": 37.2125689868686,
+        "chain_break_fraction_mean": 0.0008240000000000004,
+        "chain_break_fraction_max_mean": 0.034666666666666665,
+        "qpu_access_time_mean_seconds": 0.14330345,
+        "runtime_mean_seconds": 4.350324863342879
+      },
+      "1.125": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.25,
+        "cut_value_mean": 37.13792343757209,
+        "chain_break_fraction_mean": 0.0008280000000000004,
+        "chain_break_fraction_max_mean": 0.03133333333333333,
+        "qpu_access_time_mean_seconds": 0.14330325,
+        "runtime_mean_seconds": 3.908869096660055
+      },
+      "1.25": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.5,
+        "cut_value_mean": 37.1769140659325,
+        "chain_break_fraction_mean": 0.000812666666666667,
+        "chain_break_fraction_max_mean": 0.03266666666666667,
+        "qpu_access_time_mean_seconds": 0.14330305,
+        "runtime_mean_seconds": 4.042184390007363
+      },
+      "1.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 3.0,
+        "cut_value_mean": 37.11672857063101,
+        "chain_break_fraction_mean": 0.0007873333333333337,
+        "chain_break_fraction_max_mean": 0.03,
+        "qpu_access_time_mean_seconds": 0.14330357,
+        "runtime_mean_seconds": 3.728110406648678
+      },
+      "2.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 4.0,
+        "cut_value_mean": 36.999654541768926,
+        "chain_break_fraction_mean": 0.0007960000000000004,
+        "chain_break_fraction_max_mean": 0.034666666666666665,
+        "qpu_access_time_mean_seconds": 0.14330341,
+        "runtime_mean_seconds": 3.7886869266668026
+      },
+      "2.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 5.0,
+        "cut_value_mean": 36.74765688843817,
+        "chain_break_fraction_mean": 0.0007613333333333337,
+        "chain_break_fraction_max_mean": 0.03066666666666667,
+        "qpu_access_time_mean_seconds": 0.14330321,
+        "runtime_mean_seconds": 3.9104358933322754
+      }
+    },
+    "80": {
+      "0.9": {
+        "num_runs": 30,
+        "chain_strength_mean": 1.8,
+        "cut_value_mean": 80.09238024331384,
+        "chain_break_fraction_mean": 0.0022808333333333296,
+        "chain_break_fraction_max_mean": 0.03208333333333333,
+        "qpu_access_time_mean_seconds": 0.20457923666666666,
+        "runtime_mean_seconds": 2.3107440166667703
+      },
+      "1.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.0,
+        "cut_value_mean": 79.74764234826657,
+        "chain_break_fraction_mean": 0.002599999999999998,
+        "chain_break_fraction_max_mean": 0.034166666666666665,
+        "qpu_access_time_mean_seconds": 0.20458089000000002,
+        "runtime_mean_seconds": 6.010548046669768
+      },
+      "1.125": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.25,
+        "cut_value_mean": 79.46149751747225,
+        "chain_break_fraction_mean": 0.0024520833333333313,
+        "chain_break_fraction_max_mean": 0.035416666666666666,
+        "qpu_access_time_mean_seconds": 0.20458057,
+        "runtime_mean_seconds": 4.094067163334694
+      },
+      "1.25": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.5,
+        "cut_value_mean": 79.22898936968092,
+        "chain_break_fraction_mean": 0.00228708333333333,
+        "chain_break_fraction_max_mean": 0.034583333333333334,
+        "qpu_access_time_mean_seconds": 0.20458185,
+        "runtime_mean_seconds": 4.0282949533313515
+      },
+      "1.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 3.0,
+        "cut_value_mean": 79.00137199958357,
+        "chain_break_fraction_mean": 0.0020854166666666634,
+        "chain_break_fraction_max_mean": 0.03208333333333333,
+        "qpu_access_time_mean_seconds": 0.20458105,
+        "runtime_mean_seconds": 3.9833444199951678
+      },
+      "2.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 4.0,
+        "cut_value_mean": 78.98326913338072,
+        "chain_break_fraction_mean": 0.0019316666666666627,
+        "chain_break_fraction_max_mean": 0.029166666666666667,
+        "qpu_access_time_mean_seconds": 0.20458138333333334,
+        "runtime_mean_seconds": 4.382968753308523
+      },
+      "2.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 5.0,
+        "cut_value_mean": 78.56634960863302,
+        "chain_break_fraction_mean": 0.0017399999999999963,
+        "chain_break_fraction_max_mean": 0.02875,
+        "qpu_access_time_mean_seconds": 0.20458145,
+        "runtime_mean_seconds": 3.9344715899710234
+      }
+    },
+    "110": {
+      "0.9": {
+        "num_runs": 30,
+        "chain_strength_mean": 1.8,
+        "cut_value_mean": 151.29665678696324,
+        "chain_break_fraction_mean": 0.005813636363636376,
+        "chain_break_fraction_max_mean": 0.041212121212121214,
+        "qpu_access_time_mean_seconds": 0.19586645,
+        "runtime_mean_seconds": 2.4763077633332915
+      },
+      "1.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.0,
+        "cut_value_mean": 151.3771389904608,
+        "chain_break_fraction_mean": 0.004754848484848494,
+        "chain_break_fraction_max_mean": 0.03818181818181818,
+        "qpu_access_time_mean_seconds": 0.19586473,
+        "runtime_mean_seconds": 15.291176896639323
+      },
+      "1.125": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.25,
+        "cut_value_mean": 150.67647279207705,
+        "chain_break_fraction_mean": 0.004113939393939399,
+        "chain_break_fraction_max_mean": 0.03424242424242424,
+        "qpu_access_time_mean_seconds": 0.19586449,
+        "runtime_mean_seconds": 4.07502693333275
+      },
+      "1.25": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.5,
+        "cut_value_mean": 150.596934402223,
+        "chain_break_fraction_mean": 0.0036963636363636374,
+        "chain_break_fraction_max_mean": 0.032424242424242425,
+        "qpu_access_time_mean_seconds": 0.19586529,
+        "runtime_mean_seconds": 4.014965436692971
+      },
+      "1.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 3.0,
+        "cut_value_mean": 150.30733327871653,
+        "chain_break_fraction_mean": 0.0031066666666666634,
+        "chain_break_fraction_max_mean": 0.03151515151515152,
+        "qpu_access_time_mean_seconds": 0.19586497,
+        "runtime_mean_seconds": 4.179437916640503
+      },
+      "2.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 4.0,
+        "cut_value_mean": 150.01146014922116,
+        "chain_break_fraction_mean": 0.0026793939393939324,
+        "chain_break_fraction_max_mean": 0.028787878787878786,
+        "qpu_access_time_mean_seconds": 0.19586413,
+        "runtime_mean_seconds": 4.095912563339031
+      },
+      "2.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 5.0,
+        "cut_value_mean": 150.42751612425974,
+        "chain_break_fraction_mean": 0.0024324242424242338,
+        "chain_break_fraction_max_mean": 0.028484848484848484,
+        "qpu_access_time_mean_seconds": 0.19586389,
+        "runtime_mean_seconds": 4.3575233599947145
+      }
+    },
+    "140": {
+      "0.9": {
+        "num_runs": 30,
+        "chain_strength_mean": 1.8,
+        "cut_value_mean": 229.82034308465416,
+        "chain_break_fraction_mean": 0.02033761904761916,
+        "chain_break_fraction_max_mean": 0.06999999999999999,
+        "qpu_access_time_mean_seconds": 0.21848329,
+        "runtime_mean_seconds": 2.7452872033331612
+      },
+      "1.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.0,
+        "cut_value_mean": 229.09093428746837,
+        "chain_break_fraction_mean": 0.015731190476190555,
+        "chain_break_fraction_max_mean": 0.06,
+        "qpu_access_time_mean_seconds": 0.21848233,
+        "runtime_mean_seconds": 26.869046990018493
+      },
+      "1.125": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.25,
+        "cut_value_mean": 228.74560935147053,
+        "chain_break_fraction_mean": 0.013549761904761959,
+        "chain_break_fraction_max_mean": 0.054047619047619046,
+        "qpu_access_time_mean_seconds": 0.21848317,
+        "runtime_mean_seconds": 6.364725889983432
+      },
+      "1.25": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.5,
+        "cut_value_mean": 228.64903375599303,
+        "chain_break_fraction_mean": 0.011769285714285743,
+        "chain_break_fraction_max_mean": 0.05285714285714286,
+        "qpu_access_time_mean_seconds": 0.21848285,
+        "runtime_mean_seconds": 6.431109453306999
+      },
+      "1.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 3.0,
+        "cut_value_mean": 228.3007308967301,
+        "chain_break_fraction_mean": 0.009852142857142858,
+        "chain_break_fraction_max_mean": 0.047142857142857146,
+        "qpu_access_time_mean_seconds": 0.21848445,
+        "runtime_mean_seconds": 79.45446700998582
+      },
+      "2.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 4.0,
+        "cut_value_mean": 227.84387173806445,
+        "chain_break_fraction_mean": 0.008077619047619024,
+        "chain_break_fraction_max_mean": 0.04214285714285714,
+        "qpu_access_time_mean_seconds": 0.21848333,
+        "runtime_mean_seconds": 4.629493933322374
+      },
+      "2.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 5.0,
+        "cut_value_mean": 227.83997859944952,
+        "chain_break_fraction_mean": 0.007313571428571405,
+        "chain_break_fraction_max_mean": 0.03833333333333333,
+        "qpu_access_time_mean_seconds": 0.21848345,
+        "runtime_mean_seconds": 4.514172136655543
+      }
+    },
+    "160": {
+      "0.9": {
+        "num_runs": 30,
+        "chain_strength_mean": 1.8,
+        "cut_value_mean": 290.6378723212027,
+        "chain_break_fraction_mean": 0.04445895833333334,
+        "chain_break_fraction_max_mean": 0.14291666666666666,
+        "qpu_access_time_mean_seconds": 0.22326109,
+        "runtime_mean_seconds": 3.1005595200000244
+      },
+      "1.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.0,
+        "cut_value_mean": 291.14026463024254,
+        "chain_break_fraction_mean": 0.02820395833333337,
+        "chain_break_fraction_max_mean": 0.099375,
+        "qpu_access_time_mean_seconds": 0.22326041,
+        "runtime_mean_seconds": 36.84986669999392
+      },
+      "1.125": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.25,
+        "cut_value_mean": 289.59474246855734,
+        "chain_break_fraction_mean": 0.022085208333333405,
+        "chain_break_fraction_max_mean": 0.08125,
+        "qpu_access_time_mean_seconds": 0.22325997,
+        "runtime_mean_seconds": 8.650878489983734
+      },
+      "1.25": {
+        "num_runs": 30,
+        "chain_strength_mean": 2.5,
+        "cut_value_mean": 290.78786172106766,
+        "chain_break_fraction_mean": 0.018958750000000076,
+        "chain_break_fraction_max_mean": 0.06458333333333334,
+        "qpu_access_time_mean_seconds": 0.22326089,
+        "runtime_mean_seconds": 8.636007293317622
+      },
+      "1.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 3.0,
+        "cut_value_mean": 289.69092814731914,
+        "chain_break_fraction_mean": 0.015773125000000082,
+        "chain_break_fraction_max_mean": 0.05583333333333333,
+        "qpu_access_time_mean_seconds": 0.22325949,
+        "runtime_mean_seconds": 8.586429943326705
+      },
+      "2.0": {
+        "num_runs": 30,
+        "chain_strength_mean": 4.0,
+        "cut_value_mean": 289.7527394360313,
+        "chain_break_fraction_mean": 0.01293937500000007,
+        "chain_break_fraction_max_mean": 0.04875,
+        "qpu_access_time_mean_seconds": 0.22326065,
+        "runtime_mean_seconds": 4.813019840000197
+      },
+      "2.5": {
+        "num_runs": 30,
+        "chain_strength_mean": 5.0,
+        "cut_value_mean": 288.0420926293655,
+        "chain_break_fraction_mean": 0.011809375000000072,
+        "chain_break_fraction_max_mean": 0.04541666666666667,
+        "qpu_access_time_mean_seconds": 0.22326194333333332,
+        "runtime_mean_seconds": 4.808110910009903
+      }
+    }
+  },
+  "decision_analysis": {
+    "status": "complete",
+    "expected_runs_per_size_factor": 30,
+    "sizes_weighted_equally": true,
+    "interpretation_note": "Descriptive averages only; each size has 10 generated instances with 3 reruns per factor.",
+    "cut_only_rule": "Choose the factor with the highest mean, across sizes, of cut_value_mean / best_cut_value_mean_for_that_size.",
+    "chain_break_limit_rule": "Among complete factors whose size-wise mean chain_break_fraction_mean does not exceed the limit at any size, choose the factor with the highest mean relative cut retention; break ties by lower factor.",
+    "chain_break_limit_percent": 2.5,
+    "equal_weight_rule": "For each size, average relative cut retention and 1 - chain_break_fraction_mean with equal weight; then average the per-size scores.",
+    "recommendations": {
+      "cut_only": 0.9,
+      "chain_break_limit_then_cut": 1.25,
+      "equal_weight": 1.0
+    },
+    "threshold_sensitivity": [
+      {
+        "max_mean_chain_break_percent": 0.5,
+        "selected_factor": null
+      },
+      {
+        "max_mean_chain_break_percent": 1.0,
+        "selected_factor": null
+      },
+      {
+        "max_mean_chain_break_percent": 1.5,
+        "selected_factor": 2.0
+      },
+      {
+        "max_mean_chain_break_percent": 2.0,
+        "selected_factor": 1.25
+      },
+      {
+        "max_mean_chain_break_percent": 2.5,
+        "selected_factor": 1.25
+      },
+      {
+        "max_mean_chain_break_percent": 3.0,
+        "selected_factor": 1.0
+      },
+      {
+        "max_mean_chain_break_percent": 5.0,
+        "selected_factor": 0.9
+      }
+    ],
+    "candidates": {
+      "0.9": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 1.0,
+          "80": 1.0,
+          "110": 0.999468333170819,
+          "140": 1.0,
+          "160": 0.9982743977042203
+        },
+        "relative_cut_retention_mean": 0.9995485461750079,
+        "relative_cut_retention_percent": 99.95485461750079,
+        "relative_cut_loss_percent": 0.04514538249921207,
+        "mean_chain_strength": 1.8,
+        "mean_chain_break_fraction": 0.01469500941558444,
+        "mean_chain_break_fraction_percent": 1.4695009415584441,
+        "max_chain_break_fraction": 0.04445895833333334,
+        "max_chain_break_fraction_percent": 4.445895833333334,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9924267683797118,
+        "passes_chain_break_limit": false,
+        "mean_unbroken_chain_fraction": 0.9853049905844156
+      },
+      "1.0": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.9956630223608972,
+          "80": 0.9956957466615427,
+          "110": 1.0,
+          "140": 0.9968261782773638,
+          "160": 1.0
+        },
+        "relative_cut_retention_mean": 0.9976369894599607,
+        "relative_cut_retention_percent": 99.76369894599607,
+        "relative_cut_loss_percent": 0.23630105400392898,
+        "mean_chain_strength": 2.0,
+        "mean_chain_break_fraction": 0.010422799458874484,
+        "mean_chain_break_fraction_percent": 1.0422799458874483,
+        "max_chain_break_fraction": 0.02820395833333337,
+        "max_chain_break_fraction_percent": 2.820395833333337,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9936070950005431,
+        "passes_chain_break_limit": false,
+        "mean_unbroken_chain_fraction": 0.9895772005411255
+      },
+      "1.125": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.9936657989699356,
+          "80": 0.9921230618452714,
+          "110": 0.9953713869673023,
+          "140": 0.9953235918162922,
+          "160": 0.994691486031147
+        },
+        "relative_cut_retention_mean": 0.9942350651259897,
+        "relative_cut_retention_percent": 99.42350651259898,
+        "relative_cut_loss_percent": 0.5764934874010308,
+        "mean_chain_strength": 2.25,
+        "mean_chain_break_fraction": 0.00860579859307362,
+        "mean_chain_break_fraction_percent": 0.8605798593073619,
+        "max_chain_break_fraction": 0.022085208333333405,
+        "max_chain_break_fraction_percent": 2.2085208333333406,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.992814633266458,
+        "passes_chain_break_limit": true,
+        "mean_unbroken_chain_fraction": 0.9913942014069264
+      },
+      "1.25": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.9947090359173975,
+          "80": 0.9892200622454969,
+          "110": 0.9948459549873846,
+          "140": 0.9949033696802477,
+          "160": 0.9987895768741488
+        },
+        "relative_cut_retention_mean": 0.9944935999409351,
+        "relative_cut_retention_percent": 99.44935999409351,
+        "relative_cut_loss_percent": 0.5506400059064886,
+        "mean_chain_strength": 2.5,
+        "mean_chain_break_fraction": 0.007504829870129891,
+        "mean_chain_break_fraction_percent": 0.7504829870129891,
+        "max_chain_break_fraction": 0.018958750000000076,
+        "max_chain_break_fraction_percent": 1.8958750000000075,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9934943850354025,
+        "passes_chain_break_limit": true,
+        "mean_unbroken_chain_fraction": 0.9924951701298701
+      },
+      "1.5": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.993098707101472,
+          "80": 0.9863781268528182,
+          "110": 0.9929328449534796,
+          "140": 0.9933878256053064,
+          "160": 0.9950218617656197
+        },
+        "relative_cut_retention_mean": 0.9921638732557392,
+        "relative_cut_retention_percent": 99.21638732557392,
+        "relative_cut_loss_percent": 0.7836126744260818,
+        "mean_chain_strength": 3.0,
+        "mean_chain_break_fraction": 0.00632093690476192,
+        "mean_chain_break_fraction_percent": 0.632093690476192,
+        "max_chain_break_fraction": 0.015773125000000082,
+        "max_chain_break_fraction_percent": 1.577312500000008,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9929214681754887,
+        "passes_chain_break_limit": true,
+        "mean_unbroken_chain_fraction": 0.9936790630952381
+      },
+      "2.0": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.9899662632904058,
+          "80": 0.9861521020281363,
+          "110": 0.9909783019394647,
+          "140": 0.9913999286570481,
+          "160": 0.9952341693582869
+        },
+        "relative_cut_retention_mean": 0.9907461530546684,
+        "relative_cut_retention_percent": 99.07461530546684,
+        "relative_cut_loss_percent": 0.9253846945331601,
+        "mean_chain_strength": 4.0,
+        "mean_chain_break_fraction": 0.005284810930735938,
+        "mean_chain_break_fraction_percent": 0.5284810930735938,
+        "max_chain_break_fraction": 0.01293937500000007,
+        "max_chain_break_fraction_percent": 1.293937500000007,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9927306710619662,
+        "passes_chain_break_limit": true,
+        "mean_unbroken_chain_fraction": 0.994715189069264
+      },
+      "2.5": {
+        "complete": true,
+        "num_runs_by_size": {
+          "50": 30,
+          "80": 30,
+          "110": 30,
+          "140": 30,
+          "160": 30
+        },
+        "relative_cut_retention_by_size": {
+          "50": 0.9832237901966592,
+          "80": 0.9809466190161302,
+          "110": 0.9937267749110987,
+          "140": 0.9913829887353568,
+          "160": 0.9893584901256726
+        },
+        "relative_cut_retention_mean": 0.9877277325969835,
+        "relative_cut_retention_percent": 98.77277325969835,
+        "relative_cut_loss_percent": 1.2272267403016457,
+        "mean_chain_strength": 5.0,
+        "mean_chain_break_fraction": 0.0048113408008658085,
+        "mean_chain_break_fraction_percent": 0.4811340800865809,
+        "max_chain_break_fraction": 0.011809375000000072,
+        "max_chain_break_fraction_percent": 1.180937500000007,
+        "max_chain_break_size": 160,
+        "equal_weight_score": 0.9914581958980588,
+        "passes_chain_break_limit": true,
+        "mean_unbroken_chain_fraction": 0.9951886591991342
+      }
+    }
+  }
+}

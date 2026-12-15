@@ -1,0 +1,52 @@
+
+Gurobi 12.0.3 (win64) logging started Fri May 15 17:39:33 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_8106954701911834319-MID_-2347930039055051394_GurobiLog"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11.0 (26100.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  25
+
+Optimize a model with 221 rows, 5244 columns and 20700 nonzeros
+Model fingerprint: 0x185a47ce
+Model has 342792 quadratic objective terms
+Variable types: 0 continuous, 5244 integer (5244 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [4e-02, 2e+00]
+  QObjective range [5e-04, 2e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 37.0364878
+Presolve added 0 rows and 72 columns
+Presolve removed 8 rows and 0 columns
+Presolve time: 4.16s
+Presolved: 213 rows, 5316 columns, 10696 nonzeros
+Presolved model has 348036 quadratic objective terms
+Variable types: 0 continuous, 5316 integer (5316 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1784   -1.2058091e+03   0.000000e+00   8.716812e+02      5s
+    3094   -1.2455500e+03   0.000000e+00   1.865719e+02     10s
+    3819   -1.2511427e+03   0.000000e+00   8.825298e+01     16s
+    4217   -1.2527883e+03   0.000000e+00   5.912017e+01     20s
+
+Root relaxation: time limit, 4533 iterations, 20.72 seconds (44.84 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0        37.03649 -83853.759      -     -   25s
+
+Explored 1 nodes (4533 simplex iterations) in 25.05 seconds (48.58 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 1: 37.0365 
+
+Time limit reached
+Best objective 3.703648776542e+01, best bound -8.385375899133e+04, gap 226508.5070%

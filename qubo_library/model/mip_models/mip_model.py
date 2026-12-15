@@ -1,4 +1,5 @@
 from abc import abstractmethod
+
 import pyomo.environ as pyo
 
 from qubo_library.enums.modelnames import MIPModelName
@@ -11,9 +12,8 @@ class MIPModel(Problem, Model):
 
     @abstractmethod
     def interpret(self):
-        raise NotImplementedError(
-            "MIPModel needs an interpret method.")
-    
+        raise NotImplementedError("MIPModel needs an interpret method.")
+
     @property
     def mip_model_name(self) -> MIPModelName:
         """
@@ -23,8 +23,8 @@ class MIPModel(Problem, Model):
         -------
         MIPModelName
             Name of the MIP model.
-        """        
-        
+        """
+
         return self._mip_model_name
 
     @property
@@ -36,10 +36,10 @@ class MIPModel(Problem, Model):
         -------
         str
             Name of the model.
-        """        
-        
+        """
+
         return self._model_instance_id
-    
+
     @property
     def mip(self) -> pyo.ConcreteModel:
         """
@@ -49,8 +49,8 @@ class MIPModel(Problem, Model):
         -------
         gp.Model
             The gurobipy Model object.
-        """        
-        
+        """
+
         return self._mip
 
     @property
@@ -62,8 +62,6 @@ class MIPModel(Problem, Model):
         -------
         int
             The number of variables, i.e. the size of the problem.
-        """      
-          
-        return self._num_variables
-    
+        """
 
+        return self._num_variables

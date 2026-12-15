@@ -1,0 +1,93 @@
+{
+    "('DWave_CS_1x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 1.0,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_1_125x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 1.125,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_1_25x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 1.25,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_1_5x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 1.5,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_2x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 2.0,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_2_5x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 2.5,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    },
+    "('DWave_CS_0_9x', 'MaximumCutQUBO')": {
+        "solver": "DWaveQuantumSolver",
+        "solver_parameters": {
+            "num_reads": 1000,
+            "sampler": "Advantage_system6",
+            "chain_strength": null,
+            "chain_strength_factor": 0.9,
+            "bias_chain_strength": false,
+            "error_correction": true,
+            "embedding_cache_dir": "qubo_library\\data\\embedding_cache\\max_cut_study_advantage6"
+        },
+        "model": "MaximumCutQUBO"
+    }
+}

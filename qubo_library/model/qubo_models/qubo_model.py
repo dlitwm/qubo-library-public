@@ -1,5 +1,6 @@
 from abc import abstractmethod
 from typing import Sequence
+
 from dimod import BinaryQuadraticModel
 
 from qubo_library.enums.modelnames import QUBOModelName
@@ -12,19 +13,15 @@ class QUBOModel(Problem, Model):
 
     @abstractmethod
     def evaluate(self):
-        raise NotImplementedError(
-            "QuboModel needs an evaluate method.")
+        raise NotImplementedError("QuboModel needs an evaluate method.")
 
     @abstractmethod
     def get_problem_value(self):
-        raise NotImplementedError(
-            "QuboModel needs an get_problem_value method.")
-        
+        raise NotImplementedError("QuboModel needs an get_problem_value method.")
+
     @abstractmethod
     def interpret(self):
-        raise NotImplementedError(
-            "QuboModel needs an interpret method.")
-
+        raise NotImplementedError("QuboModel needs an interpret method.")
 
     def evaluate(self, solution: dict) -> float:
         """
@@ -39,10 +36,11 @@ class QUBOModel(Problem, Model):
         -------
         float
             The value of the solution on the objective and the penalties separately.
-        """        
-        return self._objective.energy(solution), [self._penalties[i].energy(solution) 
-                                                   for i in range(len(self._penalties))]
-    
+        """
+        return self._objective.energy(solution), [
+            self._penalties[i].energy(solution) for i in range(len(self._penalties))
+        ]
+
     @property
     def qubo_model_name(self) -> QUBOModelName:
         """
@@ -52,10 +50,10 @@ class QUBOModel(Problem, Model):
         -------
         QUBOModelName
             Name of the QUBO model.
-        """   
-             
+        """
+
         return self._qubo_model_name
-    
+
     @property
     def model_instance_id(self) -> str:
         """
@@ -65,8 +63,8 @@ class QUBOModel(Problem, Model):
         -------
         str
             Name of the model.
-        """        
-        
+        """
+
         return self._model_instance_id
 
     @property
@@ -79,8 +77,8 @@ class QUBOModel(Problem, Model):
         BinaryQuadraticModel
             The BinaryQuadraticModel object. This datatype is needed to solve with dwave or neal solvers and is
             the object the actual qubo data is stored in.
-        """        
-        
+        """
+
         return self._bqm
 
     @property
@@ -92,8 +90,8 @@ class QUBOModel(Problem, Model):
         -------
         Sequence
             The penalty factors of the qubo term.
-        """        
-        
+        """
+
         return self._penalty_factors
 
     @property
@@ -105,9 +103,10 @@ class QUBOModel(Problem, Model):
         -------
         int
             The number of penalties of the qubo.
-        """        
-        
-        return len(self._penalty_factors)    
+        """
+
+        return len(self._penalty_factors)
+
     @property
     def qubo_constant(self) -> float:
         """
@@ -116,12 +115,12 @@ class QUBOModel(Problem, Model):
         Returns
         -------
         float
-            The QUBO constant. When building a QUBO matrix Q out of a quadratic function f one has f(x) = x*Q*x+c, 
+            The QUBO constant. When building a QUBO matrix Q out of a quadratic function f one has f(x) = x*Q*x+c,
             where c is the qubo constant.
-        """      
-          
+        """
+
         return self._qubo_constant
-    
+
     @property
     def num_qubo_variables(self) -> int:
         """
@@ -131,10 +130,6 @@ class QUBOModel(Problem, Model):
         -------
         int
             The number of variables, i.e. the size of the problem.
-        """      
-          
+        """
+
         return self._num_variables
-    
-
-
-

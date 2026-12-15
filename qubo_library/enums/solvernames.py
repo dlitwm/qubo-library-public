@@ -12,6 +12,6 @@ class SolverName(Enum):
     LEAPHYBRIDBQMSOLVER = "LeapHybridBQMSolver"
     QAOASOLVER = "QAOASolver"
     LEAPHYBRIDCQMSOLVER = "LeapHybridCQMSolver"
-    
+
     def __str__(self):
         return str(self.value)

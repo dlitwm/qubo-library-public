@@ -1,0 +1,99 @@
+{
+    "solution_status": "Solution is FEASIBLE",
+    "solution_explanation": "The solution is a set of routes, one for each vehicle. 'vehicle_routes' contains the nodes visited by each vehicle in the order they are visited.\n'route_lengths' contains the length of each route. 'sum_of_route_lengths' is the sum of the route lengths and 'maximal_route_length' is the length of the longest route.",
+    "solution_interpretation": {
+        "vehicle_routes": {
+            "Vehicle_0": [
+                0,
+                3,
+                1,
+                6,
+                2,
+                7,
+                5,
+                4,
+                0
+            ]
+        },
+        "route_lengths": {
+            "Vehicle_0": 3.6353685171592343
+        },
+        "sum_of_route_lengths": 3.6353685171592343,
+        "maximal_route_length": 3.6353685171592343
+    },
+    "solution_infeasibility_information": {
+        "Penalty_0: All Destinations served": 0.0,
+        "Penalty_1: Vehicles at one location at any time": 0.0,
+        "Penalty_2: Destinations consecutively numbered": 0.0,
+        "Penalty_3: All vehicles used": 0.0
+    },
+    "solution": {
+        "x_1_0_0": 0,
+        "x_1_0_1": 1,
+        "x_1_0_2": 0,
+        "x_1_0_3": 0,
+        "x_1_0_4": 0,
+        "x_1_0_5": 0,
+        "x_1_0_6": 0,
+        "x_2_0_0": 0,
+        "x_2_0_1": 0,
+        "x_2_0_2": 0,
+        "x_2_0_3": 1,
+        "x_2_0_4": 0,
+        "x_2_0_5": 0,
+        "x_2_0_6": 0,
+        "x_3_0_0": 1,
+        "x_3_0_1": 0,
+        "x_3_0_2": 0,
+        "x_3_0_3": 0,
+        "x_3_0_4": 0,
+        "x_3_0_5": 0,
+        "x_3_0_6": 0,
+        "x_4_0_0": 0,
+        "x_4_0_1": 0,
+        "x_4_0_2": 0,
+        "x_4_0_3": 0,
+        "x_4_0_4": 0,
+        "x_4_0_5": 0,
+        "x_4_0_6": 1,
+        "x_5_0_0": 0,
+        "x_5_0_1": 0,
+        "x_5_0_2": 0,
+        "x_5_0_3": 0,
+        "x_5_0_4": 0,
+        "x_5_0_5": 1,
+        "x_5_0_6": 0,
+        "x_6_0_0": 0,
+        "x_6_0_1": 0,
+        "x_6_0_2": 1,
+        "x_6_0_3": 0,
+        "x_6_0_4": 0,
+        "x_6_0_5": 0,
+        "x_6_0_6": 0,
+        "x_7_0_0": 0,
+        "x_7_0_1": 0,
+        "x_7_0_2": 0,
+        "x_7_0_3": 0,
+        "x_7_0_4": 1,
+        "x_7_0_5": 0,
+        "x_7_0_6": 0
+    },
+    "value": 3.635368517159235,
+    "runtime": 0.004528300138190389,
+    "problem_name": "VehicleRoutingProblem",
+    "problem_instance_id": 1471538988452584530,
+    "model_instance_id": -5475578276353870599,
+    "solver_settings": {
+        "num_reads": 20,
+        "num_sweeps": 100
+    },
+    "information": {
+        "problem_value": 3.635368517159235,
+        "penalty_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    }
+}

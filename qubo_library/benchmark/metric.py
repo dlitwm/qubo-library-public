@@ -28,7 +28,7 @@ def get_gurobi_log_array(path, file_name):
             if start:
                 if line != "\n":
                     # split by multiple spaces
-                    line = ' '.join(line.split())
+                    line = " ".join(line.split())
                     line_array = line.split(" ")
                     line_array[-1] = int(line_array[-1].replace("s", ""))
                     for entry in line_array:
@@ -45,14 +45,15 @@ def _coerce_float(value):
     if isinstance(value, (int, float)):
         return float(value)
     if isinstance(value, str):
-        cleaned = value.strip().replace('%', '')
-        if cleaned in {'', '-'}:
+        cleaned = value.strip().replace("%", "")
+        if cleaned in {"", "-"}:
             return None
         try:
             return float(cleaned)
         except ValueError:
             return None
     return None
+
 
 def get_gurobi_time_for_value(log_array: list, value: float, sense="min"):
     """
@@ -79,10 +80,11 @@ def get_gurobi_time_for_value(log_array: list, value: float, sense="min"):
         if sense == "min":
             if incumbent <= value:
                 return log_array[i][-1]
-        elif sense == "max":  
+        elif sense == "max":
             if incumbent >= value:
                 return log_array[i][-1]
     return None
+
 
 def get_gurobi_value_for_time(log_array: list, time: float):
     """

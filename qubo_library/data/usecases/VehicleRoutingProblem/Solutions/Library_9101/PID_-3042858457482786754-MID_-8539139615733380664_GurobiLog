@@ -1,0 +1,52 @@
+
+Gurobi 12.0.3 (win64) logging started Sat Nov 28 14:03:54 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-3042858457482786754-MID_-8539139615733380664_GurobiLog"
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  25
+
+Optimize a model with 221 rows, 5244 columns and 20700 nonzeros
+Model fingerprint: 0x21f8f800
+Model has 342792 quadratic objective terms
+Variable types: 0 continuous, 5244 integer (5244 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [8e-02, 3e+00]
+  QObjective range [4e-04, 3e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 40.2696607
+Presolve added 0 rows and 72 columns
+Presolve removed 8 rows and 0 columns
+Presolve time: 4.19s
+Presolved: 213 rows, 5316 columns, 10696 nonzeros
+Presolved model has 348036 quadratic objective terms
+Variable types: 0 continuous, 5316 integer (5316 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1689   -1.2152981e+03   0.000000e+00   9.896750e+02      5s
+    3166   -1.2631291e+03   0.000000e+00   1.646785e+02     11s
+    3672   -1.2668097e+03   0.000000e+00   1.014028e+02     15s
+    4173   -1.2690391e+03   0.000000e+00   6.251277e+01     21s
+
+Root relaxation: time limit, 4486 iterations, 20.69 seconds (43.73 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0        40.26966 -90527.640      -     -   25s
+
+Explored 1 nodes (4486 simplex iterations) in 25.04 seconds (47.52 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 1: 40.2697 
+
+Time limit reached
+Best objective 4.026966065387e+01, best bound -9.052764023511e+04, gap 224903.5836%

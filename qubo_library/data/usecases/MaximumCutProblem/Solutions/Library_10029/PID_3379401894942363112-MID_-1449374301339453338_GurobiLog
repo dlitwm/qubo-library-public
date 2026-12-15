@@ -1,0 +1,58 @@
+
+Gurobi 12.0.3 (win64) logging started Wed Dec  9 11:24:16 2026
+
+Set parameter LogFile to value "qubo_library/solve/mip/temp/PID_-7110540609781718868-MID_-292172675779589666_GurobiLog"
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  60
+NonConvex  2
+
+Optimize a model with 0 rows, 50 columns and 0 nonzeros
+Model fingerprint: 0x133b9e2f
+Model has 1275 quadratic objective terms
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [0e+00, 0e+00]
+  QObjective range [6e-05, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 0.0000000
+Found heuristic solution: objective -0.0000000
+Found heuristic solution: objective -51.2933298
+Presolve time: 0.01s
+Presolved: 0 rows, 50 columns, 0 nonzeros
+Presolved model has 1225 quadratic objective terms
+Variable types: 0 continuous, 50 integer (50 binary)
+
+Root relaxation: objective -5.462028e+01, 75 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -54.62028    0   45  -51.29333  -54.62028  6.49%     -    0s
+     0     0  -54.60840    0   45  -51.29333  -54.60840  6.46%     -    0s
+H    0     0                     -51.3319591  -54.53228  6.23%     -    0s
+     0     2  -54.53228    0   45  -51.33196  -54.53228  6.23%     -    0s
+
+Cutting planes:
+  Gomory: 37
+  Implied bound: 3
+  MIR: 117
+  Flow cover: 74
+  RLT: 14
+  Relax-and-lift: 30
+
+Explored 16335 nodes (256362 simplex iterations) in 1.98 seconds (3.05 work units)
+Thread count was 8 (of 8 available processors)
+
+Solution count 3: -51.332 -51.2933 -4.44089e-15 
+No other solutions better than -51.332
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -5.133195914264e+01, best bound -5.133195914264e+01, gap 0.0000%
