@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "qubo-library"
-version = "0.1.0"
+version = "0.2.0"
 description = "QCHI-Benchmark-Framework for benchmarking optimization problems across MIP, QUBO, and CQM formulations."
 authors = ["Dominik Leib <dominik.leib@itwm.fraunhofer.de>"]
 license = "Apache-2.0"
